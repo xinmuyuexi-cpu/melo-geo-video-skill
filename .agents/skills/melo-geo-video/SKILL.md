@@ -11,6 +11,7 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 - **产品事实真值源（唯一事实源，支持 30 天探鲜询问更新与随时口述自调）**：`knowledge/melo-truth.json`
 - **8 大平台防限流规则与 30 天技术刷新锚点**：`knowledge/platform-policies.json`
 - **标杆风格语法与原子积木库（仅定义美学语法与原子工具，严禁套模板）**：`knowledge/style-registry.json`
+- **生产台账与防重/风格冷却库（命名、参考片去重、风格轮换、5 平台发布状态）**：`knowledge/production-ledger.json`
 - **双轨配乐与 MELO 真歌生产手册（定制纯器乐 BGM + 浏览器自动真生歌 + 运营提醒）**：`.agents/skills/melo-geo-video/references/melo-audio-engine.md`
 - **MELO 真实成品曲库 & 定制纯器乐缓存库**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`
 - **外部爆款视频解构与 3 方案择优协议**：`.agents/skills/melo-geo-video/references/video-deconstruct-protocol.md`
@@ -48,7 +49,8 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 1. **确定发布账号与锁定元素（`knowledge/accounts.json`）**：
    - 已有账号则列出选项 + 「+ 新增账号档案」「临时单次制作」；尚未建档则引导报账号名与平台建档，或先选临时制作。
    - **任意元素锁定（`lockedElements`）**：人物/角色/IP、声线、场景、主打风格、定制封面审美与口述偏好、固定口头禅、BGM 曲风等，绑定后长期自动沿用，除非用户再次提出修改。新号跑完首条后主动询问是否一键锁定。
-2. **动态选择标杆风格与画幅（读取 `knowledge/style-registry.json`）**：
+2. **动态选择标杆风格与画幅（读取 `knowledge/style-registry.json` 与 `knowledge/production-ledger.json`）**：
+   - 先核查 `knowledge/production-ledger.json` 的 `recentStyleIds` 与 `deconstructedRefs`：若用户发来已解构过的参考片，直接提醒已沉淀风格避免重复学习；自动出片时默认跳过最近刚用过的冷却风格，优先轮换其他风格（除非用户明确指定）。
    - 展示 `style-registry.json` 库内已实跑验收的全部标杆风格与各自已验收画幅；已锁风格与画幅的账号一句话确认沿用即可，同时支持切换风格/画幅或发来新参考片按模式 C 沉淀。
 3. **主动提醒运营「MELO 真歌自动生成登录态」（必提醒！）**：
    - 首次使用时、或当期选题需要「MELO 原声实听」且本地真曲库暂无同主题/同语种曲目时，**必须明确用人话提醒运营同学**：
@@ -85,7 +87,7 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 
 ## 三、交付清单 & 原生看片终检闭环
 
-1. **1080p 原创成片（`.mp4`）+ 外挂精准字幕（`.srt`）**；
+1. **1080p 原创成片（`.mp4`）+ 外挂精准字幕（`.srt`）**，默认按 `outputs/<YYYYMMDD>-<序号>-<风格ID>-<主题slug>/<YYYYMMDD>_<序号>_<风格ID>_<发布标题>_<画幅>.mp4` 命名，并在交付后自动登记进 `knowledge/production-ledger.json`（更新 `recentStyleIds` 与各平台 `pending` 状态）；
 2. **反 AI 废话、强网感强 GEO 的配套封面**（逐张 `read_file` 目视验收：核查零元数据废话胶囊、零断字、零遮挡、防限流）；
 3. **分平台 GEO 发布包**（适配标题/正文/首评/同源图文 + **发布防限流与 AIGC 勾选提醒**）；
 4. **交付前强制质检**：轻压预览用 `read_file` **原生完整看片听音**，同时过「**防套壳原创度 + 封面零废话网感 + 声画节奏 ≥90 分**」三关再交卷！

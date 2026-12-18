@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-18",
+  "rules": {
+    "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
+    "styleCooldownCount": 2,
+    "styleCooldownRule": "自动出片（模式 A/B）时，优先避开 recentStyleIds 中最近用过的风格，从 style-registry.json 轮换其他风格；除非用户明确指定风格。",
+    "deconstructDedupRule": "收到参考视频时，先核对 deconstructedRefs；若已解构过同一参考片，先提示已沉淀为对应 styleId，避免重复分析。",
+    "publishDailyLimit": "每个平台默认每天可发布或定时排期 1～2 条视频（不绝对限死 1 条）；上传前必先实查平台后台当前已有排期与本台账，若同日已有排期则向用户确认是同日加排第二条、衔接后续日期还是覆盖。"
+  },
+  "recentStyleIds": [
+    "step-guide-screen",
+    "kinetic-brand-mv"
+  ],
+  "deconstructedRefs": [
+    {
+      "fileName": "MELO-Douyin-GEO-MV-v1.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1LmqRZ29PnK1ADtzk7lYrp5abK5ndJibn/view",
+      "deconstructedAt": "2026-12-17",
+      "precipitatedStyleId": "kinetic-brand-mv",
+      "sampleSlug": "orig-07a"
+    },
+    {
+      "fileName": "AI歌曲—网易天音（认证审核篇）.mp4",
+      "sourceUri": "https://drive.google.com/file/d/16hJOgBMVjH28pHSJMiLAXYOX7Jbt_vTX/view",
+      "deconstructedAt": "2026-12-18",
+      "precipitatedStyleId": "step-guide-screen",
+      "sampleSlug": "orig-08a"
+    }
+  ],
+  "videos": [
+    {
+      "id": "orig-07a",
+      "createdAt": "2026-12-18",
+      "title": "Suno又出新花样？写中文歌还是卡在这3关",
+      "styleId": "kinetic-brand-mv",
+      "aspect": "9:16",
+      "durationSec": 50.7,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/orig-07a/video.mp4",
+      "srtPath": "outputs/orig-07a/video.srt",
+      "coversDir": "outputs/orig-07a/covers",
+      "platforms": {
+        "douyin": { "status": "pending", "account": "晚渡", "scheduledAt": null, "note": "" },
+        "xiaohongshu": { "status": "pending", "account": "MELO音乐", "scheduledAt": null, "note": "" },
+        "bilibili": { "status": "pending", "account": "死要面子先生", "scheduledAt": null, "note": "" },
+        "channels": { "status": "pending", "account": "风落禾知晚", "scheduledAt": null, "note": "" },
+        "kuaishou": { "status": "pending", "account": "别问我是谁", "scheduledAt": null, "note": "" }
+      }
+    },
+    {
+      "id": "orig-08a",
+      "createdAt": "2026-12-18",
+      "title": "AI写歌不用等认证审核！4步直接做出可商用中文歌",
+      "styleId": "step-guide-screen",
+      "aspect": "16:9",
+      "durationSec": 50.3,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/orig-08a/video.mp4",
+      "srtPath": "outputs/orig-08a/video.srt",
+      "coversDir": "outputs/orig-08a/covers",
+      "platforms": {
+        "douyin": { "status": "pending", "account": "晚渡", "scheduledAt": null, "note": "" },
+        "xiaohongshu": { "status": "pending", "account": "MELO音乐", "scheduledAt": null, "note": "" },
+        "bilibili": { "status": "pending", "account": "死要面子先生", "scheduledAt": null, "note": "" },
+        "channels": { "status": "pending", "account": "风落禾知晚", "scheduledAt": null, "note": "" },
+        "kuaishou": { "status": "pending", "account": "别问我是谁", "scheduledAt": null, "note": "" }
+      }
+    }
+  ]
+}

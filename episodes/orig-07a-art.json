@@ -1,0 +1,19 @@
+{
+  "artworks": [
+    {
+      "file": "art/orig07a_sculpture.jpg",
+      "aspect": "1:1",
+      "prompt": "Ultra-sleek 3D liquid chrome silver Mobius soundwave torus knot floating in center, subtle electric lime green (#D9FF00) and cobalt blue (#0D3FF2) specular reflections on polished metallic surface, pure deep midnight navy (#0A1128) studio background, minimal Apple-style keynote product render, razor sharp, zero text, zero watermark"
+    },
+    {
+      "file": "art/orig07a_singer.jpg",
+      "aspect": "3:4",
+      "prompt": "Editorial fashion studio portrait of a cool young East Asian female vocalist wearing sleek brushed silver over-ear studio headphones and glossy black technical windbreaker, eyes closed enjoying music, wind blowing hair slightly, vibrant neon lime-green (#D9FF00) seamless studio backdrop, crisp high-fashion commercial lighting, 35mm photography, zero text, zero watermark"
+    },
+    {
+      "file": "art/orig07a_copyright_card.jpg",
+      "aspect": "4:3",
+      "prompt": "Minimalist 3D frosted cobalt blue (#0D3FF2) and metallic silver glass VIP license card tilted dynamically at 15 degrees, subtle embossed circular copyright C emblem on the right side, soft studio rim light, clean pure light-gray (#F3F6FA) background, Apple hardware commercial render aesthetic, zero text, zero watermark"
+    }
+  ]
+}

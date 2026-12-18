@@ -1,0 +1,118 @@
+{
+  "id": "orig-07a-kinetic-mv",
+  "format": "canvas-flow",
+  "fps": 30,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.12,
+  "instructions": [
+    "语气干脆利落、有现代商业大片旁白的节奏感，语速偏快不拖沓"
+  ],
+  "cues": [
+    {
+      "id": "c01_hook",
+      "text": "Suno 又出新花样，但写中文歌还是卡在这三关？",
+      "ttsText": "苏诺又出新花样，但写中文歌还是卡在这三关？",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-07a-kinetic-mv/c01_hook_e0e30fb8fa.mp3",
+      "durationSec": 4.248,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 127,
+      "totalFrames": 132
+    },
+    {
+      "id": "c02_pronunciation",
+      "text": "想写中文歌，副歌一开口咬字还是像老外？",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-07a-kinetic-mv/c02_pronunciation_bfad5b52cf.mp3",
+      "durationSec": 3.48,
+      "startSec": 4.398,
+      "startFrame": 132,
+      "speakingFrames": 104,
+      "totalFrames": 109
+    },
+    {
+      "id": "c03_pain_stems",
+      "text": "编曲改不动，导出来还不敢商用？",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-07a-kinetic-mv/c03_pain_stems_f2cded5651.mp3",
+      "durationSec": 3.048,
+      "startSec": 8.028,
+      "startFrame": 241,
+      "speakingFrames": 91,
+      "totalFrames": 97
+    },
+    {
+      "id": "c04_melo_enter",
+      "text": "试试国产 MELO 音乐，把这三关一次打通。",
+      "ttsText": "试试国产麦乐音乐，把这三关一次打通。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-07a-kinetic-mv/c04_melo_enter_3f6234d086.mp3",
+      "durationSec": 3.864,
+      "startSec": 11.276,
+      "startFrame": 338,
+      "speakingFrames": 116,
+      "totalFrames": 122
+    },
+    {
+      "id": "c05_interaction",
+      "text": "零乐理也能上手，国内直连不卡顿，打字、哼唱甚至丢张图，对话直接改编曲。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-07a-kinetic-mv/c05_interaction_61a1012378.mp3",
+      "durationSec": 7.056,
+      "startSec": 15.34,
+      "startFrame": 460,
+      "speakingFrames": 212,
+      "totalFrames": 218
+    },
+    {
+      "id": "c06_real_listen",
+      "text": "直接听一段 MELO 原声：中文咬字、国风民乐编配，一耳朵拉满质感。",
+      "ttsText": "直接听一段麦乐原声：中文咬字、国风民乐编配，一耳朵拉满质感。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-07a-kinetic-mv/c06_real_listen_5a2b10a419.mp3",
+      "durationSec": 6.864,
+      "startSec": 22.596,
+      "startFrame": 678,
+      "speakingFrames": 206,
+      "totalFrames": 213
+    },
+    {
+      "id": "c07_stems",
+      "text": "想做专业后期？支持无损 WAV 和最高十二轨分轨导出，直接进软件精修。",
+      "ttsText": "想做专业后期？支持无损格式和最高十二轨分轨导出，直接进软件精修。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-07a-kinetic-mv/c07_stems_6e0c2fc20a.mp3",
+      "durationSec": 6.48,
+      "startSec": 29.71,
+      "startFrame": 891,
+      "speakingFrames": 194,
+      "totalFrames": 200
+    },
+    {
+      "id": "c08_copyright",
+      "text": "会员拥有完整商用版权，发歌、配乐都能合规发行。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-07a-kinetic-mv/c08_copyright_6c674c5b2b.mp3",
+      "durationSec": 4.464,
+      "startSec": 36.39,
+      "startFrame": 1091,
+      "speakingFrames": 134,
+      "totalFrames": 140
+    },
+    {
+      "id": "c09_outro",
+      "text": "写中文歌，选对工具少走一半弯路。MELO 音乐，你的灵感，自成一曲。",
+      "ttsText": "写中文歌，选对工具少走一半弯路。麦乐音乐，你的灵感，自成一曲。",
+      "padSec": 0.6,
+      "audioFile": "voice/orig-07a-kinetic-mv/c09_outro_d5e2c65eb5.mp3",
+      "durationSec": 5.88,
+      "startSec": 41.054,
+      "startFrame": 1231,
+      "speakingFrames": 176,
+      "totalFrames": 194
+    }
+  ],
+  "totalDurationSec": 47.53,
+  "totalFrames": 1425
+}

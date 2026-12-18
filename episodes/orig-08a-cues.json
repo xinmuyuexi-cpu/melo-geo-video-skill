@@ -1,0 +1,94 @@
+{
+  "id": "orig-08a-step-guide",
+  "format": "canvas-flow",
+  "fps": 30,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.08,
+  "instructions": [
+    "像做保姆级软件教程的科技博主男声，吐字清晰稳重、节奏干脆利落，重点操作词略微加重，不拖泥带水"
+  ],
+  "cues": [
+    {
+      "id": "c01_intro",
+      "text": "很多人用 AI 写歌，第一步就被繁琐的认证审核卡住了。在 MELO 音乐，打开网页就能直接写，不用等审核。",
+      "ttsText": "很多人用 AI 写歌，第一步就被繁琐的认证审核卡住了。在麦乐音乐，打开网页就能直接写，不用等审核。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-08a-step-guide/c01_intro_d82f9c8e63.mp3",
+      "durationSec": 7.848,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 235,
+      "totalFrames": 240
+    },
+    {
+      "id": "c02_step1",
+      "text": "先看主界面，每天打开都会自动重置免费积分，不用做复杂任务就能完整体验。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-08a-step-guide/c02_step1_35345fb37a.mp3",
+      "durationSec": 5.88,
+      "startSec": 7.998,
+      "startFrame": 240,
+      "speakingFrames": 176,
+      "totalFrames": 181
+    },
+    {
+      "id": "c03_step2_a",
+      "text": "在中间这个输入框，用大白话写出你想写的主题、情绪和人声要求。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-08a-step-guide/c03_step2_a_e2a54a6fdb.mp3",
+      "durationSec": 5.448,
+      "startSec": 14.028,
+      "startFrame": 421,
+      "speakingFrames": 163,
+      "totalFrames": 168
+    },
+    {
+      "id": "c04_step2_b",
+      "text": "下面一排还支持传图片、视频、音频甚至哼唱旋律，点右侧「开始」就能直接生成。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-08a-step-guide/c04_step2_b_91633634ba.mp3",
+      "durationSec": 6.264,
+      "startSec": 19.626,
+      "startFrame": 589,
+      "speakingFrames": 188,
+      "totalFrames": 192
+    },
+    {
+      "id": "c05_step3_a",
+      "text": "几十秒就能出歌试听，先听一耳朵 MELO 真实原声，中文咬字和民乐编配都很稳。",
+      "ttsText": "几十秒就能出歌试听，先听一耳朵麦乐真实原声，中文咬字和民乐编配都很稳。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-08a-step-guide/c05_step3_a_ef6d4ce2ea.mp3",
+      "durationSec": 6.072,
+      "startSec": 26.04,
+      "startFrame": 781,
+      "speakingFrames": 182,
+      "totalFrames": 188
+    },
+    {
+      "id": "c07_step4_a",
+      "text": "如果需要进专业软件精修，还支持无损音频、MIDI 工程以及最高十二轨分轨导出。",
+      "ttsText": "如果需要进专业软件精修，还支持无损音频、米迪工程以及最高十二轨分轨导出。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-08a-step-guide/c07_step4_a_11470bcbf6.mp3",
+      "durationSec": 6.456,
+      "startSec": 32.312,
+      "startFrame": 969,
+      "speakingFrames": 194,
+      "totalFrames": 198
+    },
+    {
+      "id": "c08_step4_b",
+      "text": "会员拥有完整商用发行版权，发音乐平台或配视频都合规。记得点赞收藏，下期看进阶玩法。",
+      "padSec": 0.5,
+      "audioFile": "voice/orig-08a-step-guide/c08_step4_b_38e7b184c7.mp3",
+      "durationSec": 7.68,
+      "startSec": 38.918,
+      "startFrame": 1167,
+      "speakingFrames": 230,
+      "totalFrames": 245
+    }
+  ],
+  "totalDurationSec": 47.1,
+  "totalFrames": 1412
+}

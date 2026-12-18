@@ -27,6 +27,8 @@ import orig04aEp from "../../episodes/orig-04a-taipingnian-16x9.json";
 import orig04bEp from "../../episodes/orig-04b-dongzhi-9x16.json";
 import orig05aEp from "../../episodes/orig-05a-origami-song.json";
 import orig06aEp from "../../episodes/orig-06a-music-bill-16x9.json";
+import orig07aEp from "../../episodes/orig-07a-cues.json";
+import orig08aEp from "../../episodes/orig-08a-cues.json";
 import { Orig01ACover, Orig01ASplitUdio, computeSplitTimeline, type Orig01Episode, type Orig01Props } from "./episodes/Orig01ASplitUdio";
 import { Orig01BCover, Orig01BSplitLyria } from "./episodes/Orig01BSplitLyria";
 import { Orig02ACanvasQishui, Orig02ACover, type Orig02AEpisode, type Orig02AProps } from "./episodes/Orig02ACanvasQishui";
@@ -37,6 +39,8 @@ import { Orig04ACinemaTaipingnian, Orig04ACover, type Orig04AEpisode, type Orig0
 import { Orig04BCinemaDongzhi, Orig04BCover, type Orig04BEpisode, type Orig04BProps } from "./episodes/Orig04BCinemaDongzhi";
 import { Orig05ACover, Orig05AOrigamiSong, type Orig05AEpisode, type Orig05AProps } from "./episodes/Orig05AOrigamiSong";
 import { Orig06ACover, Orig06APopBriefing, computeOrig06Timeline, type Orig06AEpisode, type Orig06AProps } from "./episodes/Orig06APopBriefing";
+import { Orig07ACover, Orig07AKineticMV, computeOrig07Timeline, type Orig07Episode, type Orig07Props } from "./episodes/Orig07AKineticMV";
+import { Orig08ACover, Orig08AStepGuide, computeOrig08Timeline, type Orig08Episode, type Orig08Props } from "./episodes/Orig08AStepGuide";
 
 import { CoverCard, type CoverProps, type CoverRatio } from "./scenes/CoverCard";
 import { DEFAULT_POP_COVER, PopHumanCover, type PopHumanCoverProps } from "./scenes/PopHumanCover";
@@ -60,6 +64,8 @@ const d04a = orig04aEp as unknown as Orig04AEpisode;
 const d04b = orig04bEp as unknown as Orig04BEpisode;
 const d05a = orig05aEp as unknown as Orig05AEpisode;
 const d06a = orig06aEp as unknown as Orig06AEpisode;
+const d07a = orig07aEp as unknown as Orig07Episode;
+const d08a = orig08aEp as unknown as Orig08Episode;
 
 const COVER_DIMS: Array<{ key: string; ratio: CoverRatio; w: number; h: number }> = [
   { key: "16x9", ratio: "16:9", w: 1920, h: 1080 },
@@ -412,6 +418,52 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={computeTotalFrames(defaultEpisode)}
         defaultProps={{ episode: defaultEpisode, aspect: "16:9" }}
       />
+      <Composition<any, Orig07Props>
+        id="Orig07A-9x16"
+        component={Orig07AKineticMV}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={computeOrig07Timeline(d07a, 30).totalFrames}
+        defaultProps={{ episode: d07a }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d07a;
+          return { fps: 30, durationInFrames: computeOrig07Timeline(ep, 30).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Orig07Episode; ratio: CoverRatio }>
+          key={`Orig07ACover-${d.key}`}
+          id={`Orig07ACover-${d.key}`}
+          component={Orig07ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: d07a, ratio: d.ratio }}
+        />
+      ))}
+      <Composition<any, Orig08Props>
+        id="Orig08A-16x9"
+        component={Orig08AStepGuide}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computeOrig08Timeline(d08a, 30).totalFrames}
+        defaultProps={{ episode: d08a }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d08a;
+          return { fps: 30, durationInFrames: computeOrig08Timeline(ep, 30).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Orig08Episode; ratio: CoverRatio }>
+          key={`Orig08ACover-${d.key}`}
+          id={`Orig08ACover-${d.key}`}
+          component={Orig08ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: d08a, ratio: d.ratio }}
+        />
+      ))}
     </>
   );
 };

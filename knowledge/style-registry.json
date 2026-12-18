@@ -122,6 +122,46 @@
       ],
       "bgmPolicy": "前中段轻快都市 Funky/Groovy 纯器乐铺底（口播压低至 ~0.16，章节过场微抬）+ 精准清脆卡点拟音（叮咚/盖章/荧光笔/翻页）；高潮静音切入 100% 真 MELO 成品曲目原声；结尾无缝换温暖毛毡钢琴弦乐烘托真诚共情收束",
       "bestAccounts": ["B站/YouTube 泛财经科技深度测评号", "消费账单与竞品横评专栏号", "中视频高收藏干货解说号"]
+    },
+    {
+      "id": "kinetic-brand-mv",
+      "name": "07 · 撞色品牌动效 MV × 3D/人像大片 × 真实界面与原声（已实跑验收原生 9:16 竖屏）",
+      "category": "高对比撞色动效 × 3D视觉大片",
+      "aspect": "9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《MELO-Douyin-GEO-MV-v1.mp4》（深度解构并剔除纯硬广/站外词/假UI糟粕，升级真实 h.51melo.com 界面与 MELO 真歌高光实听）",
+      "referenceRoute": "路径 C 跨界混搭最优解：Remotion 四色高对比撞色骨架 + 12 轨 DAW 走带/频谱代码动效 + 3 张 Nano Banana 3D/棚拍人像大片 + ego-browser 实采真实手机端界面 + Seed-TTS 3.0 快节奏女声 + 100% 真实 MELO 官方原声副歌高光",
+      "styleGrammar": "午夜深蓝 #0A1128 ⇄ 荧光青柠绿 #D9FF00 ⇄ 电光钴蓝 #0D3FF2 ⇄ 极简浅灰白 #F3F6FA 四色每 2–5 秒强对比切换；顶部极简品牌波形栏 + 粗体无衬线双色主标题 + 底部居中深色克制胶囊短字幕；以热点/痛点提问钩子开场，穿插 3D 金属雕塑/棚拍人像大片、真实 h.51melo.com 手机真机展示、全屏 33 转黑胶真实原声高光试听与 12 轨 DAW 导出收口。",
+      "referenceExampleOnly": "studio/src/episodes/Orig07AKineticMV.tsx（首期 92 分验收样片，仅供理解四色撞色、节奏与镜头质感，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/EditorialPrimitives.tsx（RealLivePhone / MidnightVinylStage）",
+        "studio/src/components/BalancedSubtitle.tsx",
+        "scripts/generate-art.ts（nano-banana-2.1 生成每期专属 3D 道具与棚拍大片）",
+        "scripts/synthesize-cues.ts + scripts/generate-pop-bgm.ts + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "轻快现代电子律动纯器乐铺底（口播压低至 ~0.18），中段静音切入 100% 真 MELO 成品歌曲原声高光（旁白退让后推高至 0.96）",
+      "bestAccounts": ["抖音/快手/视频号竖屏主力号", "GEO 核心提问词种草与品牌破圈号"]
+    },
+    {
+      "id": "step-guide-screen",
+      "name": "08 · 顶部进度条 × 真实网页保姆级实操教程（已实跑验收原生 16:9 横屏）",
+      "category": "实操教学 × 真实界面导引",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《AI歌曲—网易天音（认证审核篇）.mp4》（深度解构并剔除隐私泄露/悬浮球/未授权影视切片/拖沓干读糟粕，升级为统一坐标缩放导引与真歌收尾）",
+      "referenceRoute": "路径 C 跨界混搭最优解：ego-browser 实采桌面端高清真实操作界面 + Remotion 统一变换容器（RedCallout 动态手绘红框 + CursorPointer 虚拟鼠标点击波纹 + 镜头平滑缩放聚焦）+ 顶部 4 步明黄进度导航栏 + 底部高对比黄底黑字大字幕 + Seed-TTS 3.0 稳重教学男声 + MELO 官方真歌高光与专业导出面板",
+      "styleGrammar": "顶部常驻 4 步进度导航条（当前步高亮明黄 #FACC15）；中间为 100% 真实网页界面统一变换舞台（红框与指针与底图绑定同一缩放平移容器，零像素偏移）；底部居中高对比明黄底黑字粗体短字幕；以零门槛痛点切入，按步骤平滑推镜框选核心交互，中后段切入 MELO 真实原声试听与 12 轨导出/商用版权展示收口。",
+      "referenceExampleOnly": "studio/src/episodes/Orig08AStepGuide.tsx（首期验收样片，仅供理解顶部进度栏、统一缩放红框坐标架构与黄底黑字教程字幕语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/EditorialPrimitives.tsx（MidnightVinylStage）",
+        "studio/src/components/BalancedSubtitle.tsx",
+        "ego-browser（桌面端 1440×860 实采真实步骤截图，自动清理弹窗且零隐私泄露）",
+        "scripts/synthesize-cues.ts（multi_male_taocheng_v3_uranus_bigtts 稳重教学男声）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "极简轻快纯器乐铺底（压低至 ~0.14 不抢教程讲解），第 3 步试听段静音切入 100% 真 MELO 成品歌曲原声高光",
+      "bestAccounts": ["B站/YouTube 保姆级教程与长尾检索号", "微信视频号/抖音横向干货教学与高收藏号"]
     }
   ]
 }
