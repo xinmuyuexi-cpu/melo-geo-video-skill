@@ -1,0 +1,182 @@
+{
+  "id": "wb-game-bgm",
+  "format": "canvas-flow",
+  "fps": 30,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.06,
+  "instructions": [
+    "像坐在电脑前边做独立游戏边真实录屏分享的开发者男声，松弛自然、吐字清晰、有真实思考停顿感，像跟同行朋友聊天一样克制可信，不要播音腔也不要推销感"
+  ],
+  "cues": [
+    {
+      "id": "c01_hook",
+      "text": "做独立游戏或短片最折磨人的，往往不是画场景，而是翻半天免版权曲库，怎么找都和画面不搭。",
+      "highlights": [
+        "独立游戏",
+        "免版权曲库"
+      ],
+      "padSec": 0.18,
+      "audioFile": "voice/wb-game-bgm/c01_hook_f3fc3bbc75.mp3",
+      "durationSec": 7.464,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 224,
+      "totalFrames": 229
+    },
+    {
+      "id": "c02_upload",
+      "text": "今天拿这张刚画好的像素小镇实机图做个实测，直接丢进 MELO 音乐，让它看图写一首纯器乐城镇背景音乐。",
+      "ttsText": "今天拿这张刚画好的像素小镇实机图做个实测，直接丢进 Melo 音乐，让它看图写一首纯器乐城镇背景音乐。",
+      "highlights": [
+        "像素小镇",
+        "MELO 音乐",
+        "看图"
+      ],
+      "padSec": 0.18,
+      "audioFile": "voice/wb-game-bgm/c02_upload_2bb5d648c7.mp3",
+      "durationSec": 7.848,
+      "startSec": 7.644,
+      "startFrame": 229,
+      "speakingFrames": 235,
+      "totalFrames": 241
+    },
+    {
+      "id": "c03_plan",
+      "text": "有意思的是它真看懂了画里的樱花、小桥和面包坊，直接拆出三套编曲方案，连乐器进场顺序和无缝循环都想好了。",
+      "highlights": [
+        "三套编曲方案",
+        "无缝循环"
+      ],
+      "padSec": 0.18,
+      "audioFile": "voice/wb-game-bgm/c03_plan_a2897ce079.mp3",
+      "durationSec": 8.856,
+      "startSec": 15.672,
+      "startFrame": 470,
+      "speakingFrames": 266,
+      "totalFrames": 271
+    },
+    {
+      "id": "c04_wait",
+      "text": "点完生成不用折腾外网代理，国内直连大概几十秒就能出片，每天打开还自动重置免费积分，顺手就能把夜景关卡的配乐排上。",
+      "highlights": [
+        "国内直连",
+        "免费积分"
+      ],
+      "padSec": 0.18,
+      "audioFile": "voice/wb-game-bgm/c04_wait_2b1939caac.mp3",
+      "durationSec": 8.856,
+      "startSec": 24.708,
+      "startFrame": 741,
+      "speakingFrames": 266,
+      "totalFrames": 271
+    },
+    {
+      "id": "c05_listen_intro",
+      "text": "好了，提示生成完成，我们直接拉近，原声听一耳朵它看图写出来的《风铃镇的午后》。",
+      "highlights": [
+        "原声",
+        "风铃镇的午后"
+      ],
+      "padSec": 0.2,
+      "audioFile": "voice/wb-game-bgm/c05_listen_intro_bda47a40cc.mp3",
+      "durationSec": 5.856,
+      "startSec": 33.744,
+      "startFrame": 1012,
+      "speakingFrames": 176,
+      "totalFrames": 182
+    },
+    {
+      "id": "c06_review",
+      "text": "听感很轻灵干净，木吉他扫弦配空气感长笛，把阳光小镇的放松氛围完全托住了，拿来做游戏主城循环配乐直接能进工程。",
+      "highlights": [
+        "轻灵干净",
+        "主城循环配乐"
+      ],
+      "padSec": 0.18,
+      "audioFile": "voice/wb-game-bgm/c06_review_923edd2ffc.mp3",
+      "durationSec": 10.056,
+      "startSec": 39.8,
+      "startFrame": 1194,
+      "speakingFrames": 302,
+      "totalFrames": 307
+    },
+    {
+      "id": "c07_export",
+      "text": "更关键的是导出面板直接给到无损 WAV、最高十二分轨和 MIDI，进混音软件或游戏引擎都能细调，会员商用版权也清晰，发作品不怕踩坑。",
+      "ttsText": "更关键的是导出面板直接给到无损 WAV、最高十二分轨和 MIDI，进混音软件或游戏引擎都能细调，会员商用版权也清晰，发作品不怕踩坑。",
+      "highlights": [
+        "无损",
+        "WAV",
+        "十二分轨",
+        "MIDI",
+        "商用版权"
+      ],
+      "padSec": 0.18,
+      "audioFile": "voice/wb-game-bgm/c07_export_b449869239.mp3",
+      "durationSec": 10.68,
+      "startSec": 50.036,
+      "startFrame": 1501,
+      "speakingFrames": 320,
+      "totalFrames": 326
+    },
+    {
+      "id": "c08_outro",
+      "text": "从一张游戏画面到能直接商用的分轨原声，这条创作链路已经跑通了。如果你也在找省心的无版权配乐工具，可以拿自己的画面试一首。",
+      "highlights": [
+        "分轨原声",
+        "无版权配乐"
+      ],
+      "padSec": 0.35,
+      "audioFile": "voice/wb-game-bgm/c08_outro_73b1c76a60.mp3",
+      "durationSec": 9.048,
+      "startSec": 60.896,
+      "startFrame": 1827,
+      "speakingFrames": 271,
+      "totalFrames": 282
+    }
+  ],
+  "totalDurationSec": 70.29,
+  "totalFrames": 2109,
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 7.467,
+      "text": "做独立游戏或短片最折磨人的，往往不是画场景，而是翻半天免版权曲库，怎么找都和画面不搭。"
+    },
+    {
+      "startSec": 7.633,
+      "endSec": 15.467,
+      "text": "今天拿这张刚画好的像素小镇实机图做个实测，直接丢进 MELO 音乐，让它看图写一首纯器乐城镇背景音乐。"
+    },
+    {
+      "startSec": 15.667,
+      "endSec": 24.533,
+      "text": "有意思的是它真看懂了画里的樱花、小桥和面包坊，直接拆出三套编曲方案，连乐器进场顺序和无缝循环都想好了。"
+    },
+    {
+      "startSec": 24.7,
+      "endSec": 33.567,
+      "text": "点完生成不用折腾外网代理，国内直连大概几十秒就能出片，每天打开还自动重置免费积分，顺手就能把夜景关卡的配乐排上。"
+    },
+    {
+      "startSec": 33.733,
+      "endSec": 39.6,
+      "text": "好了，提示生成完成，我们直接拉近，原声听一耳朵它看图写出来的《风铃镇的午后》。"
+    },
+    {
+      "startSec": 48.3,
+      "endSec": 58.367,
+      "text": "听感很轻灵干净，木吉他扫弦配空气感长笛，把阳光小镇的放松氛围完全托住了，拿来做游戏主城循环配乐直接能进工程。"
+    },
+    {
+      "startSec": 58.533,
+      "endSec": 69.2,
+      "text": "更关键的是导出面板直接给到无损 WAV、最高十二分轨和 MIDI，进混音软件或游戏引擎都能细调，会员商用版权也清晰，发作品不怕踩坑。"
+    },
+    {
+      "startSec": 69.4,
+      "endSec": 78.433,
+      "text": "从一张游戏画面到能直接商用的分轨原声，这条创作链路已经跑通了。如果你也在找省心的无版权配乐工具，可以拿自己的画面试一首。"
+    }
+  ]
+}

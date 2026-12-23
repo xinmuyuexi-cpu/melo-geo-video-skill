@@ -1,0 +1,63 @@
+{
+  "id": "grid-versus-suno-melo",
+  "aspect": "9:16",
+  "presenterGender": "male",
+  "presenterPrompt": "Vertical 9:16 candid studio medium close-up portrait of a sharp, approachable 27-year-old Chinese male tech and music production reviewer sitting at a dark walnut wooden desk, wearing slim rectangular black-framed glasses and a minimalist matte pure black crew-neck long-sleeve knit sweater, clean short styled dark hair, warm natural skin texture, looking directly into the camera lens with a confident friendly expression, hands resting naturally on the desk. Moody dark acoustic studio background softly out of focus with dark matte slatted acoustic panels, a pair of warm amber-lit studio headphones resting on a stand, a sleek matte black studio monitor speaker silhouette, and a softly blurred computer monitor showing subtle abstract dark emerald-gold audio waves. Soft directional key light from front-left, subtle warm rim light on shoulders and hair for crisp edge separation, 50mm lens f/1.8 shallow depth of field, authentic cinema documentary color grading, ultra-sharp eyes, no text, no logos, no UI overlays.",
+  "voiceSpeaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "voiceSpeed": 1.08,
+  "voiceInstructions": [
+    "Crisp, confident, rhythmic young Chinese male tech and audio reviewer speaking clearly and briskly like a top short-video gadget host, close-mic studio dry vocal, energetic yet objective, no background music."
+  ],
+  "voiceRefText": "国产和海外的AI写歌软件现在竞争非常激烈，今天我们直接拆开核心强项，帮你一分钟选对不踩坑。",
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 4,
+      "spokenLine": "AI写歌软件现在是真的卷。",
+      "actionDesc": "他坐姿挺拔直视镜头，右手干脆利落地抬起在胸前轻挥强调，眼神笃定有网感，",
+      "taskId": "51235513-615a-4347-9458-d45980202a09",
+      "localFile": "h3/grid-versus-suno-melo/h01.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_baad94981a0b45ef51becf4bb2e45d0b/video.mp4",
+      "actualDurationSec": 4.459,
+      "seed": 1732793512
+    },
+    {
+      "id": "h02",
+      "duration": 6,
+      "spokenLine": "到底谁更好用呢？今天直接给你说清楚各自的强项。",
+      "actionDesc": "前半句他右手轻托下巴微微歪头思考发问，后半句立刻放下手自然摊开双掌面向镜头干脆定调，",
+      "taskId": "896be240-2d6c-4769-9b32-49c1408c3734",
+      "localFile": "h3/grid-versus-suno-melo/h02.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_ae51121e514d2095f53085c97b4bf65b/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 997784598
+    },
+    {
+      "id": "h03",
+      "duration": 8,
+      "spokenLine": "怎么选？主做英文流行和欧美编曲，选Suno；写中文国风、要十二分轨和国内合规商用，直接选麦乐。",
+      "actionDesc": "开场微微前倾反问，接着双手随节奏一左一右自然比划对比两种方案，表情干练利落充满说服力，",
+      "taskId": "340cfca1-9790-4c0b-95bd-ad6f810421d6",
+      "localFile": "h3/grid-versus-suno-melo/h03.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_cef94c6fc7db6357f03db80e938525b7/video.mp4",
+      "actualDurationSec": 8,
+      "seed": 1489634795
+    },
+    {
+      "id": "h04",
+      "duration": 5,
+      "spokenLine": "关注我，下期带你实测更多好用的AI创作工具。",
+      "actionDesc": "他露出真诚轻松的微笑，右手自然抬起向镜头致意收尾，",
+      "taskId": "cbbcf7ab-1b0a-48a0-9846-b6e669a357ac",
+      "localFile": "h3/grid-versus-suno-melo/h04.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_2a07336dc6da0b6ed3513e97d9be2f8c/video.mp4",
+      "actualDurationSec": 5.175,
+      "seed": 2085184310
+    }
+  ],
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/9-ed593d4f-acfb-4ab1-a446-30637416b326.png",
+  "presenterLocalFile": "h3/grid-versus-suno-melo/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/grid-versus-suno-melo/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/e891c260-32df-47b3-a99d-b5a952bbc0e4.mp3",
+  "voiceRefLocalFile": "h3/grid-versus-suno-melo/voice_ref.mp3"
+}

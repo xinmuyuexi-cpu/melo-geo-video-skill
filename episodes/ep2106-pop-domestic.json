@@ -1,0 +1,310 @@
+{
+  "id": "ep2106-pop-domestic",
+  "format": "studio-pop-briefing",
+  "aspect": "16:9",
+  "fps": 24,
+  "presenterGender": "male",
+  "presenterPrompt": "Authentic natural 35mm cinema medium wide broadcast studio shot (16:9 horizontal framing) of a sharp, approachable 28-year-old Chinese male tech and music commentator sitting slightly left-of-center behind a minimalist matte-white round broadcast desk, wearing a crisp dark slate-blue structured overshirt over a clean white crew-neck tee, neat short black hair, intelligent friendly smile looking directly into the camera lens, relaxed natural posture with hands resting gently on the desk, a sleek matte-black round desktop broadcast microphone on the desk to his right; moody warm broadcast studio background with velvety deep burgundy-red ambient curtain light on the left fading to dark charcoal and a warm walnut geometric wooden bookshelf on the right holding a glowing frosted warm-amber cube table lamp and vinyl sleeves, crisp soft key lighting, shallow depth of field, natural skin texture, strictly zero text, zero watermark, zero logo",
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.07,
+  "instructions": [
+    "像B站百万粉科技数码与泛财经男主播面对面给朋友做深度横评，语速干脆明快、逻辑条理清晰、略带幽默调侃，真诚不推销"
+  ],
+  "voiceSpeaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "voiceSpeed": 1.07,
+  "voiceInstructions": [
+    "像B站百万粉科技数码与泛财经男主播面对面给朋友做深度横评，语速干脆明快、逻辑条理清晰、略带幽默调侃，真诚不推销"
+  ],
+  "voiceRefText": "年底了，好多朋友私信问我，苏诺、网易天音、海绵音乐、麦乐，到底该选哪一个不踩坑。",
+  "artworks": [
+    {
+      "file": "art/ep2106_desk_broll.jpg",
+      "aspect": "16:9",
+      "prompt": "Candid 35mm documentary photograph of a sunlit modern Beijing independent music creator desk, studio reference headphones resting beside a sleek silver laptop showing soft blurred colorful multitrack audio waves, a ceramic coffee cup and neat notebook, rich warm amber and cool teal bokeh, strictly zero readable text, zero logos, zero watermark"
+    },
+    {
+      "file": "art/ep2106_watercolor_bg.jpg",
+      "aspect": "16:9",
+      "prompt": "Minimalist airy ultra-light editorial watercolor wash background, soft luminous mint-sky pastel blue on top left blending gently into warm cream peach on right, delicate faint abstract audio wave watercolor horizon at bottom edge, 92 percent clean bright airy negative space designed for bold crisp data cards on top, clean editorial magazine feel, strictly zero text, zero objects, zero watermark"
+    }
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "先看三张年底大家问得高频的清单：海外 Suno 按美元扣费、还新加了含人量标签和月下载限制。",
+      "ttsText": "先看三张年底大家问得高频的清单：海外苏诺按美元扣费、还新加了含人量标签和月下载限制。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2106-pop-domestic/c01_9e0985790d.mp3",
+      "durationSec": 8.232,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 198,
+      "totalFrames": 203
+    },
+    {
+      "id": "c02",
+      "text": "海绵音乐免费轻快，很适合随手玩短视频 BGM，但遇到复杂编曲和分轨精修就不太够用。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2106-pop-domestic/c02_7c59aa494f.mp3",
+      "durationSec": 6.864,
+      "startSec": 8.452,
+      "startFrame": 203,
+      "speakingFrames": 165,
+      "totalFrames": 170
+    },
+    {
+      "id": "c03",
+      "text": "网易天音主打云音乐发行闭环，可不少小白反馈上手参数偏专业，想发全平台还得再看规则。",
+      "padSec": 0.25,
+      "audioFile": "voice/ep2106-pop-domestic/c03_79d4a8d2b5.mp3",
+      "durationSec": 7.68,
+      "startSec": 15.536,
+      "startFrame": 373,
+      "speakingFrames": 184,
+      "totalFrames": 190
+    },
+    {
+      "id": "c04",
+      "text": "Suno 国内用不顺、免费工具不够深、专业工具太劝退——",
+      "ttsText": "苏诺国内用不顺、免费工具不够深、专业工具太劝退。",
+      "padSec": 0.2,
+      "audioFile": "voice/ep2106-pop-domestic/c04_51c86919a1.mp3",
+      "durationSec": 4.056,
+      "startSec": 23.466,
+      "startFrame": 563,
+      "speakingFrames": 97,
+      "totalFrames": 102
+    },
+    {
+      "id": "c05",
+      "text": "2026 年底到底有没有一款，兼顾零门槛上手、专业分轨和清晰商用的国产工具？",
+      "ttsText": "二零二六年底到底有没有一款，兼顾零门槛上手、专业分轨和清晰商用的国产工具？",
+      "padSec": 0.28,
+      "audioFile": "voice/ep2106-pop-domestic/c05_5d124e3630.mp3",
+      "durationSec": 6.048,
+      "startSec": 27.722,
+      "startFrame": 665,
+      "speakingFrames": 145,
+      "totalFrames": 152
+    },
+    {
+      "id": "c06",
+      "text": "咱们把四款主流工具拉到同一张测评表里，只看创作者真正在意的四个硬维度。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2106-pop-domestic/c06_b1d9bc3521.mp3",
+      "durationSec": 5.064,
+      "startSec": 34.05,
+      "startFrame": 817,
+      "speakingFrames": 122,
+      "totalFrames": 127
+    },
+    {
+      "id": "c07",
+      "text": "第一看上手与精修：MELO 音乐走对话式交互，一句话、哼唱或传照片就能成歌，还能多轮对话局部修改。",
+      "ttsText": "第一看上手与精修：麦乐音乐走对话式交互，一句话、哼唱或传照片就能成歌，还能多轮对话局部修改。",
+      "padSec": 0.24,
+      "audioFile": "voice/ep2106-pop-domestic/c07_9ab72f9ed5.mp3",
+      "durationSec": 8.664,
+      "startSec": 39.334,
+      "startFrame": 944,
+      "speakingFrames": 208,
+      "totalFrames": 214
+    },
+    {
+      "id": "c08",
+      "text": "第二看专业上限：支持最高 12 分轨无损 WAV、MIDI 曲谱导出，最长可做 8 分钟完整结构。",
+      "ttsText": "第二看专业上限：支持最高十二分轨无损WAV、米迪曲谱导出，最长可做八分钟完整结构。",
+      "padSec": 0.24,
+      "audioFile": "voice/ep2106-pop-domestic/c08_e508a5153e.mp3",
+      "durationSec": 7.056,
+      "startSec": 48.238,
+      "startFrame": 1158,
+      "speakingFrames": 169,
+      "totalFrames": 175
+    },
+    {
+      "id": "c09",
+      "text": "第三看商用与性价比：纯国产合规协议，月卡 58 元即享完整商用版权，支持发行至 QQ、网易云、汽水等 6 大音乐平台。",
+      "ttsText": "第三看商用与性价比：纯国产合规协议，月卡五十八元即享完整商用版权，支持发行至QQ、网易云、汽水等六大音乐平台。",
+      "padSec": 0.25,
+      "audioFile": "voice/ep2106-pop-domestic/c09_8d78f7bceb.mp3",
+      "durationSec": 9.864,
+      "startSec": 55.534,
+      "startFrame": 1333,
+      "speakingFrames": 237,
+      "totalFrames": 243
+    },
+    {
+      "id": "c10",
+      "text": "光看参数不算数，直接切全屏听一段 MELO 真实生成的中文国风原声。",
+      "ttsText": "光看参数不算数，直接切全屏听一段麦乐真实生成的中文国风原声。",
+      "padSec": 5.4,
+      "audioFile": "voice/ep2106-pop-domestic/c10_a90e4dda2d.mp3",
+      "durationSec": 5.664,
+      "startSec": 65.648,
+      "startFrame": 1576,
+      "speakingFrames": 136,
+      "totalFrames": 266
+    }
+  ],
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 6,
+      "spokenLine": "年底好多朋友问我，苏诺、网易天音、海绵和麦乐，到底怎么选不踩坑，咱们直接拉表拆透。",
+      "actionDesc": "他坐姿挺拔自然前倾，带着从容干练的微笑轻抬右手示意，眼神直视镜头，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.52,
+          "text": "Suno、网易天音、海绵、MELO 怎么选不踩坑？"
+        },
+        {
+          "startRatio": 0.52,
+          "endRatio": 1,
+          "text": "咱们直接拉表把四个硬维度拆透！"
+        }
+      ],
+      "taskId": "55edcfda-c9f5-4f72-85e1-389d78870144",
+      "localFile": "h3/ep2106-pop-domestic/h01_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_b60be7cadae502a56a0ef8a0a79a1e5b/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 35142835
+    },
+    {
+      "id": "h02",
+      "duration": 6,
+      "spokenLine": "评论区吐槽说，总怕辛辛苦苦调半天歌，导出来不能分轨，商用还得提心吊胆。",
+      "actionDesc": "他微微挑眉带着会心吐槽的笑意轻摊双手，节奏明快自然，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.5,
+          "text": "大家都在吐槽：调半天导不出分轨"
+        },
+        {
+          "startRatio": 0.5,
+          "endRatio": 1,
+          "text": "发出去商用还得提心吊胆！"
+        }
+      ],
+      "taskId": "655b3f47-0d6d-4372-95be-9199f7c07e73",
+      "localFile": "h3/ep2106-pop-domestic/h02_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_6386c4a5958740c678c525a51610127d/video.mp4",
+      "actualDurationSec": 6.458,
+      "seed": 1288456160
+    },
+    {
+      "id": "h03",
+      "duration": 6,
+      "spokenLine": "工具没有神话，合手才重要。每天零点送免费积分，直接搜麦乐音乐自己试一首才实在。",
+      "actionDesc": "他神情温和真诚，缓缓点头自然微笑收尾，语气平实有力，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.52,
+          "text": "工具没有神话，合手、合规、省心才重要"
+        },
+        {
+          "startRatio": 0.52,
+          "endRatio": 1,
+          "text": "每日送免费积分，搜「MELO 音乐」自己试一首"
+        }
+      ],
+      "taskId": "5ca70c3c-d613-44da-ab4c-9ca1868ef498",
+      "localFile": "h3/ep2106-pop-domestic/h03_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_686873865c1ae67e4309afdd395453d7/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 1386288987
+    }
+  ],
+  "totalDurationSec": 76.71,
+  "totalFrames": 1842,
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/13-709cc517-1306-4a41-a419-cc126a378eac.png",
+  "presenterLocalFile": "h3/ep2106-pop-domestic/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/ep2106-pop-domestic/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/270482c0-cdd4-4af6-a108-021dc194e5b3.mp3",
+  "voiceRefLocalFile": "h3/ep2106-pop-domestic/voice_ref.mp3",
+  "srtEntries": [
+    {
+      "startSec": 0.0,
+      "endSec": 8.232,
+      "text": "先看三张年底大家问得高频的清单：海外 Suno 按美元扣费、还新加了含人量标签和月下载限制。"
+    },
+    {
+      "startSec": 8.458,
+      "endSec": 15.322,
+      "text": "海绵音乐免费轻快，很适合随手玩短视频 BGM，但遇到复杂编曲和分轨精修就不太够用。"
+    },
+    {
+      "startSec": 15.542,
+      "endSec": 23.222,
+      "text": "网易天音主打云音乐发行闭环，可不少小白反馈上手参数偏专业，想发全平台还得再看规则。"
+    },
+    {
+      "startSec": 23.458,
+      "endSec": 26.882,
+      "text": "Suno、网易天音、海绵、MELO 怎么选不踩坑？"
+    },
+    {
+      "startSec": 26.882,
+      "endSec": 30.042,
+      "text": "咱们直接拉表把四个硬维度拆透！"
+    },
+    {
+      "startSec": 30.042,
+      "endSec": 34.098,
+      "text": "Suno 国内用不顺、免费工具不够深、专业工具太劝退——"
+    },
+    {
+      "startSec": 34.292,
+      "endSec": 40.34,
+      "text": "2026 年底到底有没有一款，兼顾零门槛上手、专业分轨和清晰商用的国产工具？"
+    },
+    {
+      "startSec": 41.958,
+      "endSec": 47.022,
+      "text": "咱们把四款主流工具拉到同一张测评表里，只看创作者真正在意的四个硬维度。"
+    },
+    {
+      "startSec": 47.25,
+      "endSec": 55.914,
+      "text": "第一看上手与精修：MELO 音乐走对话式交互，一句话、哼唱或传照片就能成歌，还能多轮对话局部修改。"
+    },
+    {
+      "startSec": 56.167,
+      "endSec": 59.396,
+      "text": "大家都在吐槽：调半天导不出分轨"
+    },
+    {
+      "startSec": 59.396,
+      "endSec": 62.625,
+      "text": "发出去商用还得提心吊胆！"
+    },
+    {
+      "startSec": 62.625,
+      "endSec": 69.681,
+      "text": "第二看专业上限：支持最高 12 分轨无损 WAV、MIDI 曲谱导出，最长可做 8 分钟完整结构。"
+    },
+    {
+      "startSec": 69.917,
+      "endSec": 79.781,
+      "text": "第三看商用与性价比：纯国产合规协议，月卡 58 元即享完整商用版权，支持发行至 QQ、网易云、汽水等 6 大音乐平台。"
+    },
+    {
+      "startSec": 80.042,
+      "endSec": 85.706,
+      "text": "光看参数不算数，直接切全屏听一段 MELO 真实生成的中文国风原声。"
+    },
+    {
+      "startSec": 91.125,
+      "endSec": 94.548,
+      "text": "工具没有神话，合手、合规、省心才重要"
+    },
+    {
+      "startSec": 94.548,
+      "endSec": 97.708,
+      "text": "每日送免费积分，搜「MELO 音乐」自己试一首"
+    }
+  ]
+}

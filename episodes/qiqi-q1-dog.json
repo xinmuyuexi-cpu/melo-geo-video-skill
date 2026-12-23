@@ -1,0 +1,101 @@
+{
+  "id": "qiqi-q1",
+  "fps": 24,
+  "hostImg": "h3/qiqi-b5/q1_host_hoodie.jpg",
+  "dogImg": "art/qiqi-b5/q1_dog_door.jpg",
+  "meloHomeImg": "real_ui/orig09a_melo_home.png",
+  "meloExportImg": "real_ui/orig09a_melo_export.png",
+  "meloTrackFile": "music/qiqi-b5/q1_melo_mydog.m4a",
+  "meloTrackDurationSec": 14.5,
+  "bgmFile": "bgm/qiqi_vlog_lofi_v1.m4a",
+  "clips": [
+    {
+      "id": "q1_c1",
+      "durationSec": 7.25,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 3.77,
+          "text": "你有没有想过，把毛孩子在门口等你的样子"
+        },
+        {
+          "startSec": 3.77,
+          "endSec": 7.15,
+          "text": "直接写成一首专属它的歌？"
+        }
+      ],
+      "file": "h3/qiqi-b5/q1_c1_norm.mp4"
+    },
+    {
+      "id": "q1_c2",
+      "durationSec": 7.958,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 4.13816,
+          "text": "不用懂乐理，打开 MELO 音乐把大白话发过去"
+        },
+        {
+          "startSec": 4.13816,
+          "endSec": 7.8580000000000005,
+          "text": "选个治愈木吉他风，一分钟真就唱出来了"
+        }
+      ],
+      "file": "h3/qiqi-b5/q1_c2_norm.mp4"
+    },
+    {
+      "id": "q1_c3",
+      "durationSec": 5.9,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 2.7140000000000004,
+          "text": "听完这一段我都差点破防"
+        },
+        {
+          "startSec": 2.7140000000000004,
+          "endSec": 5.800000000000001,
+          "text": "想把谁的故事写成歌，评论区告诉我"
+        }
+      ],
+      "file": "h3/qiqi-b5/q1_c3_norm.mp4"
+    }
+  ],
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 3.77,
+      "text": "你有没有想过，把毛孩子在门口等你的样子"
+    },
+    {
+      "startSec": 3.77,
+      "endSec": 7.15,
+      "text": "直接写成一首专属它的歌？"
+    },
+    {
+      "startSec": 7.25,
+      "endSec": 11.38816,
+      "text": "不用懂乐理，打开 MELO 音乐把大白话发过去"
+    },
+    {
+      "startSec": 11.38816,
+      "endSec": 15.108,
+      "text": "选个治愈木吉他风，一分钟真就唱出来了"
+    },
+    {
+      "startSec": 15.408,
+      "endSec": 29.407999999999998,
+      "text": "[MELO 音乐真实原声] My Dog at the Door"
+    },
+    {
+      "startSec": 29.708,
+      "endSec": 32.422,
+      "text": "听完这一段我都差点破防"
+    },
+    {
+      "startSec": 32.422,
+      "endSec": 35.507999999999996,
+      "text": "想把谁的故事写成歌，评论区告诉我"
+    }
+  ]
+}

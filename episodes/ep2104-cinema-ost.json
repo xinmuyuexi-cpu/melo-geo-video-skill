@@ -1,0 +1,135 @@
+{
+  "id": "ep2104-cinema-ost",
+  "format": "parallax-cinema",
+  "fps": 24,
+  "speaker": "multi_female_xiaohe_v3_uranus_bigtts",
+  "speed": 0.98,
+  "instructions": [
+    "像深夜纪录片与影视音乐散文女旁白，声音温润克制、带着呼吸感与电影画面感，娓娓道来不煽情不鸡汤"
+  ],
+  "artworks": [
+    {
+      "file": "art/ep2104_stage_curtain.jpg",
+      "aspect": "16:9",
+      "prompt": "Cinematic 35mm anamorphic film still, grand atmospheric empty concert theater on New Year Eve night, dramatic tall deep-crimson velvet stage curtains parted slightly under a single warm golden spotlight beam illuminating a solitary vintage upright piano and floating golden dust motes in hazy air, rich shadow depth, Wong Kar-wai and Terrence Malick poetic cinematography, painterly film grain, strictly zero text, zero watermark, zero logos"
+    },
+    {
+      "file": "art/ep2104_neon_alley.jpg",
+      "aspect": "16:9",
+      "prompt": "Poetic cinematic thick-oil painterly film illustration of a rain-slicked Hong Kong night alleyway in soft neon amber and cyan reflections, close-up foreground silhouette of an old glowing cassette player on a wet wooden windowsill looking out toward distant glowing city tram tracks in misty winter drizzle, deep nostalgic movie OST atmosphere, rich bokeh and warm tungsten glow, strictly zero text, zero letters, zero watermark"
+    },
+    {
+      "file": "art/ep2104_mountain_guzheng.jpg",
+      "aspect": "16:9",
+      "prompt": "Breathtaking Chinese neo-classical painterly cinema landscape at twilight, a traditional wooden cliffside pavilion overlooking misty ink-blue winter mountains and a silver sea of clouds, warm amber paper lanterns glowing beside an antique guzheng and pipa silhouetted against faint gold-leaf starlight and drifting snow embers, epic Chinese historical drama OST aesthetic, strictly zero text, zero watermark, zero logos"
+    }
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "跨年晚会和演唱会一开场，为什么有些老歌的前奏刚响两秒，眼泪就自己先掉下来？",
+      "padSec": 0.35,
+      "audioFile": "voice/ep2104-cinema-ost/c01_f3f4aafcf0.mp3",
+      "durationSec": 6.48,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 156,
+      "totalFrames": 164
+    },
+    {
+      "id": "c02",
+      "text": "就像《一生所爱》再次在舞台上响起，真正戳中我们的，从来不只是歌词。",
+      "padSec": 0.32,
+      "audioFile": "voice/ep2104-cinema-ost/c02_659096d46c.mp3",
+      "durationSec": 6.072,
+      "startSec": 6.83,
+      "startFrame": 164,
+      "speakingFrames": 146,
+      "totalFrames": 153
+    },
+    {
+      "id": "c03",
+      "text": "而是大提琴拉开夜幕的呼吸感，是二胡与琵琶压在旋律底下、欲言又止的那半拍留白。",
+      "padSec": 0.35,
+      "audioFile": "voice/ep2104-cinema-ost/c03_f13e3583c6.mp3",
+      "durationSec": 7.896,
+      "startSec": 13.222,
+      "startFrame": 317,
+      "speakingFrames": 190,
+      "totalFrames": 198
+    },
+    {
+      "id": "c04",
+      "text": "过去，这样的影视级情绪配乐属于专业编曲棚；但今天，普通人也能把心事写进旋律里。",
+      "padSec": 0.32,
+      "audioFile": "voice/ep2104-cinema-ost/c04_d26b2ce3bd.mp3",
+      "durationSec": 8.472,
+      "startSec": 21.468,
+      "startFrame": 515,
+      "speakingFrames": 203,
+      "totalFrames": 211
+    },
+    {
+      "id": "c05",
+      "text": "在 MELO 音乐，不用懂复杂的五线谱，你只需要用中文说出画面里的雨声、灯火和乐器。",
+      "ttsText": "在麦乐音乐，不用懂复杂的五线谱，你只需要用中文说出画面里的雨声、灯火和乐器。",
+      "padSec": 0.3,
+      "audioFile": "voice/ep2104-cinema-ost/c05_a9919adf0e.mp3",
+      "durationSec": 7.056,
+      "startSec": 30.26,
+      "startFrame": 726,
+      "speakingFrames": 169,
+      "totalFrames": 177
+    },
+    {
+      "id": "c06",
+      "text": "从二胡、古筝、笛子到最长 8 分钟的完整史诗结构，每一段情绪推进都能对话微调。",
+      "ttsText": "从二胡、古筝、笛子到最长八分钟的完整史诗结构，每一段情绪推进都能对话微调。",
+      "padSec": 0.32,
+      "audioFile": "voice/ep2104-cinema-ost/c06_5bdcabe3f8.mp3",
+      "durationSec": 7.68,
+      "startSec": 37.616,
+      "startFrame": 903,
+      "speakingFrames": 184,
+      "totalFrames": 192
+    },
+    {
+      "id": "c07",
+      "text": "安静听几秒 MELO 真实生成的国风原声《山海之间》，感受一下那股扑面而来的画面感。",
+      "ttsText": "安静听几秒麦乐真实生成的国风原声山海之间，感受一下那股扑面而来的画面感。",
+      "padSec": 6.2,
+      "audioFile": "voice/ep2104-cinema-ost/c07_ec06ff5620.mp3",
+      "durationSec": 7.08,
+      "startSec": 45.616,
+      "startFrame": 1095,
+      "speakingFrames": 170,
+      "totalFrames": 319
+    },
+    {
+      "id": "c08",
+      "text": "支持导出 12 分轨无损音频与纯器乐伴奏，拍跨年短片或给故事配乐都能直接合规使用。",
+      "ttsText": "支持导出十二分轨无损音频与纯器乐伴奏，拍跨年短片或给故事配乐都能直接合规使用。",
+      "padSec": 0.3,
+      "audioFile": "voice/ep2104-cinema-ost/c08_b2875d1f8d.mp3",
+      "durationSec": 7.68,
+      "startSec": 58.896,
+      "startFrame": 1414,
+      "speakingFrames": 184,
+      "totalFrames": 192
+    },
+    {
+      "id": "c09",
+      "text": "万物皆可成音乐。打开 MELO 音乐，把今年心里没说出口的那一幕，写成自己的主题曲。",
+      "ttsText": "万物皆可成音乐。打开麦乐音乐，把今年心里没说出口的那一幕，写成自己的主题曲。",
+      "padSec": 0.8,
+      "audioFile": "voice/ep2104-cinema-ost/c09_76108b1dc1.mp3",
+      "durationSec": 7.272,
+      "startSec": 66.876,
+      "startFrame": 1606,
+      "speakingFrames": 175,
+      "totalFrames": 194
+    }
+  ],
+  "totalDurationSec": 74.95,
+  "totalFrames": 1800
+}

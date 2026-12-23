@@ -1,0 +1,19 @@
+{
+  "artworks": [
+    {
+      "file": "art/wb-game-bgm/pixel_village_scene.jpg",
+      "aspect": "16:9",
+      "prompt": "Charming original 2D top-down 16-bit cozy pixel art indie RPG game screenshot, sunlit emerald meadow and cobbled village square with a wooden bakery, blooming cherry trees, sparkling brook with a tiny stone bridge, cute pixel adventurers and a ginger cat near a campfire, crisp vibrant pixel art sprites like Stardew Valley meets Eastward, subtle retro pixel game HUD in top-left corner with pixel heart icons and gold coin counter, clean composition, ultra sharp pixel art, no watermarks, no gibberish text"
+    },
+    {
+      "file": "art/wb-game-bgm/pixel_boss_forest.jpg",
+      "aspect": "16:9",
+      "prompt": "Atmospheric original 2D pixel art indie game scene, twilight glowing crystal forest ruins with ancient floating lantern stones, fireflies, a tiny pixel mage standing on a mossy cliff looking at a starry indigo sky, rich teal and warm amber lighting, crisp 16-bit indie RPG art style, ultra detailed, no text, no watermarks"
+    },
+    {
+      "file": "art/wb-game-bgm/workbench_wallpaper.jpg",
+      "aspect": "16:9",
+      "prompt": "Minimalist luxury dark macOS desktop wallpaper, abstract smooth flowing silk mesh gradient in deep obsidian midnight charcoal, muted pine emerald and faint warm gold twilight glow, ultra subtle fine film grain, serene studio creative workstation aesthetic, completely clean with zero icons zero text zero windows"
+    }
+  ]
+}

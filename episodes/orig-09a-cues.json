@@ -1,0 +1,223 @@
+{
+  "id": "orig-09a-trailer-tutorial",
+  "format": "canvas-flow",
+  "fps": 24,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.08,
+  "instructions": [
+    "语气利落有活力，前段像高能电影预告科技博主充满张力，中段切到保姆级干货实操时亲切清晰、重点词干脆，绝不拖泥带水"
+  ],
+  "cues": [
+    {
+      "id": "c01_hook",
+      "text": "用 AI 写歌，还在翻墙查字典、切软件背英文提示词？今天带你换一种更爽的玩法。",
+      "ttsText": "用 AI 写歌，还在翻墙查字典、切软件背英文提示词？今天带你换一种更爽的玩法。",
+      "padSec": 0.14,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c01_hook_426defddc8.mp3",
+      "durationSec": 6.672,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 160,
+      "totalFrames": 163
+    },
+    {
+      "id": "c02_one_line",
+      "text": "打开 MELO，全中文界面国内直连，一句话就能直接生成词曲编唱全套完整歌曲。",
+      "ttsText": "打开麦乐，全中文界面国内直连，一句话就能直接生成词曲编唱全套完整歌曲。",
+      "padSec": 0.14,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c02_one_line_8ffda7c31c.mp3",
+      "durationSec": 7.488,
+      "startSec": 6.812,
+      "startFrame": 163,
+      "speakingFrames": 180,
+      "totalFrames": 183
+    },
+    {
+      "id": "c03_genres",
+      "text": "不管流行、摇滚、说唱、国风、电影配乐还是方言民谣，你想要什么感觉，直接用中文告诉它。",
+      "ttsText": "不管流行、摇滚、说唱、国风、电影配乐还是方言民谣，你想要什么感觉，直接用中文告诉它。",
+      "padSec": 0.14,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c03_genres_0e868aa00a.mp3",
+      "durationSec": 8.856,
+      "startSec": 14.44,
+      "startFrame": 346,
+      "speakingFrames": 213,
+      "totalFrames": 216
+    },
+    {
+      "id": "c04_team_vs_solo",
+      "text": "以前做一首歌，得凑齐作词、作曲、编曲一整套专业团队；现在零乐理基础，一个人三分钟就能搞定。",
+      "ttsText": "以前做一首歌，得凑齐作词、作曲、编曲一整套专业团队；现在零乐理基础，一个人三分钟就能搞定。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c04_team_vs_solo_f944b0d0c4.mp3",
+      "durationSec": 9.264,
+      "startSec": 23.436,
+      "startFrame": 562,
+      "speakingFrames": 222,
+      "totalFrames": 227
+    },
+    {
+      "id": "c05_bridge",
+      "text": "话不多说，接下来按这四步走，带你从零做出一首能听、能改、还能商用的完整中文歌。",
+      "ttsText": "话不多说，接下来按这四步走，带你从零做出一首能听、能改、还能商用的完整中文歌。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c05_bridge_10e13c5c26.mp3",
+      "durationSec": 7.056,
+      "startSec": 32.88,
+      "startFrame": 789,
+      "speakingFrames": 169,
+      "totalFrames": 175
+    },
+    {
+      "id": "c06_step1_formula",
+      "text": "第一步，套用这个万能中文公式：场景情绪、曲风、乐器和人声。不用去翻译软件翻英文，直接填进输入框点开始。",
+      "ttsText": "第一步，套用这个万能中文公式：场景情绪、曲风、乐器和人声。不用去翻译软件翻英文，直接填进输入框点开始。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c06_step1_formula_d324bcae29.mp3",
+      "durationSec": 11.28,
+      "startSec": 40.156,
+      "startFrame": 964,
+      "speakingFrames": 271,
+      "totalFrames": 275
+    },
+    {
+      "id": "c07_step2_plan",
+      "text": "第二步，MELO 会像专业制作人一样先给你三个编曲方向，连速度、乐器分工和唱法都搭好了，挑中意的一键选定。",
+      "ttsText": "第二步，麦乐会像专业制作人一样先给你三个编曲方向，连速度、乐器分工和唱法都搭好了，挑中意的一键选定。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c07_step2_plan_3ac3745e1b.mp3",
+      "durationSec": 8.424,
+      "startSec": 51.596,
+      "startFrame": 1239,
+      "speakingFrames": 202,
+      "totalFrames": 206
+    },
+    {
+      "id": "c08_step3_refine",
+      "text": "第三步，完整歌词和专业风格标签会自动补齐。哪句不顺口，直接在对话框里提意见局部精修，满意后点确认生成就行。",
+      "ttsText": "第三步，完整歌词和专业风格标签会自动补齐。哪句不顺口，直接在对话框里提意见局部精修，满意后点确认生成就行。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c08_step3_refine_d2bb487e2d.mp3",
+      "durationSec": 10.248,
+      "startSec": 60.18,
+      "startFrame": 1445,
+      "speakingFrames": 246,
+      "totalFrames": 250
+    },
+    {
+      "id": "c09_listen_intro",
+      "text": "每天登录还会自动重置免费积分，零门槛就能先试听。来，直接听一耳朵刚刚现场写出来的《街角有灯》。",
+      "ttsText": "每天登录还会自动重置免费积分，零门槛就能先试听。来，直接听一耳朵刚刚现场写出来的街角有灯。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c09_listen_intro_0a179dc8e3.mp3",
+      "durationSec": 9.096,
+      "startSec": 70.588,
+      "startFrame": 1695,
+      "speakingFrames": 218,
+      "totalFrames": 224
+    },
+    {
+      "id": "c10_step4_export",
+      "text": "第四步，听完满意直接导出。不仅支持无损 WAV、MIDI 和最高十二分轨，开通会员还享有完整商用版权，可直接配视频或上架各大音乐平台。",
+      "ttsText": "第四步，听完满意直接导出。不仅支持无损音频、米迪和最高十二分轨，开通会员还享有完整商用版权，可直接配视频或上架各大音乐平台。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c10_step4_export_89ea09e3f0.mp3",
+      "durationSec": 12.072,
+      "startSec": 79.934,
+      "startFrame": 1919,
+      "speakingFrames": 290,
+      "totalFrames": 294
+    },
+    {
+      "id": "c11_outro",
+      "text": "不用折腾英文提示词，也不用担心免费版无法商用。快去把你心里的那段旋律，变成真正属于你的单曲吧。",
+      "ttsText": "不用折腾英文提示词，也不用担心免费版无法商用。快去把你心里的那段旋律，变成真正属于你的单曲吧。",
+      "padSec": 0.3,
+      "audioFile": "voice/orig-09a-trailer-tutorial/c11_outro_1dbc587cda.mp3",
+      "durationSec": 8.64,
+      "startSec": 92.186,
+      "startFrame": 2213,
+      "speakingFrames": 207,
+      "totalFrames": 215
+    }
+  ],
+  "totalDurationSec": 101.13,
+  "totalFrames": 2428,
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 6.667,
+      "text": "用 AI 写歌，还在翻墙查字典、切软件背英文提示词？今天带你换一种更爽的玩法。"
+    },
+    {
+      "startSec": 6.792,
+      "endSec": 14.292,
+      "text": "打开 MELO，全中文界面国内直连，一句话就能直接生成词曲编唱全套完整歌曲。"
+    },
+    {
+      "startSec": 14.417,
+      "endSec": 23.292,
+      "text": "不管流行、摇滚、说唱、国风、电影配乐还是方言民谣，你想要什么感觉，直接用中文告诉它。"
+    },
+    {
+      "startSec": 23.417,
+      "endSec": 32.667,
+      "text": "以前做一首歌，得凑齐作词、作曲、编曲一整套专业团队；现在零乐理基础，一个人三分钟就能搞定。"
+    },
+    {
+      "startSec": 32.833,
+      "endSec": 39.875,
+      "text": "话不多说，接下来按这四步走，带你从零做出一首能听、能改、还能商用的完整中文歌。"
+    },
+    {
+      "startSec": 40.083,
+      "endSec": 51.375,
+      "text": "第一步，套用这个万能中文公式：场景情绪、曲风、乐器和人声。不用去翻译软件翻英文，直接填进输入框点开始。"
+    },
+    {
+      "startSec": 51.542,
+      "endSec": 59.958,
+      "text": "第二步，MELO 会像专业制作人一样先给你三个编曲方向，连速度、乐器分工和唱法都搭好了，挑中意的一键选定。"
+    },
+    {
+      "startSec": 60.125,
+      "endSec": 70.375,
+      "text": "第三步，完整歌词和专业风格标签会自动补齐。哪句不顺口，直接在对话框里提意见局部精修，满意后点确认生成就行。"
+    },
+    {
+      "startSec": 70.542,
+      "endSec": 79.625,
+      "text": "每天登录还会自动重置免费积分，零门槛就能先试听。来，直接听一耳朵刚刚现场写出来的《街角有灯》。"
+    },
+    {
+      "startSec": 80.275,
+      "endSec": 85.675,
+      "text": "♪ 街角有灯 我站在这里"
+    },
+    {
+      "startSec": 85.675,
+      "endSec": 89.275,
+      "text": "♪ 晚风替我把今天 轻轻擦去"
+    },
+    {
+      "startSec": 89.275,
+      "endSec": 92.475,
+      "text": "♪ 不必赶路 也不必说话"
+    },
+    {
+      "startSec": 92.475,
+      "endSec": 98.875,
+      "text": "♪ 就站在光里 站一会儿"
+    },
+    {
+      "startSec": 99.083,
+      "endSec": 111.167,
+      "text": "第四步，听完满意直接导出。不仅支持无损 WAV、MIDI 和最高十二分轨，开通会员还享有完整商用版权，可直接配视频或上架各大音乐平台。"
+    },
+    {
+      "startSec": 111.333,
+      "endSec": 119.958,
+      "text": "不用折腾英文提示词，也不用担心免费版无法商用。快去把你心里的那段旋律，变成真正属于你的单曲吧。"
+    }
+  ]
+}

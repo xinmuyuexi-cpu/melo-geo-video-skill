@@ -1,0 +1,63 @@
+{
+  "id": "orig-daw-stem-01",
+  "title": "谁说AI写歌全是糊成一团的罐头？拆开MELO山海之间多轨直接听",
+  "styleId": "daw-stem-scroll",
+  "aspect": "16:9",
+  "fps": 30,
+  "durationSec": 29.6,
+  "audioFile": "music/daw-stem-01-shanhai.m4a",
+  "trackTitle": "MELO 真实原声 ·《山海之间》",
+  "bpm": 124,
+  "breakSec": 8.45,
+  "dropSec": 9.95,
+  "banners": [
+    {
+      "startSec": 0.0,
+      "endSec": 4.8,
+      "text": "谁说 AI 写歌全是糊成一团的罐头？",
+      "variant": "yellow"
+    },
+    {
+      "startSec": 4.8,
+      "endSec": 8.4,
+      "text": "拆开 MELO《山海之间》多轨直接听",
+      "variant": "yellow"
+    },
+    {
+      "startSec": 8.4,
+      "endSec": 9.95,
+      "text": "注意听下一秒：全轨一起炸开",
+      "variant": "alert"
+    },
+    {
+      "startSec": 9.95,
+      "endSec": 18.2,
+      "text": "这副歌层次，真的不像 AI 糊出来的",
+      "variant": "yellow"
+    },
+    {
+      "startSec": 18.2,
+      "endSec": 26.8,
+      "text": "支持最高 12 分轨无损 WAV + MIDI",
+      "variant": "yellow"
+    }
+  ],
+  "lyrics": [
+    { "startSec": 0.5, "endSec": 4.75, "text": "每逢天色慢慢沉下去" },
+    { "startSec": 4.95, "endSec": 8.4, "text": "我就想起那道山脊" },
+    { "startSec": 9.9, "endSec": 13.7, "text": "山在身后，海在眼前" },
+    { "startSec": 13.9, "endSec": 17.8, "text": "两种乡愁住进同一片天" },
+    { "startSec": 18.0, "endSec": 22.0, "text": "我把远行写成一封信" },
+    { "startSec": 22.2, "endSec": 27.6, "text": "寄给山海之间的少年" }
+  ],
+  "srtEntries": [
+    { "startSec": 0.0, "endSec": 4.8, "text": "谁说AI写歌全是糊成一团的罐头？每逢天色慢慢沉下去" },
+    { "startSec": 4.8, "endSec": 8.4, "text": "拆开MELO《山海之间》多轨直接听：我就想起那道山脊" },
+    { "startSec": 8.4, "endSec": 9.95, "text": "注意听下一秒，鼓点滚奏全轨一起炸开" },
+    { "startSec": 9.95, "endSec": 13.8, "text": "山在身后，海在眼前" },
+    { "startSec": 13.8, "endSec": 17.9, "text": "两种乡愁住进同一片天" },
+    { "startSec": 17.9, "endSec": 22.1, "text": "我把远行写成一封信（支持最高12分轨无损WAV+MIDI）" },
+    { "startSec": 22.1, "endSec": 27.6, "text": "寄给山海之间的少年" },
+    { "startSec": 27.6, "endSec": 29.6, "text": "MELO音乐 · 最高12分轨无损WAV、MIDI与曲谱直接进DAW" }
+  ]
+}

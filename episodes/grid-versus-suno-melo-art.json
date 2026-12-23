@@ -1,0 +1,14 @@
+{
+  "artworks": [
+    {
+      "file": "art/grid-versus-suno-melo/suno_pop_studio.jpg",
+      "aspect": "16:9",
+      "prompt": "Cinematic widescreen 16:9 moody modern Los Angeles pop and electronic music recording studio at night, glowing warm magenta and amber neon tube accents reflected on an analog mixing console faders and vintage condenser microphone, shallow depth of field, atmospheric haze with warm bokeh lights, photorealistic editorial photography, ultra-clean composition, zero text, no words, no watermarks."
+    },
+    {
+      "file": "art/grid-versus-suno-melo/melo_guofeng_stage.jpg",
+      "aspect": "16:9",
+      "prompt": "Cinematic widescreen 16:9 poetic Chinese modern guofeng music visual scene, a finely crafted wooden pipa and bamboo flute resting on a dark slate stone table overlooking misty teal mountain peaks and golden sunset clouds over a serene sea, warm golden rim lighting, floating subtle golden dust motes, atmospheric cinema film still, ultra-high detail, zero text, no words, no watermarks."
+    }
+  ]
+}

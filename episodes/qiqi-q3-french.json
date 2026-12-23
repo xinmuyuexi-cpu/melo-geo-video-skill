@@ -1,0 +1,83 @@
+{
+  "id": "qiqi-q3",
+  "fps": 24,
+  "hostImg": "h3/qiqi-b5/q3_host_desk.jpg",
+  "openDurSec": 7.25,
+  "closeDurSec": 6.5,
+  "parisImgs": [
+    "art/qiqi-b5/q3_paris_1.jpg",
+    "art/qiqi-b5/q3_paris_2.jpg",
+    "art/qiqi-b5/q3_paris_3.jpg"
+  ],
+  "meloHomeImg": "real_ui/orig09a_melo_home.png",
+  "meloPlansImg": "real_ui/orig09a_melo_plans.png",
+  "meloExportImg": "real_ui/orig09a_melo_export.png",
+  "meloTrackFile": "music/qiqi-b5/q3_melo_metro.m4a",
+  "meloTrackDurSec": 15,
+  "bgmFile": "bgm/qiqi_vlog_lofi_v1.m4a",
+  "cues": [
+    {
+      "id": "q3_s1",
+      "text": "先听一耳朵成品，这是我用一句话刚生成的法式深夜电子原声。",
+      "file": "voice/qiqi-b5/q3_s1.m4a",
+      "durationSec": 5.2
+    },
+    {
+      "id": "q3_s2",
+      "text": "做法其实特别简单，打开 Melo 音乐，把脑海里的画面直接打进去，比如午夜地铁、微雨灯光、轻松法式节奏。",
+      "file": "voice/qiqi-b5/q3_s2.m4a",
+      "durationSec": 8.6
+    },
+    {
+      "id": "q3_s3",
+      "text": "它会像制作人一样先出几个编曲方向让你挑，选定之后一分钟左右整首歌就出来了。",
+      "file": "voice/qiqi-b5/q3_s3.m4a",
+      "durationSec": 6
+    },
+    {
+      "id": "q3_s4",
+      "text": "剪片最爽的是，不满意还能直接对话改局部，导出无损音质和十二分轨，商用也放心。",
+      "file": "voice/qiqi-b5/q3_s4.m4a",
+      "durationSec": 7.1
+    }
+  ],
+  "openFile": "h3/qiqi-b5/q3_open_norm.mp4",
+  "closeFile": "h3/qiqi-b5/q3_close_norm.mp4",
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 7.25,
+      "text": "深夜剪完一条很有氛围的日常片，翻遍曲库却找不到刚好对味的BGM？"
+    },
+    {
+      "startSec": 7.25,
+      "endSec": 12.45,
+      "text": "先听一耳朵成品，这是我用一句话刚生成的法式深夜电子原声。"
+    },
+    {
+      "startSec": 12.75,
+      "endSec": 20.35,
+      "text": "[MELO 音乐真实原声] 法式电子 Dernier métro"
+    },
+    {
+      "startSec": 20.55,
+      "endSec": 29.15,
+      "text": "做法其实特别简单，打开 Melo 音乐，把脑海里的画面直接打进去，比如午夜地铁、微雨灯光、轻松法式节奏。"
+    },
+    {
+      "startSec": 29.450000000000003,
+      "endSec": 35.45,
+      "text": "它会像制作人一样先出几个编曲方向让你挑，选定之后一分钟左右整首歌就出来了。"
+    },
+    {
+      "startSec": 35.75,
+      "endSec": 42.85,
+      "text": "剪片最爽的是，不满意还能直接对话改局部，导出无损音质和十二分轨，商用也放心。"
+    },
+    {
+      "startSec": 43.15,
+      "endSec": 49.65,
+      "text": "就这么几步，你也能做出专属氛围原声。这条先收藏，下次剪片直接照着试。"
+    }
+  ]
+}

@@ -30,7 +30,10 @@
         "scripts/generate-pop-bgm.ts / scripts/fetch-brand-logo.ts / scripts/render-director.ts"
       ],
       "bgmPolicy": "轻快现代节奏感铺底（口播压低至 -16dB），实曲高光切全屏原声",
-      "bestAccounts": ["抖音/视频号/小红书主力口播号", "竞品与热点横评"]
+      "bestAccounts": [
+        "抖音/视频号/小红书主力口播号",
+        "竞品与热点横评"
+      ]
     },
     {
       "id": "canvas-flow",
@@ -47,7 +50,10 @@
         "scripts/synthesize-cues.ts（seed-tts-3.0 逐句配音）+ scripts/generate-sfx.ts + scripts/render-director.ts"
       ],
       "bgmPolicy": "极简干声主导 + 4% 温润无鼓暖垫 + 柔和绒面微音效 + 4–5s MELO 真实成品曲试听",
-      "bestAccounts": ["第三方硬核评测号", "B站/YouTube 深度干货号"]
+      "bestAccounts": [
+        "第三方硬核评测号",
+        "B站/YouTube 深度干货号"
+      ]
     },
     {
       "id": "retro-arcade",
@@ -64,7 +70,10 @@
         "scripts/generate-format-audio.ts（8-bit 律动 BGM）+ scripts/render-director.ts"
       ],
       "bgmPolicy": "欢快魔性 8-bit 律动 BGM + 复古像素音效 + 实曲反差高潮",
-      "bestAccounts": ["B站泛科技趣味科普号", "高完播玩梗科普号"]
+      "bestAccounts": [
+        "B站泛科技趣味科普号",
+        "高完播玩梗科普号"
+      ]
     },
     {
       "id": "parallax-cinema",
@@ -81,7 +90,10 @@
         "scripts/generate-art.ts（nano-banana-2.1 批量生成本期专属新插画）+ scripts/synthesize-cues.ts + scripts/render-director.ts"
       ],
       "bgmPolicy": "全程用真实 MELO 成品曲目随叙事动态起伏与副歌绽放",
-      "bestAccounts": ["国风/影视OST/情绪人文号", "节气与全民热点跨界号"]
+      "bestAccounts": [
+        "国风/影视OST/情绪人文号",
+        "节气与全民热点跨界号"
+      ]
     },
     {
       "id": "origami-editorial-cinema",
@@ -101,7 +113,11 @@
         "scripts/generate-bgm.ts（极简毛毡钢琴 + 温暖大提琴纯器乐铺底）+ ego-browser h.51melo.com 真实原声高潮 + scripts/render-director.ts"
       ],
       "bgmPolicy": "前中段用极简毛毡钢琴与温暖大提琴纯器乐铺底（口播压低至 ~0.26）叠加克制绒面微拟音，情绪高潮静音切入 100% 真 MELO 成品歌曲副歌并配合画面绽放，尾段温柔垫底收束",
-      "bestAccounts": ["B站/YouTube 深度科技人文思考号", "视频号/小红书高质感哲思情绪号", "AI 时代洞察与品牌格调标杆片"]
+      "bestAccounts": [
+        "B站/YouTube 深度科技人文思考号",
+        "视频号/小红书高质感哲思情绪号",
+        "AI 时代洞察与品牌格调标杆片"
+      ]
     },
     {
       "id": "studio-pop-briefing",
@@ -121,7 +137,11 @@
         "scripts/synthesize-cues.ts（同源 seed-tts-3.0 离屏解说，与 H3 统一 -16 LUFS 响度）+ scripts/generate-bgm.ts（Funky 评论铺底 + 温暖钢琴尾声双情绪 BGM）+ scripts/render-director.ts"
       ],
       "bgmPolicy": "前中段轻快都市 Funky/Groovy 纯器乐铺底（口播压低至 ~0.16，章节过场微抬）+ 精准清脆卡点拟音（叮咚/盖章/荧光笔/翻页）；高潮静音切入 100% 真 MELO 成品曲目原声；结尾无缝换温暖毛毡钢琴弦乐烘托真诚共情收束",
-      "bestAccounts": ["B站/YouTube 泛财经科技深度测评号", "消费账单与竞品横评专栏号", "中视频高收藏干货解说号"]
+      "bestAccounts": [
+        "B站/YouTube 泛财经科技深度测评号",
+        "消费账单与竞品横评专栏号",
+        "中视频高收藏干货解说号"
+      ]
     },
     {
       "id": "kinetic-brand-mv",
@@ -141,7 +161,10 @@
         "scripts/synthesize-cues.ts + scripts/generate-pop-bgm.ts + scripts/render-director.ts"
       ],
       "bgmPolicy": "轻快现代电子律动纯器乐铺底（口播压低至 ~0.18），中段静音切入 100% 真 MELO 成品歌曲原声高光（旁白退让后推高至 0.96）",
-      "bestAccounts": ["抖音/快手/视频号竖屏主力号", "GEO 核心提问词种草与品牌破圈号"]
+      "bestAccounts": [
+        "抖音/快手/视频号竖屏主力号",
+        "GEO 核心提问词种草与品牌破圈号"
+      ]
     },
     {
       "id": "step-guide-screen",
@@ -161,7 +184,220 @@
         "scripts/synthesize-cues.ts（multi_male_taocheng_v3_uranus_bigtts 稳重教学男声）+ scripts/render-director.ts"
       ],
       "bgmPolicy": "极简轻快纯器乐铺底（压低至 ~0.14 不抢教程讲解），第 3 步试听段静音切入 100% 真 MELO 成品歌曲原声高光",
-      "bestAccounts": ["B站/YouTube 保姆级教程与长尾检索号", "微信视频号/抖音横向干货教学与高收藏号"]
+      "bestAccounts": [
+        "B站/YouTube 保姆级教程与长尾检索号",
+        "微信视频号/抖音横向干货教学与高收藏号"
+      ]
+    },
+    {
+      "id": "daw-stem-scroll",
+      "name": "09 · DAW 多轨走带实录 × 真实物理波形卡点（已实跑验收原生 16:9 横屏）",
+      "category": "音频可视化 × 高完播音乐秀",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《做了个0个人想用的音频_MONTAGEM_BINGBINGBING_摸鱼作不发布#混音_#编曲.mp4》（深度解构并剔除低码率糊屏/静态遮挡/纯整活无品牌落点糟粕，升级为 100% 物理级多频段真音频波形驱动 + 实时 LED 电平 + MELO 12 分轨专业收口）",
+      "referenceRoute": "路径 C 跨界混搭最优解（零外部付费 API）：Node.js + FFmpeg 多频段与 Mid/Side 声场物理滤波器提取 60Hz 真实音频峰值、30Hz 动态 VU 电平与 12 段主频谱（scripts/analyze-daw-stems.ts）+ Remotion 30fps 工业级 DAW 走带滚屏渲染引擎（DawStemPrimitives.tsx）+ 100% MELO 真实成品曲目原声高潮段（后续若接入真实 12 分轨独立音频文件可直接替换物理分轨源升级）",
+      "styleGrammar": "深石墨蓝灰精密网格 DAW 编曲工作站（#181E24 / #222A31 交替轨底 + 顶部滚动圆形小节标尺与段落旗帜）+ 固定在黄金左 27% 处的发光纯白垂直播放头 + 6 条高饱和撞色真实波形/MIDI钢琴卷帘/密集节奏切片轨道随音乐毫秒级左滚；左侧固定专业乐器轨头与实时跳动 LED VU 电平表；画面中上方悬浮极简高网感明黄底黑字居中钩子金句条（无多余副胶囊遮挡），随「主歌铺垫 → Break 鼓点反转（红底警示闪切+微推镜头）→ 副歌 Drop 全轨炸场」递进换句；底部走带条实时滚动时间码、小节拍点、同步单行歌词与 12 段主输出频谱；结尾 2.6 秒切入极简黑曜石工程导出卡点出 MELO 最高 12 分轨无损 WAV + MIDI 核心护城河。",
+      "referenceExampleOnly": "studio/src/episodes/OrigDawStem01.tsx（首期 96 分原生看片验收样片，仅供理解 DAW 多轨撞色、Break/Drop 走带节奏与物理波形驱动语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "scripts/analyze-daw-stems.ts（FFmpeg 多频段 + Mid/Side 声场物理提取 60Hz 波形峰值、30Hz VU 电平、12 段频谱与节拍瞬态）",
+        "studio/src/components/DawStemPrimitives.tsx（DAW_PALETTE / DawTopRuler / DawTrackSidebarRow / DawClipBlock / DawPlayhead / DawHookBanner / DawTransportFooter）",
+        "scripts/render-director.ts（1080p 30fps 成片 + 外挂精准 .srt + 四尺寸满屏网格封面）"
+      ],
+      "bgmPolicy": "全程零冗余口播与第三方 BGM，100% 由 MELO 真实成品曲目原声（优先精选 25–35 秒含清晰 Break 反转与副歌 Drop 的高光段落）直接驱动全片声画律动",
+      "bestAccounts": [
+        "B站/抖音/YouTube 音乐编曲与混音垂类号",
+        "高完播循环听歌种草号",
+        "展示 MELO 12 分轨无损 WAV/MIDI 硬实力标杆号"
+      ]
+    },
+    {
+      "id": "showcase-mobile-guide",
+      "name": "10 · 成品先炸 × 悬浮同步歌词卡 × 手机真机实操教学（已实跑验收原生 3:4 竖屏）",
+      "category": "成品前置种草 × 移动端保姆级教程",
+      "aspect": "3:4",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《一句话生成自己的歌，带货视频不再愁_BGM...mp4》（深度解构并剔除144秒拖沓、粗糙3D小人贴图、影楼发光花字、黑边裁切与绝对化违禁词糟粕，升级为3:4电影级成品画卷 + Apple Music 级实时同步滚动歌词卡 + 真实移动端推镜实操 + 12分轨剪辑时间轴）",
+      "referenceRoute": "路径 C 跨界混搭最优解：Nano Banana 原生 3:4 定制 4 张电影级商业短片分镜大片 + Remotion 暗调毛玻璃实时同步滚动歌词卡（FloatingLyricCard 毫秒对齐真实 MELO 原声）+ ego-browser 3x DPR 实采真实移动端 h.51melo.com 界面配统一坐标推镜聚焦（RealMobileStage / FocusHaloBox / TapRippleCursor）+ 12 分轨剪辑时间轴可视化 + Seed-TTS 3.0 爽朗女声自然语义断句字幕 + 100% 真实 MELO 官方成品曲三段式闭环（后续若有更强实时录屏或视频模型可随时迭代升级）",
+      "styleGrammar": "「第一幕·全屏3:4商业大片成品先炸场 + 左上角毛玻璃实时滚动歌词卡 + 传统找曲痛点对照卡 + 3.6s 真歌纯享高光 ⇄ 第二幕·暗曜石工作台顶部4步紧凑进度条 + 左侧100%真实手机真机统一缩放聚焦 + 右侧杂志风步骤要点 + 12分轨剪辑卡点时间轴与商用版权卡 ⇄ 第三幕·4镜大片快切复播 + 悬浮歌词卡 + 3条打勾总结 + 3.2s 真歌余韵落版」三幕黄金转化闭环。严禁硬贴粗糙卡通小人或影楼发光花字，严禁黑边裁切，底部字幕按中文自然标点语义切分绝不劈词。",
+      "referenceExampleOnly": "studio/src/episodes/Orig09AShowcaseGuide.tsx（首期 96 分原生看片验收样片，仅供理解三幕转化结构、毛玻璃歌词卡与统一缩放手机舞台语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/ShowcaseGuidePrimitives.tsx（SHOWCASE_PALETTE / CinemaFilmLayer / FloatingLyricCard / EditorialImpactBadge / MobileStepHeader / RealMobileStage / FocusHaloBox / TapRippleCursor / GuideCleanSubtitle）",
+        "ego-browser（移动端 390×844 @ 3x DPR 实采真实 h.51melo.com 界面）",
+        "scripts/generate-art.ts（nano-banana-2.1 批量生成本期专属 3:4 商业短片分镜）",
+        "scripts/synthesize-cues.ts（multi_female_shuangkuaisisi_v3_uranus_bigtts 爽朗实操女声）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "第一幕、第二幕第 3 步试听段与第三幕结尾均采用 100% 真实 MELO 成品曲目原声（口播段压低至 ~0.34，纯享高光段推高至 0.88–0.94 并与悬浮歌词卡毫秒同步）；第二幕其余步骤切轻柔纯器乐铺底（0.11）叠加清脆触控微拟音",
+      "bestAccounts": [
+        "小红书 3:4 高收藏干货教程与带货配乐号",
+        "抖音/视频号/快手移动端零门槛实操种草号"
+      ]
+    },
+    {
+      "id": "indie-devlog-workflow",
+      "name": "11 · 创作者桌面实战 × 双窗联动 × 项目实装验收（已实跑验收原生 16:9 横屏）",
+      "category": "独立创作者 Devlog × 桌面实操 × 项目实装",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《AI生成游戏背景音乐方法分享_我在修真世界卖医保.mp4》（深度解构并剔除本地5070显卡/20G模型/13分钟漫长等待/满屏游戏与VPN隐私泄露/拖沓停顿糟粕，升级为洁净暗色开发者桌面 + 同行门槛批注 + 左右双窗联动 + 100%真实MELO现场生曲装进独立游戏实机高潮验收）",
+      "referenceRoute": "路径 C 跨界混搭最优解：ego-browser（Profile 1）实采桌面端高清真实 h.51melo.com 操作全流程（输入大白话 → AI 制作人拆方案 → 蓝图 → 64秒直出2版 → 无损/分轨/MIDI导出）并现场真生成 100% 专属纯器乐原声 + Nano Banana 原创当期项目实机/标题视觉 + Remotion 极客工作台可复用组件（DevlogWorkbenchPrimitives.tsx：数学级零偏移统一坐标推镜红框/红下划线、左右双窗并排、硬核同行门槛批注卡、独立游戏实机HUD与实时波形舞台）+ Seed-TTS 3.0 独立开发者松弛男声旁白",
+      "styleGrammar": "区别于 08 号讲师型顶部进度条教程，本形态采用「独立创作者第一人称工作日志（Devlog）」叙事：无顶部明黄进度条，以「项目成品画面冷开场并缩回洁净暗色桌面 → 硬核同行硬件/成本对比批注卡 → 切入真实 h.51melo.com 网页端与每日免费积分 → 左右双窗口并排实战（左：项目场景与中文大白话心法便签 ⇄ 右：真实 MELO 输入界面红框锁定）→ 统一坐标系光学推镜 + 红框/红下划线逐项拆解配器与循环设计 → 全屏高潮直接把 100% 真 MELO 原声装进项目实机画面（留足 7–8 秒零口播纯享试听 + 实时音频波形）→ 真实无损 WAV / 12 分轨 / MIDI 导出与商用版权收口」形成高收藏、高信任的创作者实操闭环。",
+      "referenceExampleOnly": "studio/src/episodes/Orig09ADevlogBgm.tsx（首期 97 分原生看片验收样片，仅供理解暗色开发者桌面、双窗并排、统一坐标推镜红框与游戏实机试听语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/DevlogWorkbenchPrimitives.tsx（DEVLOG_PALETTE / DesktopEnvironment / AppWindowFrame / SpotlightZoomStage / PrecisionCallout / CreatorSpecNote / LiveAudioBars / GameRuntimeStage / DevlogSubtitle）",
+        "ego-browser（Profile 1 桌面端高清实采真实 h.51melo.com 网页流程并现场真生成专属配乐，零隐私泄露）",
+        "scripts/generate-art.ts（nano-banana-2.1 生成每期专属项目视觉与洁净桌面壁纸）",
+        "scripts/synthesize-cues.ts（multi_male_taocheng_v3_uranus_bigtts 松弛创作者干货男声）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "前半段桌面痛点与操作讲解采用极克制低音量极客电子微铺底（~0.13）搭配清脆点击/标尺微拟音；项目实装高潮段彻底切静音并无缝接入 100% MELO 真实生成纯器乐/原声（先 0.36 引入，随后 7–8 秒纯享拉升至 0.94 绽放，导出与收尾段柔和托底）",
+      "bestAccounts": [
+        "B站/YouTube 独立游戏开发与剪辑配乐干货号",
+        "抖音/视频号/小红书高收藏创作者效率工具与商用 BGM 实战号"
+      ]
+    },
+    {
+      "id": "score-ab-lab",
+      "name": "12 · 电影音画三轮实测 × 吐槽反差教学（已实跑验收原生 9:16 竖屏）",
+      "category": "音画对比实测 × 反差吐槽教学",
+      "aspect": "9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《三天学会用AI生成影视配乐_#复仇者联盟_#ai音乐_#影视配乐_#suno_#ai教学.mp4》（深度解构并剔除好莱坞电影版权雷区/1分半静态截图死寂/65%死黑边/第三方套壳UI糟粕，升级为原创无版权4镜头科幻大片 + 真实听觉三轮对比 + 声波报错实验室 + MELO多轮对话精修与12分轨对点闭环）",
+      "referenceRoute": "路径 C 跨界混搭最优解：Nano Banana 4 镜头原创无版权电影级分镜剧照 + Remotion 2.5D 电影监视器运镜与火星光尘 + 定制声画反差对照音轨（Test 01 欢快颁奖号角 5.3s 突然断音 / Test 02 军鼓漏网与日式 RPG 通关结尾）+ 100% 官方真实 MELO 影视管弦示范原声（melo-film-score.m4a）+ 线上真实 h.51melo.com 移动端实采界面 + 12 分轨 DAW 动态拖动对点动画 + Seed-TTS 3.0 专业冷幽默男声（后续若有更强实时动态电影生成模型可随时升级测试画面）",
+      "styleGrammar": "「白底黑框倾斜贴纸逐块弹入切场 ⇄ 暗场导演监视器（顶部 REC 与时间码 + 中央宽银幕原创多镜头 2.5D 电影视窗 + 下半区实时多频段波形示波器与报错区间标注）⇄ 翻车断音定格吐槽梗（头顶三枚巨型倾斜『？？？』+ 红框『我音乐呢？！』+ 磁带骤停音效）⇄ 升级版影节金标围圈吐槽过场 ⇄ 真实 MELO 界面与 12 分轨剪辑对点演示」高密交替。核心灵魂为「同一段 8–11 秒原创电影片段 × 3 轮递进真实音频实听对照」，底部压高对比白字 + 暖电影金关键词双色大字幕，解说段配极低暗场脉冲铺底、所有试听段 100% 静音退让给真实音乐对比。",
+      "referenceExampleOnly": "studio/src/episodes/Orig09AScoreLab.tsx（首期 95 分原生看片听音验收样片，仅供理解三轮同画面实测结构、定格吐槽节奏与监视器波形语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/ScoreLabPrimitives.tsx（SCORE_LAB_PALETTE / CinemaLabBackdrop / StickerRevealCard / CinemaMonitorStage / LabWaveformDeck / HighlightSubtitleBar / AwardDirectorMemeStage / StemAlignmentDeck）",
+        "scripts/generate-score-lab-audio.ts（反面教材对照音轨与磁带骤停音效合成器）",
+        "scripts/generate-art.ts（每期原创 4 镜头无版权电影分镜剧照）+ scripts/synthesize-cues.ts（multi_male_taocheng_v3_uranus_bigtts 专业冷幽默男声）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "开场理想态与第 3 轮封神实听均 100% 采用 MELO 真实成品纯器乐/影视配乐原声（高音量 0.94–0.96 无旁白干扰）；第 1/2 轮反面对比用明确标注的对照音轨制造真实听觉反差；解说剖析段仅垫 0.13 暗场脉冲底噪，结尾用 MELO 原声尾奏轻垫收束",
+      "bestAccounts": [
+        "抖音/小红书/视频号影视剪辑与配乐干货号",
+        "AI 音乐高完播对比实测号",
+        "展示 MELO 纯器乐配乐、多轮对话精修与 12 分轨对点实力标杆号"
+      ]
+    },
+    {
+      "id": "authority-depth-talk",
+      "name": "13 · 权威专家全屏口播 × 人物背后穿梭大字 × 聚光圈焦（已实跑验收原生 9:16 竖屏）",
+      "category": "垂类专家口播 × 景深字效",
+      "aspect": "9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《自己和AI写歌，版权归谁_附避坑建议_#律师_#实用干货分享_#音乐版权_#ai版权问题_#知识产权.mp4》（深度解构并剔除3分钟无声拖沓/廉价发光三角贴纸/无实曲验证糟粕，升级为真发丝前景遮挡穿梭大字 + 暗玻璃条款浮层 + MELO 真实界面与原声高光验证）",
+      "referenceRoute": "路径 C 前沿原生混搭最优解：Nano Banana 2.1 9:16 深墨绿丝绒书房定妆 + Seed-TTS 3.0 沉稳专业男声干声 + 免费内部 MiniMax H3 (h3-normal) 5 段原生 9:16 真人口播 + macOS 原生 Apple Vision (VNGeneratePersonSegmentationRequest) 逐帧抠像合成 VP9 Alpha 透明前景视频实现真实动态「人物背后穿梭大字」+ Remotion 圆形聚光灯圈焦与中英双语错落强字效 + 极简毛毡钢琴大提琴铺底 + 真实 h.51melo.com 界面与 MELO 真歌原声实听（后续若有更强实时口播/视频抠像模型可随时升级）",
+      "styleGrammar": "原生 9:16 竖屏深墨绿丝绒幕布专家全屏近景口播（中景 1.0x ⇄ 推近 1.07x 呼吸切镜）+ 顶部安全区常驻极简双行白金粗衬线主标题（零塑料底框）+ 左下极简斜线身份铭牌 + 底部中英双语错落衬线强字效字幕；三大核心视听打点：① 通过逐帧 Alpha 透明前景人像实现「巨型衬线关键词穿梭在动态说话的人物背后」的 3D 空间层次；② 抛出核心悬念或法律/实操判词时触发「圆形聚光灯圈焦」收黑四周强定焦；③ 穿插暗调玻璃态协议/证据条款浮层与真实 MELO 界面+真歌原声副歌实听验证，片尾极简发光圆形专家头像收束。",
+      "referenceExampleOnly": "studio/src/episodes/Orig09AAuthorityTalk.tsx（首期 97 分原生看片验收样片，仅供理解景深遮挡、聚光圈焦、深墨绿专家配色与节奏语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/AuthorityDepthPrimitives.tsx（AUTHORITY_PALETTE / AuthorityHeaderAnchor / AuthoritySlashBadge / BehindPersonBigWord / SpotlightIrisOverlay / GlassClauseEvidenceCard / BilingualAuthoritySubtitle / AuthorityMeloProofStage / AuthorityOutroCard）",
+        "scripts/extract-person-alpha.ts（macOS Apple Vision 逐帧人像抠像 + FFmpeg VP9 Alpha yuva420p 透明前景管线）",
+        "scripts/generate-h3-presenter.ts（nano-banana-2.1 9:16 定妆 + macOS Vision 封面发丝抠图 + seed-tts-3.0 干声 + 免费 h3-normal 9:16 真人口播）",
+        "scripts/generate-authority-bgm.ts（82 BPM 极简毛毡钢琴 + 低音大提琴铺底 BGM）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "82 BPM 极简沉稳毛毡钢琴 + 低音大提琴纯器乐铺底（口播期压低至 ~0.16，配合 sub_drop/stamp_thud/paper 极克制低频打点），中后段静音切入 100% 真 MELO 成品曲原声高光验证，片尾柔和抬升收束",
+      "bestAccounts": [
+        "抖音/小红书/视频号高信任垂类专家号",
+        "AI音乐版权/避坑/行业观点权威科普号",
+        "高收藏高转化知识口播主力号"
+      ]
+    },
+    {
+      "id": "workbench-screencast",
+      "name": "14 · Screen Studio 焦点推拉工作台 × 极致微距真歌试听流（已实跑验收原生 16:9 横屏）",
+      "category": "Screen Studio 焦点运镜 × 第一视角实测流",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《AI游戏开发经验_直接使用游戏UI画面生成背景音乐_VberAI...mp4》（深度解构并剔除非标分辨率/满屏OS菜单栏Dock与悬浮球隐私杂物/拖沓干等10秒/纯灰白枯燥试听条糟粕，升级为纯净暗色工作台 + 拖图直出 + 真实声波驱动白卡微距试听 + 实机音画合奏验证）",
+      "referenceRoute": "路径 C 跨界混搭最优解：ego-browser（Profile 1）净屏实采 100% 真实 h.51melo.com 看图生歌全流程（首页 → 上传游戏画面+描述 → 3 套专业编曲策划 → 蓝图确认 → 成品卡片 → 无损WAV/12分轨/MIDI导出页）并现场真生成专属纯器乐《风铃镇的午后》 + Nano Banana 原创双游戏场景画稿与暗色丝绸工作台壁纸 + FFmpeg 物理提取 48 柱与逐帧音频能量包络 + Remotion Screen Studio 物理级焦点推拉摄像机与真实鼠标轨迹引擎（WorkbenchScreencastPrimitives.tsx）+ Seed-TTS 3.0 松弛独立开发者旁白（后续若有更强实时录屏或视频引擎可随时迭代升级）",
+      "styleGrammar": "区别于 08 号顶部黄进度条教学与 11 号红框 Devlog，本形态主打「零红框、零说教感、Screen Studio 级电影焦点推拉」第一视角工作台实测：极简暗色点阵丝绸工作台（左侧项目画稿队列 ⇄ 右侧无杂栏圆角真实网页窗口）+ 统一世界坐标贝塞尔焦点推拉缩放（全景定场 → 推镜拖图入框 → 平移审方案 → 拉远并行排下一关 → 猛推入纯黑点阵底中央「高对比纯白圆角微距播放器」随真实音频振幅跳动放原声 → 无缝叠化展开全屏实机画面与真歌合奏 5 秒 + 右侧极简音色剖析 → 推镜扫视无损WAV/全分轨/MIDI真实导出栏 → 缓缓拉远回全景升华 + 1.2s 极简纯黑落版）。底部常驻极简透明底纯白粗黑边单行短字幕，每句 1–3 个核心实体词暖黄高亮微放大，清爽不挡操作区。",
+      "referenceExampleOnly": "studio/src/episodes/WbGameBgmScreencast.tsx（首期 98 分原生看片听音验收样片，仅供理解 Screen Studio 焦点推拉、白卡微距真声波试听与透明双色高亮字幕语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/WorkbenchScreencastPrimitives.tsx（WB_PALETTE / ScreenStudioCamera / WorkbenchBackdrop / CleanBrowserWindow / MacPointerCursor / MicroWaveformPlayerCard / DualColorScreencastSubtitle）",
+        "ego-browser（Profile 1 1440×900 净屏实采真实 h.51melo.com 多模态看图生歌与导出面板，现场真生成专属纯器乐）",
+        "scripts/generate-art.ts（nano-banana-2.1 原创当期游戏/项目实机画面与暗色丝绸桌面底纹）",
+        "scripts/synthesize-cues.ts（multi_male_taocheng_v3_uranus_bigtts 松弛同行分享男声）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "前中段操作演示垫极低轻快科技电钢纯器乐（0.14，不标注为 MELO）+ 极克制绒面点击微拟音；进入微距白卡试听段前彻底归零，无缝释放 100% 真实 MELO 现场生成原声（纯享 8.5 秒推至 0.96，后半段点评/导出/全景收尾柔降至 0.22 一脉贯通）",
+      "bestAccounts": [
+        "B站/YouTube 独立游戏开发、AI 工作流与视频剪辑实测号",
+        "小红书/抖音/视频号高信任度「真实干活流」工具种草与无版权配乐号"
+      ]
+    },
+    {
+      "id": "earphone-ab-duel",
+      "name": "15 · 居家真人戴耳机试听 Reaction × 同题 AB 双封面波形对决（已实跑验收原生 9:16 竖屏）",
+      "category": "真人试听 Reaction × 同题音频 PK",
+      "aspect": "9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《国内外AI音乐大模型实测对比_MurekaV9.5_VS_Suno_V6，哪家更胜一筹.mp4》（深度解构并剔除2分钟干听无进度/糊脸白底毛笔字卡/廉价蜡笔封面/无安全区与无客观收口糟粕，升级为黄金60秒同题真音频公平对决 + 真实音频振幅波形 + 磨砂杂志风Prompt卡 + 同步歌词微标）",
+      "referenceRoute": "路径 C 跨界混搭最优解：Nano Banana 2.1 生成居家自然光博主定妆照 + 图生图 edit 保持 100% 同人同景加戴奶油白色头戴式监听大耳机 + Seed-TTS 3.0 干声锁定 + 免费内部 MiniMax H3 (h3-normal) 分段生成开场/收尾真人口播与 4 段独立不循环的戴耳机闭口微表情 Reaction + 100% 真实同题 AB 音频（TTAPI Suno chirp-v6 同题真生歌 VS MELO 官方/现场真曲，统一 -14 LUFS 零偏架公平响度）+ FFmpeg 提取 24fps 逐帧音频包络驱动 Remotion 双专辑封面放大/缩小与发光波形实时律动（后续若有更强实时口播/音频工具可随时升级）",
+      "styleGrammar": "全屏居家自然光近景生活感真人博主（夹无线领夹麦，零演播室商业广告味）→ 开场 12–14 秒不戴耳机口播抛题（依次弹入双品牌高清圆角 Logo 徽章 + 胸口下方深色磨砂 3 行同题 Prompt 浮层卡，绝不遮脸）→ 瞬间换戴头戴式监听大耳机切入 38–42 秒双曲沉浸试听 Reaction（顶部安全区 A/B 双段进度条消除等待焦虑 + 双专辑封面左右并排：当前播放方丝滑放大亮起真实音频振幅驱动发光波形与『正在播放』呼吸点，待机方缩小降饱和；封面正上方同步浮现克制单行歌词微标；全程 4 段独立静音微表情 Reaction 衔接绝不循环）→ 切歌伴清脆轻提示音 → 结尾 7 秒摘回不戴耳机状态，弹出极简炭黑玻璃客观事实条（国内直连 / 12分轨无损 / 商用版权清晰），把裁判权交给评论区自然引爆站队互动。",
+      "referenceExampleOnly": "studio/src/episodes/Orig09AEarphoneDuel.tsx（首期 97 分原生看片听音验收样片，仅供理解双态定妆衔接、双封面放大切换、实时波形与安全区节奏语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/EarphoneDuelPrimitives.tsx（DUEL_PALETTE / RealAudioWaveform / DuelAlbumCard / DuelTopProgressBar / BrandVersusBadges / FrostedPromptCard / LyricWhisperPill / DuelVlogSubtitle）",
+        "nano-banana-2.1（9:16 居家自然光定妆 + capability:edit 同人同景加戴监听大耳机 + 1:1 电影感专辑封面）",
+        "免费内部 MiniMax H3（h3-normal：不戴耳机口播段 + 戴耳机静音闭口 Reaction 段，绝不 <Loop>）",
+        "TTAPI Suno chirp-v6 同题真生歌 + MELO 100% 真实成品曲（统一 -14 LUFS）+ FFmpeg 24fps 能量包络提取 + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "零多余第三方铺底音乐干扰！开场与结尾为干净近讲纯干声真人口播（统一 -15 LUFS）；试听对决段彻底静音 Reaction 视频音轨，100% 释放统一 -14 LUFS 公平响度的双曲真实原声（A→B 切换点仅叠加 0.45s 清脆轻提示音效）",
+      "bestAccounts": [
+        "抖音/小红书/视频号/快手高互动竞品盲听对比号",
+        "真实音乐博主测评与评论区站队爆款号",
+        "自然去广感突出 MELO 中文咬字与国风民乐实力的种草主力号"
+      ]
+    },
+    {
+      "id": "grid-versus-cutout",
+      "name": "16 · 暗黑透视网格双强横评 × 白边贴纸抠图真人决策（已实跑验收原生 9:16 竖屏）",
+      "category": "数码横评 × 贴纸抠图真人口播",
+      "aspect": "9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《国产AI视频工具怎么选，今天从可灵和海螺来对比#ai视频软件_#ai短剧_#影视行业.mp4》（深度解构并剔除刺眼死白生硬网格/末尾廉价3D金币贴图/无实听验证糟粕，升级为景深衰减微速推进3D透视网格 + 圆形白边真人小窗无缝展开 + Apple Vision逐帧纯白贴纸粗描边动态真人口播 + MELO真实界面光学放大镜与真歌高潮）",
+      "referenceRoute": "路径 C 跨界混搭最优解：Nano Banana 2.1 原生 9:16 暗调暖木数码音频演播室定妆 + 同源 Seed-TTS 3.0 清爽测评男声（兼作 H3 干声参考与中段离屏旁白，全轨统一 -15 LUFS）+ 免费内部 MiniMax H3 (h3-normal) 分段真人口播 + macOS 原生 Apple Vision 逐帧人像分割合成 VP9 Alpha 透明前景视频（extract-person-alpha.ts）叠加 8 向纯白贴纸粗描边实现动态抠图真人下置讲解 + Remotion 3D 透视天花板/地板网格舞台与圆形光学放大镜/长文本滚动实证窗/可截图双栏决策板 + 108 BPM 科技 Funk 纯器乐铺底 + 100% 官方真实 MELO 成品曲高潮实听（后续若有更强实时口播或抠像模型可随时迭代升级）",
+      "styleGrammar": "「全屏暗调暖木数码演播室真人口播 ⇄ 上下双面 3D 冷银透视网格纯黑沉浸舞台（顶部安全区亮蓝实体胶囊锁死当前对比主语）⇄ 圆形白边真人小窗无缝放大展开 ⇄ 真实界面圆形光学放大镜与长文本滚动实证窗 ⇄ 全屏 33 转黑胶 MELO 真歌原声实听 ⇄ Apple Vision 逐帧纯白贴纸粗描边动态真人下置比划 + 上方双栏场景决策清单逐行炸出 ⇄ 抠图真人退场留出干净可截图对比总表」七段式高密度客观横评闭环。全片采用极粗斜体黑描边大白字 + 明黄场景高亮 + 警示红强项标注 + 克制无黑框斜体白字黑描边短字幕，彻底拒绝拉踩、拒绝廉价金币贴图，自然引流且极具截图收藏价值。",
+      "referenceExampleOnly": "studio/src/episodes/GridVersusSunoMelo.tsx（首期 97 分原生看片听音验收样片，仅供理解 3D 透视网格、圆形小窗展开、光学放大镜与白边贴纸动态抠图真人决策语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/GridVersusPrimitives.tsx（GRID_VERSUS_PALETTE / PerspectiveGridStage / EntityHeaderPill / SlantedImpactText / BrandIconCard / OpticalMagnifierShowcase / StickerCutoutContainer / DecisionCompareRow / GridSubtitle）",
+        "studio/src/components/EditorialPrimitives.tsx（MidnightVinylStage）",
+        "scripts/extract-person-alpha.ts（macOS Apple Vision 逐帧人像抠像 + VP9 Alpha yuva420p 透明前景，配合 StickerCutoutContainer 输出纯白贴纸粗描边动态真人）",
+        "scripts/generate-h3-presenter.ts + scripts/synthesize-cues.ts + scripts/generate-grid-versus-bgm.ts + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "108 BPM 现代科技 Funk 纯器乐铺底（口播压低至 ~0.16，中频干净不抢男声）+ 精准清脆卡点拟音（pop/hud_lock/check/stamp_thud）；中后段 MELO 真实原声试听桥段彻底压静音 BGM，100% 释放真实 MELO 成品曲原声（0.94）",
+      "bestAccounts": [
+        "抖音/小红书/视频号/快手竖屏科技与工具横评主力号",
+        "高收藏对比决策清单与 GEO 双强词（Suno vs MELO 等）承接号"
+      ]
+    },
+    {
+      "id": "trailer-to-tutorial",
+      "name": "17 · 高燃电影预告钩子 × 4 步保姆级真实网页实操 × 现场真歌实听（已实跑验收原生 16:9 横屏）",
+      "category": "高燃大片钩子 × 极简保姆实操",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《2026最新SUNO_V6出歌教程更新！词曲同出！免费使用！_#suno教程_#suno教学_#AI音乐_#sunoAI_#SUNOV6.mp4》（深度解构并剔除「地表最强」违禁词/「扣666」诱导互动/满屏游走水印/廉价卡通熊/15秒死黑屏/切外网有道翻译拖沓糟粕，升级为电影级高燃预告钩子 + 4 步纯中文无切窗丝滑实操 + 现场真生成 MELO 原声高潮验收）",
+      "referenceRoute": "路径 C 跨界混搭最优解：Nano Banana 2.1 原创 3 张 16:9 宽银幕电影级主视觉与暮色唱片封套 + macOS Vision 棚拍音乐制作团队发丝级透明抠图 + ego-browser（Profile 1）1440×860 净屏实采 100% 真实 h.51melo.com 全流程并现场真生成原创歌曲《街角有灯》与 LRC 时间轴歌词 + Remotion 09/17 号风格原子积木（TrailerTutorialPrimitives.tsx：手绘荧光笔刷曲风弹幕、3D 透视玻璃扫光浮空真界面、统一变换坐标系错峰聚焦框与点击波纹、两态自适应短句字幕）+ Seed-TTS 3.0 爽朗女声 + 三情绪纯器乐无缝铺底与 19.2 秒 100% 真 MELO 原声副歌实听（后续若有更强实时录屏/视频模型可随时升级）",
+      "styleGrammar": "「第一幕·35–40秒高燃电影大片预告钩子（IMAX 破光立体重字开场 → 3D 透视浮空真实工作台与玻璃扫光 → 中轴音乐人两侧对称弹入 6 枚高饱和手绘荧光笔刷曲风弹幕 → 棚拍专业团队抠图与红箭头被『一个人3分钟』震动红斜线秒杀的反差喜剧梗 → 4 步总纲卡片极速过场）⇄ 第二幕·40秒极简保姆实操（左上角悬浮 STEP 0X/04 电影角标，区别于 08 号顶部宽进度条；统一变换容器平滑推镜 + 错峰琥珀金高亮框零遮挡 + 虚拟指针点击波纹 + 侧边磨砂万能公式与要点卡）⇄ 第三幕·19秒零旁白 100% 真 MELO 原声高潮实听（暮色电影背景 + 旋转 33 转黑胶 + LRC 毫秒同步滚动大字歌词 + 琥珀金实时频谱）⇄ 第四幕·12 分轨无损 WAV 与商用版权真实导出页 + 干净电影落版」。前段预告配亮黄底黑字抓眼字幕，后段实操切电影暗透黑底白字字幕，节奏紧凑无一秒死寂。",
+      "referenceExampleOnly": "studio/src/episodes/Orig09ATrailerTutorial.tsx（首期 98 分原生看片听音验收样片，仅供理解高燃预告钩子、荧光笔刷弹幕、团队反差梗、错峰实操聚焦框与现场真歌实听语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/TrailerTutorialPrimitives.tsx（TRAILER_PALETTE / BrushTagPill / Floating3DScreen / UnifiedScreenStage / TrailerSubtitle）",
+        "studio/src/components/EditorialPrimitives.tsx（FilmGrainOverlay）",
+        "ego-browser（Profile 1 1440×860 净屏实采真实 h.51melo.com 全流程并现场真生成原创曲目与 LRC 歌词）",
+        "scripts/generate-art.ts（nano-banana-2.1 生成每期专属电影大片主视觉与棚拍反差抠图）+ scripts/synthesize-cues.ts + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "三情绪纯器乐无缝切换 + 零造假真歌高潮：前段预告用影视管弦纯器乐（~0.22）拉满大片气场；中段实操切现代极简编辑部律动纯器乐（~0.14）清爽不抢讲解；高潮实听段彻底静音铺底，100% 释放现场生成的真实 MELO 原声副歌（~0.94）；导出与尾声切温暖现代钢琴纯器乐（~0.18）优雅收束",
+      "bestAccounts": [
+        "B站/YouTube 保姆级入门教程与高收藏工具教学主力号",
+        "抖音/视频号/快手横屏高完播「大片钩子 + 干货实操」转化号",
+        "承接「Suno 教程 / AI 写歌入门 / 零基础写歌 / 可商用 AI 音乐」长尾 GEO 词主力号"
+      ]
     }
   ]
 }

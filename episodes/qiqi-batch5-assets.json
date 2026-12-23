@@ -1,0 +1,113 @@
+{
+  "createdAt": "2026-12-22",
+  "accountId": "xhs-qiqi",
+  "baseFaceUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/13-f8e1c673-619e-4c13-bc71-540eb6c40ac4.png",
+  "voiceRefUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/83bdcf2f-02d1-48a1-bdce-ced5dc3a5062.mp3",
+  "images": {
+    "q2_host_study": {
+      "localFile": "h3/qiqi-b5/q2_host_study.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/14-841a45c9-3329-49c4-ad25-59f3c599271a.png",
+      "cutoutFile": "h3/qiqi-b5/q2_host_study_cutout.png"
+    },
+    "q1_host_hoodie": {
+      "localFile": "h3/qiqi-b5/q1_host_hoodie.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/7-63e83faf-0a55-4f1b-b0b7-bc04b0bc7095.png",
+      "cutoutFile": "h3/qiqi-b5/q1_host_hoodie_cutout.png"
+    },
+    "q5_host_blue_nohp": {
+      "localFile": "h3/qiqi-b5/q5_host_blue_nohp.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/9-1dcf4190-b7f5-48d1-93c8-7599e3df3390.png",
+      "cutoutFile": "h3/qiqi-b5/q5_host_blue_nohp_cutout.png"
+    },
+    "q3_host_desk": {
+      "localFile": "h3/qiqi-b5/q3_host_desk.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/7-3bd3e25a-6d06-4d36-8f74-958df4d8d792.png",
+      "cutoutFile": "h3/qiqi-b5/q3_host_desk_cutout.png"
+    },
+    "q4_host_editor": {
+      "localFile": "h3/qiqi-b5/q4_host_editor.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/14-52c7d73e-ab2d-4a55-97ce-a2876a6e741f.png",
+      "cutoutFile": "h3/qiqi-b5/q4_host_editor_cutout.png"
+    },
+    "q5_host_blue_hp": {
+      "localFile": "h3/qiqi-b5/q5_host_blue_hp.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/13-3027e97b-db04-49ce-83b9-34f5edcab73b.png",
+      "cutoutFile": "h3/qiqi-b5/q5_host_blue_hp_cutout.png"
+    },
+    "q3_paris_1": {
+      "localFile": "art/qiqi-b5/q3_paris_1.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/11-f86f8b43-236c-45e1-9238-baf2f072fb16.png",
+      "cutoutFile": null
+    },
+    "q1_dog_door": {
+      "localFile": "art/qiqi-b5/q1_dog_door.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/15-56d569dc-fb2d-4ca7-a346-60c60f179d64.png",
+      "cutoutFile": null
+    },
+    "q4_cine_1": {
+      "localFile": "art/qiqi-b5/q4_cine_1.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/12-32244135-9fed-415e-97ff-13ca884173a1.png",
+      "cutoutFile": null
+    },
+    "q3_paris_3": {
+      "localFile": "art/qiqi-b5/q3_paris_3.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/15-4f9f0827-f3ec-49ea-989b-650a49e576fb.png",
+      "cutoutFile": null
+    },
+    "q3_paris_2": {
+      "localFile": "art/qiqi-b5/q3_paris_2.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/6-952568a2-28b7-48c5-9fb5-61b0f17f44df.png",
+      "cutoutFile": null
+    },
+    "q4_cine_3": {
+      "localFile": "art/qiqi-b5/q4_cine_3.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/6-a9083599-d0f6-4c0d-a0c3-b2bad46f45fd.png",
+      "cutoutFile": null
+    },
+    "q5_cover_suno_jp": {
+      "localFile": "art/qiqi-b5/q5_cover_suno_jp.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/13-e5fd5b3f-72e1-44d6-acc6-5c9d5aa3db13.png",
+      "cutoutFile": null
+    },
+    "q5_cover_melo_jp": {
+      "localFile": "art/qiqi-b5/q5_cover_melo_jp.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/1-f6070358-7fb4-456b-b6ca-def33bb1eecd.png",
+      "cutoutFile": null
+    },
+    "q4_cine_2": {
+      "localFile": "art/qiqi-b5/q4_cine_2.jpg",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261222/1-d2be617b-09e8-4f96-8f3d-682365e41cc1.png",
+      "cutoutFile": null
+    }
+  },
+  "suno": {
+    "qiqi_vlog_bgm": [
+      {
+        "file": "bgm/qiqi_vlog_lofi_v1.m4a",
+        "durationSec": 142.8,
+        "title": "Cozy Morning Light",
+        "lyric": "[Instrumental]"
+      },
+      {
+        "file": "bgm/qiqi_vlog_lofi_v2.m4a",
+        "durationSec": 108.4,
+        "title": "Cozy Morning Light",
+        "lyric": "[Instrumental]"
+      }
+    ],
+    "q5_suno_citypop": [
+      {
+        "file": "music/qiqi-b5/suno_citypop_v1.m4a",
+        "durationSec": 258,
+        "title": "午前二時の雨上がり",
+        "lyric": "[Verse 1]\n午前二時の角を曲がれば\n雨の匂いが髪にほどける\n水たまりには赤や青の\n看板の色が揺れていた\n\n[Pre-Chorus]\n少し冷えた指をポケットに\n今日のため息しまいこんで\n白い灯りの向こう側\nあなたの声を思い出す\n\n[Chorus]\n濡れた道にネオンが滲む\nひとりの帰り道を染めて\n明るいコンビニの窓辺で\n心がそっとほどけてく\n遠くても帰れる気がする\nこの夜を歩いてゆこう\n\n[Verse 2]\n自動ドアからこぼれる光\nあたたかいコーヒーの香り\nレジの人の「おつかれさま」\nそのひと言が胸にしみた\n\n[Pre-Chorus]\n傘のしずくをそっと払って\n眠る街の息を聞くの\n明日のことは明日でいい\n今はこのまま歩いてく\n\n[Chorus]\n濡れた道にネオンが滲む\nひとりの帰り道を染めて\n明るいコンビニの窓辺で\n心がそっとほどけてく\n遠くても帰れる気がする\nこの夜を歩いてゆこう\n\n[Bridge]\n信号が変わるそのあいだ\n雲の切れ間に風が吹く\n今日を越えた私のこと\n少し好きになれそうだよ\n\n[Final Chorus]\n濡れた道にネオンが滲む\nやさしい色に包まれて\n明るいコンビニの窓辺を\n背にして家路をたどる\n朝が来るまであと少し\nこの夜を抱いて帰ろう\n\n[Outro]\n午前二時の雨上がり\n足音だけがついてくる\n小さな灯り胸に残し\nおやすみ、今日の私"
+      },
+      {
+        "file": "music/qiqi-b5/suno_citypop_v2.m4a",
+        "durationSec": 247.2,
+        "title": "午前二時の雨上がり",
+        "lyric": "[Verse 1]\n午前二時の角を曲がれば\n雨の匂いが髪にほどける\n水たまりには赤や青の\n看板の色が揺れていた\n\n[Pre-Chorus]\n少し冷えた指をポケットに\n今日のため息しまいこんで\n白い灯りの向こう側\nあなたの声を思い出す\n\n[Chorus]\n濡れた道にネオンが滲む\nひとりの帰り道を染めて\n明るいコンビニの窓辺で\n心がそっとほどけてく\n遠くても帰れる気がする\nこの夜を歩いてゆこう\n\n[Verse 2]\n自動ドアからこぼれる光\nあたたかいコーヒーの香り\nレジの人の「おつかれさま」\nそのひと言が胸にしみた\n\n[Pre-Chorus]\n傘のしずくをそっと払って\n眠る街の息を聞くの\n明日のことは明日でいい\n今はこのまま歩いてく\n\n[Chorus]\n濡れた道にネオンが滲む\nひとりの帰り道を染めて\n明るいコンビニの窓辺で\n心がそっとほどけてく\n遠くても帰れる気がする\nこの夜を歩いてゆこう\n\n[Bridge]\n信号が変わるそのあいだ\n雲の切れ間に風が吹く\n今日を越えた私のこと\n少し好きになれそうだよ\n\n[Final Chorus]\n濡れた道にネオンが滲む\nやさしい色に包まれて\n明るいコンビニの窓辺を\n背にして家路をたどる\n朝が来るまであと少し\nこの夜を抱いて帰ろう\n\n[Outro]\n午前二時の雨上がり\n足音だけがついてくる\n小さな灯り胸に残し\nおやすみ、今日の私"
+      }
+    ]
+  }
+}

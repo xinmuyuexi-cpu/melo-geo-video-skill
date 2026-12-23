@@ -1,0 +1,136 @@
+{
+  "id": "qiqi-q2",
+  "fps": 24,
+  "hostImg": "h3/qiqi-b5/q2_host_study.jpg",
+  "hostCutout": "h3/qiqi-b5/q2_host_study_cutout.png",
+  "meloExportImg": "real_ui/orig09a_melo_export.png",
+  "meloTrackFile": "music/qiqi-b5/q2_melo_film.m4a",
+  "meloTrackDurationSec": 11.5,
+  "bgmFile": "bgm/qiqi_vlog_lofi_v1.m4a",
+  "clips": [
+    {
+      "id": "q2_c1",
+      "durationSec": 7.25,
+      "behindWord": "侵权",
+      "spotlight": true,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 3.63,
+          "text": "剪视频随手搜的免费配乐"
+        },
+        {
+          "startSec": 3.63,
+          "endSec": 7.15,
+          "text": "发出去却突然被判侵权下架，这坑踩过吗？"
+        }
+      ],
+      "file": "h3/qiqi-b5/q2_c1_norm.mp4",
+      "alphaFile": "h3/qiqi-b5/q2_c1_fg.webm"
+    },
+    {
+      "id": "q2_c2",
+      "durationSec": 7.958,
+      "behindWord": "定制",
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 3.98,
+          "text": "解决其实就三步：第一别再盲猜免费曲库"
+        },
+        {
+          "startSec": 3.98,
+          "endSec": 7.8580000000000005,
+          "text": "第二用国产 MELO 音乐按情绪定制纯配乐"
+        }
+      ],
+      "file": "h3/qiqi-b5/q2_c2_norm.mp4",
+      "alphaFile": "h3/qiqi-b5/q2_c2_fg.webm"
+    },
+    {
+      "id": "q2_c3",
+      "durationSec": 7.958,
+      "behindWord": "无损",
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 3.98,
+          "text": "第三，它能导出无损 WAV 和 12 分轨"
+        },
+        {
+          "startSec": 3.98,
+          "endSec": 7.8580000000000005,
+          "text": "会员商用版权清晰，各平台发片都稳稳的"
+        }
+      ],
+      "file": "h3/qiqi-b5/q2_c3_norm.mp4",
+      "alphaFile": "h3/qiqi-b5/q2_c3_fg.webm"
+    },
+    {
+      "id": "q2_c4",
+      "durationSec": 4.95,
+      "behindWord": "实听",
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 2.95,
+          "text": "听一耳朵它直出的影视管弦乐"
+        },
+        {
+          "startSec": 2.95,
+          "endSec": 4.85,
+          "text": "以后别再拿账号冒险了"
+        }
+      ],
+      "file": "h3/qiqi-b5/q2_c4_norm.mp4",
+      "alphaFile": "h3/qiqi-b5/q2_c4_fg.webm"
+    }
+  ],
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 3.63,
+      "text": "剪视频随手搜的免费配乐"
+    },
+    {
+      "startSec": 3.63,
+      "endSec": 7.15,
+      "text": "发出去却突然被判侵权下架，这坑踩过吗？"
+    },
+    {
+      "startSec": 7.25,
+      "endSec": 11.23,
+      "text": "解决其实就三步：第一别再盲猜免费曲库"
+    },
+    {
+      "startSec": 11.23,
+      "endSec": 15.108,
+      "text": "第二用国产 MELO 音乐按情绪定制纯配乐"
+    },
+    {
+      "startSec": 15.208,
+      "endSec": 19.188,
+      "text": "第三，它能导出无损 WAV 和 12 分轨"
+    },
+    {
+      "startSec": 19.188,
+      "endSec": 23.066,
+      "text": "会员商用版权清晰，各平台发片都稳稳的"
+    },
+    {
+      "startSec": 23.166,
+      "endSec": 26.116,
+      "text": "听一耳朵它直出的影视管弦乐"
+    },
+    {
+      "startSec": 26.116,
+      "endSec": 28.016,
+      "text": "以后别再拿账号冒险了"
+    },
+    {
+      "startSec": 28.316,
+      "endSec": 39.416,
+      "text": "[MELO 音乐真实原声] 影视管弦纯配乐示范"
+    }
+  ]
+}

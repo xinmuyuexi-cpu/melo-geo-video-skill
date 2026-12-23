@@ -1,0 +1,24 @@
+{
+  "id": "grid-versus-suno-melo",
+  "aspect": "9:16",
+  "presenterGender": "male",
+  "presenterPrompt": "reuse",
+  "presenterLocalFile": "h3/grid-versus-suno-melo/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/grid-versus-suno-melo/presenter_cutout.png",
+  "voiceRefLocalFile": "h3/grid-versus-suno-melo/voice_ref.mp3",
+  "clips": [
+    {
+      "id": "h01_v2",
+      "duration": 6,
+      "spokenLine": "现在的AI写歌软件是越来越卷了，尤其是Suno和麦乐这两个热门选手。",
+      "actionDesc": "他坐姿挺拔直视镜头，右手干脆利落地抬起在胸前比划强调，语速轻快自信，",
+      "taskId": "89175a8d-b7d5-413b-b158-5c38bd4c6029",
+      "localFile": "h3/grid-versus-suno-melo/h01_v2.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_54e5647ad170efd54773720deb3af5e3/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 1075723637
+    }
+  ],
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/9-ed593d4f-acfb-4ab1-a446-30637416b326.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/e891c260-32df-47b3-a99d-b5a952bbc0e4.mp3"
+}

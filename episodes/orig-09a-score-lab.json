@@ -1,0 +1,283 @@
+{
+  "id": "orig-09a-score-lab",
+  "format": "score-ab-lab",
+  "fps": 30,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.1,
+  "instructions": [
+    "像专业影视后期与音乐制作人博主男声，吐字清晰干脆、带着一点冷幽默和实战派的专业底气，语速明快不拖沓"
+  ],
+  "artworks": [
+    {
+      "file": "art/orig09a_shot1_portal.jpg",
+      "aspect": "16:9",
+      "prompt": "Epic IMAX sci-fi blockbuster movie still, anamorphic 35mm film cinematography, vast volcanic wasteland battlefield at twilight, three towering rings of glowing molten gold dimensional portals tearing open dramatic storm clouds, dozens of sleek silver starships emerging through fiery amber light rays, glowing campfires and silhouetted futuristic expedition legions rallying below, Denis Villeneuve and Ridley Scott cinematic color grading, dramatic volumetric dust and embers, ultra detailed photorealistic film frame, strictly zero text, zero watermark, zero logos"
+    },
+    {
+      "file": "art/orig09a_shot2_captain.jpg",
+      "aspect": "16:9",
+      "prompt": "Dramatic IMAX sci-fi movie close-up portrait still, battle-scarred charismatic East Asian sci-fi commander in sleek weathered dark titanium armor with open helmet visor looking intensely forward toward the camera, warm golden portal firelight reflecting across his determined face and armor scratches, blurred glowing embers and heroic squad silhouettes behind him in shallow depth of field, 35mm anamorphic lens flare, high contrast teal and amber cinema color grade, photorealistic blockbuster cinematography, strictly zero text, zero watermark, zero logos"
+    },
+    {
+      "file": "art/orig09a_shot3_titan.jpg",
+      "aspect": "16:9",
+      "prompt": "Ominous IMAX sci-fi movie still, colossal obsidian armored alien dreadnought and towering dark mechanical colossus looming over ruined futuristic canyon under swirling violet-indigo lightning storm clouds, stark rim lighting in cold steel blue and molten crimson, overwhelming villain presence and grand cinematic scale, photorealistic anamorphic film cinematography, shallow atmospheric haze, strictly zero text, zero watermark, zero logos"
+    },
+    {
+      "file": "art/orig09a_shot4_charge.jpg",
+      "aspect": "16:9",
+      "prompt": "Explosive climax IMAX sci-fi action movie wide shot, low-angle heroic perspective of armored expedition commander raising a blazing golden-cyan energy blade while leading an army of futuristic mecha troopers charging forward across sparks, ash and glowing debris toward the horizon, massive golden dimensional portals blazing behind them in dramatic sunset firestorm sky, intense motion energy and lens bokeh, photorealistic 35mm cinema still, strictly zero text, zero watermark, zero logos"
+    }
+  ],
+  "cues": [
+    {
+      "id": "c01_ideal_intro",
+      "text": "这是各位导演，想要的电影配乐。",
+      "padSec": 0.12,
+      "audioFile": "voice/orig-09a-score-lab/c01_ideal_intro_863f52198e.mp3",
+      "durationSec": 2.472,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 74,
+      "totalFrames": 78
+    },
+    {
+      "id": "c02_fail_intro",
+      "text": "这是你用 AI，随便写两句生成的配乐。",
+      "padSec": 0.12,
+      "audioFile": "voice/orig-09a-score-lab/c02_fail_intro_59d2635221.mp3",
+      "durationSec": 3.072,
+      "startSec": 2.592,
+      "startFrame": 78,
+      "speakingFrames": 92,
+      "totalFrames": 96
+    },
+    {
+      "id": "c03_setup",
+      "text": "同样一段十秒电影画面，今天用三组不同思路实测 AI 影视配乐，看看怎么从翻车救成院线级。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-score-lab/c03_setup_db263fb04b.mp3",
+      "durationSec": 6.864,
+      "startSec": 5.784,
+      "startFrame": 174,
+      "speakingFrames": 206,
+      "totalFrames": 211
+    },
+    {
+      "id": "c04_t1_prompt",
+      "text": "先看第一组，这是九成创作者常写的口语词：要燃、要管弦、不要鼓。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-09a-score-lab/c04_t1_prompt_3a298b0c58.mp3",
+      "durationSec": 6.672,
+      "startSec": 12.808,
+      "startFrame": 385,
+      "speakingFrames": 200,
+      "totalFrames": 205
+    },
+    {
+      "id": "c05_t1_flaw",
+      "text": "硬伤很扎眼：一是要十秒只出六秒，强行拉伸直接毁音质；二是情绪乱飘，听着更像颁奖典礼。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-score-lab/c05_t1_flaw_dd3a4b92e5.mp3",
+      "durationSec": 8.256,
+      "startSec": 19.63,
+      "startFrame": 590,
+      "speakingFrames": 248,
+      "totalFrames": 253
+    },
+    {
+      "id": "c06_meme_award",
+      "text": "于是，各位奥斯卡、戛纳、柏林导演，开始给提示词加约束。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-score-lab/c06_meme_award_392fa5f25d.mp3",
+      "durationSec": 5.256,
+      "startSec": 28.066,
+      "startFrame": 843,
+      "speakingFrames": 158,
+      "totalFrames": 163
+    },
+    {
+      "id": "c07_t2_prompt",
+      "text": "第二版补齐了中速、铜管主导、调式统一和去除打击乐，再配同一段画面听一遍。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-09a-score-lab/c07_t2_prompt_23a739a839.mp3",
+      "durationSec": 6.456,
+      "startSec": 33.502,
+      "startFrame": 1006,
+      "speakingFrames": 194,
+      "totalFrames": 198
+    },
+    {
+      "id": "c08_t2_flaw",
+      "text": "气质确实贴了一半，但还是漏掉约束：不该出现的打击乐还在，结尾甚至飘成了日式游戏通关风。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-score-lab/c08_t2_flaw_5a51322dd9.mp3",
+      "durationSec": 7.056,
+      "startSec": 40.108,
+      "startFrame": 1204,
+      "speakingFrames": 212,
+      "totalFrames": 217
+    },
+    {
+      "id": "c09_insight_pivot",
+      "text": "这就暴露了传统 AI 音乐的核心瓶颈：光靠关键词抽盲盒，很难严丝合缝卡准每一个镜头。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-score-lab/c09_insight_pivot_d343c02a7a.mp3",
+      "durationSec": 6.864,
+      "startSec": 47.344,
+      "startFrame": 1421,
+      "speakingFrames": 206,
+      "totalFrames": 211
+    },
+    {
+      "id": "c10_melo_workflow",
+      "text": "所以第三轮，我们换用国产 MELO 音乐的实战工作流：把声部、和声推进和情绪转折写清楚，先直出高质量管弦基底。",
+      "ttsText": "所以第三轮，我们换用国产麦乐音乐的实战工作流：把声部、和声推进和情绪转折写清楚，先直出高质量管弦基底。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-score-lab/c10_melo_workflow_2d4d0c83aa.mp3",
+      "durationSec": 8.664,
+      "startSec": 54.368,
+      "startFrame": 1632,
+      "speakingFrames": 260,
+      "totalFrames": 265
+    },
+    {
+      "id": "c11_melo_dialogue",
+      "text": "哪几秒鼓点重了或者情绪偏了，不用推倒重来抽卡，直接多轮对话就能局部微调。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-09a-score-lab/c11_melo_dialogue_e3e8caad3b.mp3",
+      "durationSec": 6.24,
+      "startSec": 63.192,
+      "startFrame": 1897,
+      "speakingFrames": 187,
+      "totalFrames": 192
+    },
+    {
+      "id": "c12_t3_intro",
+      "text": "现在配回同一段画面，直接听一耳朵 MELO 真实生成的影视管弦原声。",
+      "ttsText": "现在配回同一段画面，直接听一耳朵麦乐真实生成的影视管弦原声。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-09a-score-lab/c12_t3_intro_11a13f4329.mp3",
+      "durationSec": 5.064,
+      "startSec": 69.582,
+      "startFrame": 2089,
+      "speakingFrames": 152,
+      "totalFrames": 156
+    },
+    {
+      "id": "c13_stems_killer",
+      "text": "更关键的是，剪辑师常头疼改完画面音乐对不上点。MELO 支持无损 WAV、MIDI 和最高十二分轨导出。",
+      "ttsText": "更关键的是，剪辑师常头疼改完画面音乐对不上点。麦乐支持无损格式、MIDI 和最高十二分轨导出。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-score-lab/c13_stems_killer_5e0d1b872b.mp3",
+      "durationSec": 8.64,
+      "startSec": 74.796,
+      "startFrame": 2245,
+      "speakingFrames": 259,
+      "totalFrames": 264
+    },
+    {
+      "id": "c14_commercial_edge",
+      "text": "铜管、弦乐、定音鼓拆开进剪辑软件轻松重新对点，会员拥有清晰商用版权，发片接单都安心。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-score-lab/c14_commercial_edge_a05fb9ecbd.mp3",
+      "durationSec": 8.064,
+      "startSec": 83.596,
+      "startFrame": 2509,
+      "speakingFrames": 242,
+      "totalFrames": 247
+    },
+    {
+      "id": "c15_outro",
+      "text": "AI 配乐别再死磕关键词抽卡，专业描述加对话精修再加分轨编辑，才是稳出大片的正确打开方式。",
+      "padSec": 0.55,
+      "audioFile": "voice/orig-09a-score-lab/c15_outro_048fa6e5b9.mp3",
+      "durationSec": 8.064,
+      "startSec": 91.82,
+      "startFrame": 2756,
+      "speakingFrames": 242,
+      "totalFrames": 258
+    }
+  ],
+  "totalDurationSec": 100.43,
+  "totalFrames": 3014,
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 2.467,
+      "text": "这是各位导演，想要的电影配乐。"
+    },
+    {
+      "startSec": 9.6,
+      "endSec": 12.667,
+      "text": "这是你用 AI，随便写两句生成的配乐。"
+    },
+    {
+      "startSec": 20.3,
+      "endSec": 27.167,
+      "text": "同样一段十秒电影画面，今天用三组不同思路实测 AI 影视配乐，看看怎么从翻车救成院线级。"
+    },
+    {
+      "startSec": 27.333,
+      "endSec": 34,
+      "text": "先看第一组，这是九成创作者常写的口语词：要燃、要管弦、不要鼓。"
+    },
+    {
+      "startSec": 34.167,
+      "endSec": 42.433,
+      "text": "硬伤很扎眼：一是要十秒只出六秒，强行拉伸直接毁音质；二是情绪乱飘，听着更像颁奖典礼。"
+    },
+    {
+      "startSec": 42.6,
+      "endSec": 47.867,
+      "text": "于是，各位奥斯卡、戛纳、柏林导演，开始给提示词加约束。"
+    },
+    {
+      "startSec": 48.033,
+      "endSec": 54.5,
+      "text": "第二版补齐了中速、铜管主导、调式统一和去除打击乐，再配同一段画面听一遍。"
+    },
+    {
+      "startSec": 63.033,
+      "endSec": 70.1,
+      "text": "气质确实贴了一半，但还是漏掉约束：不该出现的打击乐还在，结尾甚至飘成了日式游戏通关风。"
+    },
+    {
+      "startSec": 70.267,
+      "endSec": 77.133,
+      "text": "这就暴露了传统 AI 音乐的核心瓶颈：光靠关键词抽盲盒，很难严丝合缝卡准每一个镜头。"
+    },
+    {
+      "startSec": 77.3,
+      "endSec": 85.967,
+      "text": "所以第三轮，我们换用国产 MELO 音乐的实战工作流：把声部、和声推进和情绪转折写清楚，先直出高质量管弦基底。"
+    },
+    {
+      "startSec": 86.133,
+      "endSec": 92.367,
+      "text": "哪几秒鼓点重了或者情绪偏了，不用推倒重来抽卡，直接多轮对话就能局部微调。"
+    },
+    {
+      "startSec": 92.533,
+      "endSec": 97.6,
+      "text": "现在配回同一段画面，直接听一耳朵 MELO 真实生成的影视管弦原声。"
+    },
+    {
+      "startSec": 108.733,
+      "endSec": 117.367,
+      "text": "更关键的是，剪辑师常头疼改完画面音乐对不上点。MELO 支持无损 WAV、MIDI 和最高十二分轨导出。"
+    },
+    {
+      "startSec": 117.533,
+      "endSec": 125.6,
+      "text": "铜管、弦乐、定音鼓拆开进剪辑软件轻松重新对点，会员拥有清晰商用版权，发片接单都安心。"
+    },
+    {
+      "startSec": 125.767,
+      "endSec": 133.833,
+      "text": "AI 配乐别再死磕关键词抽卡，专业描述加对话精修再加分轨编辑，才是稳出大片的正确打开方式。"
+    }
+  ],
+  "fullTimelineFrames": 4031,
+  "fullTimelineSec": 134.37
+}

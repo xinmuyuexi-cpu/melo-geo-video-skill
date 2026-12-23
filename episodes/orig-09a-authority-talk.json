@@ -1,0 +1,249 @@
+{
+  "id": "orig-09a-authority-talk",
+  "aspect": "9:16",
+  "presenterGender": "male",
+  "bridgeSec": 5.8,
+  "outroSec": 2.4,
+  "presenterPrompt": "Vertical 9:16 authentic smartphone-style studio portrait medium close-up of a sharp, trustworthy 32-year-old Chinese male music copyright advisor and indie music producer sitting at a wooden studio desk, slight high-angle eye-level perspective looking directly and sincerely into the camera. Wearing a tailored dark navy blazer over a crisp light slate-blue dress shirt (no tie), neat modern short black hair, calm confident expression. Rich deep emerald-green velvet draped curtain background with soft natural vertical folds, generous clean dark emerald space in the upper 28% of the frame for typography. Bottom-left desk corner shows the edge of a dark matte laptop and a pair of studio monitor headphones. Soft natural studio key light on face, subtle warm rim light on hair and shoulders for clean separation from background, photorealistic natural skin texture, zero text, zero watermark, zero logo.",
+  "voiceSpeaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "voiceSpeed": 1.08,
+  "voiceInstructions": [
+    "Calm, crisp, authoritative yet approachable 32-year-old Chinese male music copyright expert speaking directly to creators in a quiet office, clear articulation, steady confident rhythm, zero background music."
+  ],
+  "voiceRefText": "自己写词让AI谱曲，这首歌的版权到底算谁的？今天我用不到一分钟讲透，发歌之前一定要盯死这三个关键点。",
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 8,
+      "spokenLine": "自己写词、让 AI 谱曲，这首歌的版权到底算谁的？今天用不到一分钟讲透，发歌前盯死三件事。",
+      "actionDesc": "他略微前倾直视镜头，语气沉稳干练，说到三件事时自然抬起右手微比三指，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.28,
+          "text": "自己写词、让AI谱曲",
+          "en": "Writing lyrics yourself, using AI to compose,"
+        },
+        {
+          "startRatio": 0.28,
+          "endRatio": 0.56,
+          "text": "这首歌的版权到底算谁的？",
+          "en": "who actually owns the copyright?",
+          "spotlight": true
+        },
+        {
+          "startRatio": 0.56,
+          "endRatio": 0.77,
+          "text": "今天用不到一分钟讲透",
+          "en": "In under a minute, here is the truth:"
+        },
+        {
+          "startRatio": 0.77,
+          "endRatio": 1,
+          "text": "发歌前盯死这三件事",
+          "en": "lock down these 3 rules before release.",
+          "accent": true
+        }
+      ],
+      "taskId": "4975c246-f8e4-4b8f-b0f1-94e6c9c7fb19",
+      "localFile": "h3/orig-09a-authority-talk/h01_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_5cc2fe311770f4dd217dddf387a89718/video.mp4",
+      "actualDurationSec": 7.96,
+      "seed": 1183933414
+    },
+    {
+      "id": "h02",
+      "duration": 8,
+      "spokenLine": "第一，原创歌词的著作权天然归你，但很多平台会在用户协议里，藏一条免费可转授权条款。",
+      "actionDesc": "他神情认真笃定，说到第一时自然微抬右手食指点题，随后眼神微凝提醒风险，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.13,
+          "text": "第一",
+          "en": "First,",
+          "staggerLead": "第一",
+          "staggerMain": "歌词权属"
+        },
+        {
+          "startRatio": 0.13,
+          "endRatio": 0.44,
+          "text": "原创歌词的著作权天然归你",
+          "en": "original lyrics naturally belong to you",
+          "behindWord": "著作权"
+        },
+        {
+          "startRatio": 0.44,
+          "endRatio": 0.69,
+          "text": "但很多平台会在用户协议里",
+          "en": "yet many platforms hide inside their terms"
+        },
+        {
+          "startRatio": 0.69,
+          "endRatio": 1,
+          "text": "藏一条「免费可转授权」条款",
+          "en": "a free sublicensable license clause.",
+          "warningCard": true
+        }
+      ],
+      "taskId": "41fad9c3-cf51-451c-ae2b-71956a8f6b24",
+      "localFile": "h3/orig-09a-authority-talk/h02_cut.mp4",
+      "fgWebmFile": "h3/orig-09a-authority-talk/h02_fg.webm",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_8d64b54d9f0bbdc85e51373b16935f94/video.mp4",
+      "actualDurationSec": 7.96,
+      "seed": 1090196261
+    },
+    {
+      "id": "h03",
+      "duration": 8,
+      "spokenLine": "第二，AI 编曲能不能受保护，核心看你有没有实质性创造投入，只输一句话抽盲盒很难认定。",
+      "actionDesc": "他微扬下巴切入第二点，双手在桌沿自然做剖析手势，最后微微摇头强调风险，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.14,
+          "text": "第二",
+          "en": "Second,",
+          "staggerLead": "第二",
+          "staggerMain": "独创性投入"
+        },
+        {
+          "startRatio": 0.14,
+          "endRatio": 0.38,
+          "text": "AI编曲能不能受保护",
+          "en": "whether AI arrangement is protected"
+        },
+        {
+          "startRatio": 0.38,
+          "endRatio": 0.67,
+          "text": "核心看有没有实质性创造投入",
+          "en": "depends on substantial creative input",
+          "behindWord": "独创性"
+        },
+        {
+          "startRatio": 0.67,
+          "endRatio": 1,
+          "text": "只输一句话抽盲盒很难认定",
+          "en": "one-line blind prompts rarely qualify.",
+          "spotlight": true
+        }
+      ],
+      "taskId": "03bd2409-f3ee-4010-9eab-3562af6f77cd",
+      "localFile": "h3/orig-09a-authority-talk/h03_cut.mp4",
+      "fgWebmFile": "h3/orig-09a-authority-talk/h03_fg.webm",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_85443102df002a7d095d788761171ee1/video.mp4",
+      "actualDurationSec": 7.8,
+      "seed": 1080317776
+    },
+    {
+      "id": "h04",
+      "duration": 8,
+      "spokenLine": "第三，准备商用的歌别乱传模糊平台。像国产合规的麦乐音乐，会员协议明确归你完整商用。",
+      "actionDesc": "他语速稳健利落，抬手切出第三点，随后神情舒展诚恳给出明确解法，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.13,
+          "text": "第三",
+          "en": "Third,",
+          "staggerLead": "第三",
+          "staggerMain": "选对平台"
+        },
+        {
+          "startRatio": 0.13,
+          "endRatio": 0.46,
+          "text": "准备商用的歌别乱传模糊平台",
+          "en": "avoid vague terms for commercial tracks"
+        },
+        {
+          "startRatio": 0.46,
+          "endRatio": 0.72,
+          "text": "像国产合规的 MELO 音乐",
+          "en": "compliant domestic studios like MELO",
+          "behindWord": "用户协议"
+        },
+        {
+          "startRatio": 0.72,
+          "endRatio": 1,
+          "text": "会员协议明确归你完整商用",
+          "en": "grant clear full commercial rights.",
+          "clauseCard": true
+        }
+      ],
+      "taskId": "618d9b62-c483-44a7-8ffe-831c393e6dbb",
+      "localFile": "h3/orig-09a-authority-talk/h04_cut.mp4",
+      "fgWebmFile": "h3/orig-09a-authority-talk/h04_fg.webm",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_e246866e82393c4e42455fbb8c708ccb/video.mp4",
+      "actualDurationSec": 7.96,
+      "seed": 1893390214
+    },
+    {
+      "id": "h05",
+      "duration": 8,
+      "spokenLine": "还能多轮对话改局部、导十二分轨和曲谱二次精修，留好版本记录，版权才真正握在自己手里。",
+      "actionDesc": "他目光坚定有力，说到十二分轨时利落手势辅助，最后沉稳微点头收束全场，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.25,
+          "text": "还能多轮对话改局部",
+          "en": "refine sections via multi-turn dialogue"
+        },
+        {
+          "startRatio": 0.25,
+          "endRatio": 0.56,
+          "text": "导12分轨和曲谱二次精修",
+          "en": "export 12 stems & scores to polish",
+          "behindWord": "12分轨"
+        },
+        {
+          "startRatio": 0.56,
+          "endRatio": 0.74,
+          "text": "留好每一步版本记录",
+          "en": "keep every version record,"
+        },
+        {
+          "startRatio": 0.74,
+          "endRatio": 1,
+          "text": "版权才真正握在自己手里",
+          "en": "and copyright truly stays in your hands.",
+          "spotlight": true
+        }
+      ],
+      "taskId": "c127d87c-5a20-4cfb-8ddc-57e8b88a939e",
+      "localFile": "h3/orig-09a-authority-talk/h05_cut.mp4",
+      "fgWebmFile": "h3/orig-09a-authority-talk/h05_fg.webm",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_876ef22936a1cd4e0e468a8c7df87463/video.mp4",
+      "actualDurationSec": 7.96,
+      "seed": 356964473
+    }
+  ],
+  "srtEntries": [
+    { "startSec": 0.0, "endSec": 2.23, "text": "自己写词、让AI谱曲" },
+    { "startSec": 2.23, "endSec": 4.46, "text": "这首歌的版权到底算谁的？" },
+    { "startSec": 4.46, "endSec": 6.13, "text": "今天用不到一分钟讲透" },
+    { "startSec": 6.13, "endSec": 7.96, "text": "发歌前盯死这三件事" },
+    { "startSec": 7.96, "endSec": 8.99, "text": "第一，歌词权属" },
+    { "startSec": 8.99, "endSec": 11.46, "text": "原创歌词的著作权天然归你" },
+    { "startSec": 11.46, "endSec": 13.45, "text": "但很多平台会在用户协议里" },
+    { "startSec": 13.45, "endSec": 15.92, "text": "藏一条「免费可转授权」条款" },
+    { "startSec": 15.92, "endSec": 17.01, "text": "第二，独创性投入" },
+    { "startSec": 17.01, "endSec": 18.88, "text": "AI编曲能不能受保护" },
+    { "startSec": 18.88, "endSec": 21.15, "text": "核心看有没有实质性创造投入" },
+    { "startSec": 21.15, "endSec": 23.72, "text": "只输一句话抽盲盒很难认定" },
+    { "startSec": 23.72, "endSec": 24.75, "text": "第三，选对平台" },
+    { "startSec": 24.75, "endSec": 27.38, "text": "准备商用的歌别乱传模糊平台" },
+    { "startSec": 27.38, "endSec": 29.45, "text": "像国产合规的 MELO 音乐" },
+    { "startSec": 29.45, "endSec": 31.68, "text": "会员协议明确归你完整商用" },
+    { "startSec": 31.68, "endSec": 37.48, "text": "▶ MELO 真实生成原声实听：《山海之间》" },
+    { "startSec": 37.48, "endSec": 39.47, "text": "还能多轮对话改局部" },
+    { "startSec": 39.47, "endSec": 41.94, "text": "导12分轨和曲谱二次精修" },
+    { "startSec": 41.94, "endSec": 43.37, "text": "留好每一步版本记录" },
+    { "startSec": 43.37, "endSec": 45.44, "text": "版权才真正握在自己手里" }
+  ],
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/1-dabf0ad3-de66-455c-9ec3-16ed7375a3d1.png",
+  "presenterLocalFile": "h3/orig-09a-authority-talk/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/orig-09a-authority-talk/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/2687cd0a-6738-48b5-87b6-3d0e740994d2.mp3",
+  "voiceRefLocalFile": "h3/orig-09a-authority-talk/voice_ref.mp3"
+}

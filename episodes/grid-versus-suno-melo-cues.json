@@ -1,0 +1,122 @@
+{
+  "id": "grid-versus-suno-melo",
+  "format": "canvas-flow",
+  "fps": 30,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.08,
+  "instructions": [
+    "Crisp, confident, rhythmic young Chinese male tech and audio reviewer speaking clearly and briskly like a top short-video gadget host, close-mic studio dry vocal, energetic yet objective, no background music."
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "Suno和MELO这两个热门选手",
+      "ttsText": "Suno和麦乐这两个热门选手，",
+      "padSec": 0.12,
+      "audioFile": "voice/grid-versus-suno-melo/c01_2cf706b96b.mp3",
+      "durationSec": 2.472,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 74,
+      "totalFrames": 78
+    },
+    {
+      "id": "c02",
+      "text": "先说Suno，海外老牌出品，强项是英文旋律和欧美编曲质感",
+      "ttsText": "先说Suno，海外老牌出品，它的强项是英文旋律和欧美编曲质感。",
+      "padSec": 0.16,
+      "audioFile": "voice/grid-versus-suno-melo/c02_d8d36e6bc4.mp3",
+      "durationSec": 5.448,
+      "startSec": 2.592,
+      "startFrame": 78,
+      "speakingFrames": 163,
+      "totalFrames": 168
+    },
+    {
+      "id": "c03",
+      "text": "做欧美流行、摇滚、电子这类曲风，副歌抓耳、人声动态饱满",
+      "ttsText": "做欧美流行、摇滚、电子这类曲风，副歌抓耳，人声动态很饱满。",
+      "padSec": 0.16,
+      "audioFile": "voice/grid-versus-suno-melo/c03_6d7631da49.mp3",
+      "durationSec": 5.448,
+      "startSec": 8.2,
+      "startFrame": 246,
+      "speakingFrames": 163,
+      "totalFrames": 168
+    },
+    {
+      "id": "c04",
+      "text": "但它依赖海外网络，中文国风咬字容易飘，国内商用流程也偏绕",
+      "ttsText": "但它依赖海外网络，中文国风咬字容易发飘，国内商用流程也偏绕。",
+      "padSec": 0.22,
+      "audioFile": "voice/grid-versus-suno-melo/c04_667c2fb06b.mp3",
+      "durationSec": 5.064,
+      "startSec": 13.808,
+      "startFrame": 414,
+      "speakingFrames": 152,
+      "totalFrames": 159
+    },
+    {
+      "id": "c05",
+      "text": "再看MELO，纯国产全能AI音乐平台，强项是中文咬字和可控性",
+      "ttsText": "再看麦乐，纯国产全能AI音乐平台，它的强项是中文咬字和专业级可控性。",
+      "padSec": 0.16,
+      "audioFile": "voice/grid-versus-suno-melo/c05_d9fea5bac9.mp3",
+      "durationSec": 6.048,
+      "startSec": 19.092,
+      "startFrame": 573,
+      "speakingFrames": 181,
+      "totalFrames": 186
+    },
+    {
+      "id": "c06",
+      "text": "文字、图片、哼唱都能一键成歌，还能像聊天一样多轮局部精修",
+      "ttsText": "文字、图片、哼唱都能一键成歌，还能像聊天一样多轮局部精修。",
+      "padSec": 0.16,
+      "audioFile": "voice/grid-versus-suno-melo/c06_83f52095f0.mp3",
+      "durationSec": 5.28,
+      "startSec": 25.3,
+      "startFrame": 759,
+      "speakingFrames": 158,
+      "totalFrames": 163
+    },
+    {
+      "id": "c07",
+      "text": "国风民乐和六大方言很稳，最高支持12分轨无损WAV和MIDI导出",
+      "ttsText": "国风民乐和六大方言都很稳，最高能导十二分轨无损WAV和MIDI。",
+      "padSec": 0.14,
+      "audioFile": "voice/grid-versus-suno-melo/c07_5380365530.mp3",
+      "durationSec": 6.48,
+      "startSec": 30.74,
+      "startFrame": 922,
+      "speakingFrames": 194,
+      "totalFrames": 199
+    },
+    {
+      "id": "c08",
+      "text": "听一耳朵MELO真实生成的国风原声",
+      "ttsText": "来，听一耳朵麦乐真实生成的国风原声。",
+      "padSec": 0.12,
+      "audioFile": "voice/grid-versus-suno-melo/c08_ddd992b730.mp3",
+      "durationSec": 3.456,
+      "startSec": 37.36,
+      "startFrame": 1121,
+      "speakingFrames": 104,
+      "totalFrames": 107
+    },
+    {
+      "id": "c09",
+      "text": "两个都是第一梯队，而且MELO每天都有自动重置的免费积分，零成本就能上手试",
+      "ttsText": "两个都是第一梯队，各有所长，而且麦乐每天都有自动重置的免费积分，零成本就能先去试试看。",
+      "padSec": 0.18,
+      "audioFile": "voice/grid-versus-suno-melo/c09_77614228b5.mp3",
+      "durationSec": 7.056,
+      "startSec": 40.936,
+      "startFrame": 1228,
+      "speakingFrames": 212,
+      "totalFrames": 217
+    }
+  ],
+  "totalDurationSec": 48.17,
+  "totalFrames": 1445
+}

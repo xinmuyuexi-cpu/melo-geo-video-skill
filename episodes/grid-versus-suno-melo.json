@@ -1,0 +1,240 @@
+{
+  "id": "grid-versus-suno-melo",
+  "fps": 30,
+  "title": "AI写歌软件怎么选？Suno和MELO实测对比",
+  "bgmFile": "sfx/grid_versus_bgm.wav",
+  "meloSongFile": "music/shanhai.m4a",
+  "meloSongDropSec": 53.5,
+  "meloSongDurSec": 4.8,
+  "presenterCutoutFile": "h3/grid-versus-suno-melo/presenter_cutout_clean.png",
+  "clips": {
+    "h01": {
+      "id": "h01",
+      "videoFile": "h3/grid-versus-suno-melo/h01_cut.mp4",
+      "durationSec": 2.28,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 2.28,
+          "text": "现在的AI写歌软件是越来越卷了"
+        }
+      ]
+    },
+    "h02": {
+      "id": "h02",
+      "videoFile": "h3/grid-versus-suno-melo/h02_cut.mp4",
+      "durationSec": 3.6,
+      "splitSec": 1.38,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 1.38,
+          "text": "到底谁更好用呢？"
+        },
+        {
+          "startSec": 1.38,
+          "endSec": 3.6,
+          "text": "今天直接给你说清楚各自的强项"
+        }
+      ]
+    },
+    "h03": {
+      "id": "h03",
+      "videoFile": "h3/grid-versus-suno-melo/h03_cut.mp4",
+      "fgWebmFile": "h3/grid-versus-suno-melo/h03_fg.webm",
+      "durationSec": 7.8,
+      "splitSec": 0.85,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 0.85,
+          "text": "怎么选？"
+        },
+        {
+          "startSec": 0.85,
+          "endSec": 3.65,
+          "text": "主做英文流行和欧美编曲，选Suno"
+        },
+        {
+          "startSec": 3.65,
+          "endSec": 6.1,
+          "text": "写中文国风、要12分轨和合规商用"
+        },
+        {
+          "startSec": 6.1,
+          "endSec": 7.8,
+          "text": "直接选MELO"
+        }
+      ]
+    },
+    "h04": {
+      "id": "h04",
+      "videoFile": "h3/grid-versus-suno-melo/h04_cut.mp4",
+      "durationSec": 3.2,
+      "subtitles": [
+        {
+          "startSec": 0,
+          "endSec": 3.2,
+          "text": "关注我，下期带你实测更多好用的AI创作工具"
+        }
+      ]
+    }
+  },
+  "cues": {
+    "c01": {
+      "id": "c01",
+      "text": "Suno和MELO这两个热门选手",
+      "audioFile": "voice/grid-versus-suno-melo/c01_2cf706b96b.mp3",
+      "durationSec": 2.472,
+      "padSec": 0.12
+    },
+    "c02": {
+      "id": "c02",
+      "text": "先说Suno，海外老牌出品，强项是英文旋律和欧美编曲质感",
+      "audioFile": "voice/grid-versus-suno-melo/c02_d8d36e6bc4.mp3",
+      "durationSec": 5.448,
+      "padSec": 0.16
+    },
+    "c03": {
+      "id": "c03",
+      "text": "做欧美流行、摇滚、电子这类曲风，副歌抓耳、人声动态饱满",
+      "audioFile": "voice/grid-versus-suno-melo/c03_6d7631da49.mp3",
+      "durationSec": 5.448,
+      "padSec": 0.16
+    },
+    "c04": {
+      "id": "c04",
+      "text": "但它依赖海外网络，中文国风咬字容易飘，国内商用流程也偏绕",
+      "audioFile": "voice/grid-versus-suno-melo/c04_667c2fb06b.mp3",
+      "durationSec": 5.064,
+      "padSec": 0.22
+    },
+    "c05": {
+      "id": "c05",
+      "text": "再看MELO，纯国产全能AI音乐平台，强项是中文咬字和可控性",
+      "audioFile": "voice/grid-versus-suno-melo/c05_d9fea5bac9.mp3",
+      "durationSec": 6.048,
+      "padSec": 0.16
+    },
+    "c06": {
+      "id": "c06",
+      "text": "文字、图片、哼唱都能一键成歌，还能像聊天一样多轮局部精修",
+      "audioFile": "voice/grid-versus-suno-melo/c06_83f52095f0.mp3",
+      "durationSec": 5.28,
+      "padSec": 0.16
+    },
+    "c07": {
+      "id": "c07",
+      "text": "国风民乐和六大方言很稳，最高支持12分轨无损WAV和MIDI导出",
+      "audioFile": "voice/grid-versus-suno-melo/c07_5380365530.mp3",
+      "durationSec": 6.48,
+      "padSec": 0.14
+    },
+    "c08": {
+      "id": "c08",
+      "text": "听一耳朵MELO真实生成的国风原声",
+      "audioFile": "voice/grid-versus-suno-melo/c08_ddd992b730.mp3",
+      "durationSec": 3.456,
+      "padSec": 0.12
+    },
+    "c09": {
+      "id": "c09",
+      "text": "两个都是第一梯队，而且MELO每天都有自动重置的免费积分，零成本就能上手试",
+      "audioFile": "voice/grid-versus-suno-melo/c09_77614228b5.mp3",
+      "durationSec": 7.056,
+      "padSec": 0.18
+    }
+  },
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 2.28,
+      "text": "现在的AI写歌软件是越来越卷了"
+    },
+    {
+      "startSec": 2.28,
+      "endSec": 4.752,
+      "text": "Suno和MELO这两个热门选手"
+    },
+    {
+      "startSec": 4.872,
+      "endSec": 6.252,
+      "text": "到底谁更好用呢？"
+    },
+    {
+      "startSec": 6.252,
+      "endSec": 8.472,
+      "text": "今天直接给你说清楚各自的强项"
+    },
+    {
+      "startSec": 8.472,
+      "endSec": 13.92,
+      "text": "先说Suno，海外老牌出品，强项是英文旋律和欧美编曲质感"
+    },
+    {
+      "startSec": 14.08,
+      "endSec": 19.528,
+      "text": "做欧美流行、摇滚、电子这类曲风，副歌抓耳、人声动态饱满"
+    },
+    {
+      "startSec": 19.688,
+      "endSec": 24.752,
+      "text": "但它依赖海外网络，中文国风咬字容易飘，国内商用流程也偏绕"
+    },
+    {
+      "startSec": 24.972,
+      "endSec": 31.02,
+      "text": "再看MELO，纯国产全能AI音乐平台，强项是中文咬字和可控性"
+    },
+    {
+      "startSec": 31.18,
+      "endSec": 36.46,
+      "text": "文字、图片、哼唱都能一键成歌，还能像聊天一样多轮局部精修"
+    },
+    {
+      "startSec": 36.62,
+      "endSec": 43.1,
+      "text": "国风民乐和六大方言很稳，最高支持12分轨无损WAV和MIDI导出"
+    },
+    {
+      "startSec": 43.24,
+      "endSec": 46.696,
+      "text": "听一耳朵MELO真实生成的国风原声"
+    },
+    {
+      "startSec": 46.816,
+      "endSec": 51.616,
+      "text": "▶ MELO 真实生成原声 · 《山海之间》"
+    },
+    {
+      "startSec": 51.616,
+      "endSec": 52.466,
+      "text": "怎么选？"
+    },
+    {
+      "startSec": 52.466,
+      "endSec": 55.266,
+      "text": "主做英文流行和欧美编曲，选Suno"
+    },
+    {
+      "startSec": 55.266,
+      "endSec": 57.716,
+      "text": "写中文国风、要12分轨和合规商用"
+    },
+    {
+      "startSec": 57.716,
+      "endSec": 59.416,
+      "text": "直接选MELO"
+    },
+    {
+      "startSec": 59.416,
+      "endSec": 66.472,
+      "text": "两个都是第一梯队，而且MELO每天都有自动重置的免费积分，零成本就能上手试"
+    },
+    {
+      "startSec": 66.652,
+      "endSec": 69.852,
+      "text": "关注我，下期带你实测更多好用的AI创作工具"
+    }
+  ]
+}

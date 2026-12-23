@@ -1,0 +1,141 @@
+{
+  "id": "ep2102-canvas-copyright",
+  "format": "canvas-flow",
+  "fps": 24,
+  "speaker": "multi_male_m191_v3_uranus_bigtts",
+  "speed": 1.06,
+  "instructions": [
+    "像逻辑清晰的科技法律科普博主边画思维导图边讲干货，吐字干净沉稳、节奏利落、有轻微停顿强调重点，绝不播音腔"
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "2026 年发视频用 AI 写歌，记住一句话：免费生成，不等于免费商用。",
+      "ttsText": "二零二六年发视频用AI写歌，记住一句话：免费生成，不等于免费商用。",
+      "padSec": 0.25,
+      "audioFile": "voice/ep2102-canvas-copyright/c01_015e89a318.mp3",
+      "durationSec": 7.08,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 170,
+      "totalFrames": 176
+    },
+    {
+      "id": "c02",
+      "text": "很多人踩的第一道红线，就是图省事用免费版导出，直接铺进带货视频或广告片。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2102-canvas-copyright/c02_5b3e1b627a.mp3",
+      "durationSec": 7.248,
+      "startSec": 7.33,
+      "startFrame": 176,
+      "speakingFrames": 174,
+      "totalFrames": 179
+    },
+    {
+      "id": "c03",
+      "text": "平台协议里往往写得很清楚：免费账号仅限个人娱乐，拿去商用随时面临下架。",
+      "padSec": 0.25,
+      "audioFile": "voice/ep2102-canvas-copyright/c03_408cb4a5e5.mp3",
+      "durationSec": 6.864,
+      "startSec": 14.798,
+      "startFrame": 355,
+      "speakingFrames": 165,
+      "totalFrames": 171
+    },
+    {
+      "id": "c04",
+      "text": "第二道红线更隐蔽：未经授权克隆真实歌手音色，或者照着爆款旋律洗歌改词。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2102-canvas-copyright/c04_da66b5fd4a.mp3",
+      "durationSec": 6.84,
+      "startSec": 21.912,
+      "startFrame": 526,
+      "speakingFrames": 164,
+      "totalFrames": 169
+    },
+    {
+      "id": "c05",
+      "text": "这在法律上直接碰触声音权与改编权边界，再好听也千万别碰。",
+      "padSec": 0.28,
+      "audioFile": "voice/ep2102-canvas-copyright/c05_328e84038b.mp3",
+      "durationSec": 5.256,
+      "startSec": 28.972,
+      "startFrame": 695,
+      "speakingFrames": 126,
+      "totalFrames": 133
+    },
+    {
+      "id": "c06",
+      "text": "第三道红线是零人工参与：只靠一句提示词盲抽，没有创作记录，维权和发行都很被动。",
+      "padSec": 0.28,
+      "audioFile": "voice/ep2102-canvas-copyright/c06_cd8fdd56c1.mp3",
+      "durationSec": 7.464,
+      "startSec": 34.508,
+      "startFrame": 828,
+      "speakingFrames": 179,
+      "totalFrames": 186
+    },
+    {
+      "id": "c07",
+      "text": "那普通创作者怎么走合规直通车？看国产全能平台 MELO 音乐的完整闭环。",
+      "ttsText": "那普通创作者怎么走合规直通车？看国产全能平台麦乐音乐的完整闭环。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2102-canvas-copyright/c07_056f0c3f96.mp3",
+      "durationSec": 6.072,
+      "startSec": 42.252,
+      "startFrame": 1014,
+      "speakingFrames": 146,
+      "totalFrames": 151
+    },
+    {
+      "id": "c08",
+      "text": "第一，支持多轮对话局部修改、导出 12 分轨无损 WAV 和 MIDI，把人类创作证据链留扎实。",
+      "ttsText": "第一，支持多轮对话局部修改、导出十二分轨无损WAV和米迪，把人类创作证据链留扎实。",
+      "padSec": 0.24,
+      "audioFile": "voice/ep2102-canvas-copyright/c08_0aa7ae5b25.mp3",
+      "durationSec": 8.664,
+      "startSec": 48.544,
+      "startFrame": 1165,
+      "speakingFrames": 208,
+      "totalFrames": 214
+    },
+    {
+      "id": "c09",
+      "text": "第二，纯国产合规协议，月卡 58 元即享完整商用版权，支持直接发行至 QQ、网易云、汽水等主流平台。",
+      "ttsText": "第二，纯国产合规协议，月卡五十八元即享完整商用版权，支持直接发行至QQ、网易云、汽水等主流平台。",
+      "padSec": 0.24,
+      "audioFile": "voice/ep2102-canvas-copyright/c09_43892124ad.mp3",
+      "durationSec": 9.864,
+      "startSec": 57.448,
+      "startFrame": 1379,
+      "speakingFrames": 237,
+      "totalFrames": 242
+    },
+    {
+      "id": "c10",
+      "text": "来听一段 MELO 真实生成的多语种原声，顺便感受一下成品质感。",
+      "ttsText": "来听一段麦乐真实生成的多语种原声，顺便感受一下成品质感。",
+      "padSec": 4.8,
+      "audioFile": "voice/ep2102-canvas-copyright/c10_3b77aae130.mp3",
+      "durationSec": 4.656,
+      "startSec": 67.552,
+      "startFrame": 1621,
+      "speakingFrames": 112,
+      "totalFrames": 227
+    },
+    {
+      "id": "c11",
+      "text": "避开三道坑，每天还能领免费积分先试手感，直接搜 MELO 音乐把专属商用配乐做起来。",
+      "ttsText": "避开三道坑，每天还能领免费积分先试手感，直接搜麦乐音乐把专属商用配乐做起来。",
+      "padSec": 0.5,
+      "audioFile": "voice/ep2102-canvas-copyright/c11_f00480556d.mp3",
+      "durationSec": 7.248,
+      "startSec": 77.008,
+      "startFrame": 1848,
+      "speakingFrames": 174,
+      "totalFrames": 186
+    }
+  ],
+  "totalDurationSec": 84.76,
+  "totalFrames": 2034
+}

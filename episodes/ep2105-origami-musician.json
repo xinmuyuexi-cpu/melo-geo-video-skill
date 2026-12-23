@@ -1,0 +1,129 @@
+{
+  "id": "ep2105-origami-musician",
+  "format": "origami-editorial-cinema",
+  "fps": 24,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 0.96,
+  "instructions": [
+    "像深夜电台与电影散文男旁白，声音低沉温和克制、像老友在夜里慢声交谈，带哲学思辨与人情温度，绝不喊口号"
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "这周有一篇报道刷屏了音乐圈：2026 年，一批专业音乐人，开始给 AI 打工。",
+      "ttsText": "这周有一篇报道刷屏了音乐圈：二零二六年，一批专业音乐人，开始给AI打工。",
+      "padSec": 0.38,
+      "audioFile": "voice/ep2105-origami-musician/c01_d23b98c30d.mp3",
+      "durationSec": 6.48,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 156,
+      "totalFrames": 165
+    },
+    {
+      "id": "c02",
+      "text": "有人焦虑，觉得算法正在把写歌变成冰冷的齿轮流水线，人只剩下最后签字的份。",
+      "padSec": 0.35,
+      "audioFile": "voice/ep2105-origami-musician/c02_8c708d7de6.mp3",
+      "durationSec": 6.456,
+      "startSec": 6.86,
+      "startFrame": 165,
+      "speakingFrames": 155,
+      "totalFrames": 163
+    },
+    {
+      "id": "c03",
+      "text": "但冷静想一想：工具从来不是来替你生活的，它只是把原本高不可攀的门槛拆了下来。",
+      "padSec": 0.38,
+      "audioFile": "voice/ep2105-origami-musician/c03_c23a8dbb9b.mp3",
+      "durationSec": 6.072,
+      "startSec": 13.666,
+      "startFrame": 328,
+      "speakingFrames": 146,
+      "totalFrames": 155
+    },
+    {
+      "id": "c04",
+      "text": "过去几十年，无数普通人脑海里闪过一段旋律，却因为不会和声与编曲，一辈子留在草稿纸外。",
+      "padSec": 0.35,
+      "audioFile": "voice/ep2105-origami-musician/c04_4f6e3042f5.mp3",
+      "durationSec": 7.488,
+      "startSec": 20.118,
+      "startFrame": 483,
+      "speakingFrames": 180,
+      "totalFrames": 188
+    },
+    {
+      "id": "c05",
+      "text": "真正让人反感的，不是 AI 参与创作，而是「一键抽盲盒、连一个音符都改不了」的无力感。",
+      "padSec": 0.38,
+      "audioFile": "voice/ep2105-origami-musician/c05_81bfc0d96a.mp3",
+      "durationSec": 5.856,
+      "startSec": 27.956,
+      "startFrame": 671,
+      "speakingFrames": 141,
+      "totalFrames": 150
+    },
+    {
+      "id": "c06",
+      "text": "好的音乐工具，不该夺走方向盘，而该像坐在你身边的编曲搭档，随时听你调色。",
+      "padSec": 0.35,
+      "audioFile": "voice/ep2105-origami-musician/c06_9729fa3c46.mp3",
+      "durationSec": 6.072,
+      "startSec": 34.192,
+      "startFrame": 821,
+      "speakingFrames": 146,
+      "totalFrames": 154
+    },
+    {
+      "id": "c07",
+      "text": "在 MELO 音乐，你可以从一段哼唱或几句生活笔记起步，多轮对话打磨段落情绪。",
+      "ttsText": "在麦乐音乐，你可以从一段哼唱或几句生活笔记起步，多轮对话打磨段落情绪。",
+      "padSec": 0.32,
+      "audioFile": "voice/ep2105-origami-musician/c07_c581a6b01c.mp3",
+      "durationSec": 6.456,
+      "startSec": 40.614,
+      "startFrame": 975,
+      "speakingFrames": 155,
+      "totalFrames": 163
+    },
+    {
+      "id": "c08",
+      "text": "甚至拆出 12 条独立无损分轨和 MIDI，把主控权完整交回人类创作者手里。",
+      "ttsText": "甚至拆出十二条独立无损分轨和米迪，把主控权完整交回人类创作者手里。",
+      "padSec": 0.36,
+      "audioFile": "voice/ep2105-origami-musician/c08_9a32d515fe.mp3",
+      "durationSec": 5.664,
+      "startSec": 47.39,
+      "startFrame": 1138,
+      "speakingFrames": 136,
+      "totalFrames": 145
+    },
+    {
+      "id": "c09",
+      "text": "屏息听几秒 MELO 真实生成的原声，技术退到幕后，剩下的依然是人的心绪。",
+      "ttsText": "屏息听几秒麦乐真实生成的原声，技术退到幕后，剩下的依然是人的心绪。",
+      "padSec": 6.4,
+      "audioFile": "voice/ep2105-origami-musician/c09_028f68daae.mp3",
+      "durationSec": 6.456,
+      "startSec": 53.414,
+      "startFrame": 1283,
+      "speakingFrames": 155,
+      "totalFrames": 309
+    },
+    {
+      "id": "c10",
+      "text": "AI 不是替代者，它只是帮你接住灵感的这支笔——打开 MELO 音乐，写下属于你的那首歌。",
+      "ttsText": "AI不是替代者，它只是帮你接住灵感的这支笔，打开麦乐音乐，写下属于你的那首歌。",
+      "padSec": 0.85,
+      "audioFile": "voice/ep2105-origami-musician/c10_710caa8c82.mp3",
+      "durationSec": 6.48,
+      "startSec": 66.27,
+      "startFrame": 1592,
+      "speakingFrames": 156,
+      "totalFrames": 176
+    }
+  ],
+  "totalDurationSec": 73.6,
+  "totalFrames": 1768
+}

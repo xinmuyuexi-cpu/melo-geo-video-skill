@@ -158,6 +158,41 @@
       "recommendedDropSec": 218.95,
       "chorusQuote": "合上屏幕刚好晚风路过，敬每一个认真生活着的你和我",
       "source": "h.51melo.com-live-generated"
+    },
+    {
+      "id": "qingshi_xiangyao",
+      "file": "music/melo-custom/qingshi_xiangyao.m4a",
+      "title": "青石巷谣",
+      "language": "instrumental",
+      "genre": "国风纯器乐 / 休闲修真独立游戏 BGM（古筝 + 竹笛 + 古琴 + 木鱼）",
+      "mood": ["国风", "修真", "独立游戏", "纯音乐", "古筝", "竹笛", "休闲", "仙山城镇", "无缝循环"],
+      "promptStory": "休闲国风修真独立游戏《仙山杂货铺》主界面与坊市城镇循环纯器乐背景音乐，不要歌词和人声。",
+      "recommendedDropSec": 21.5,
+      "source": "h.51melo.com-live-generated"
+    },
+    {
+      "id": "wb_windbell_town",
+      "file": "music/melo-custom/wb_windbell_town.m4a",
+      "title": "风铃镇的午后",
+      "language": "instrumental",
+      "genre": "像素奇幻独立游戏城镇纯器乐 BGM（指弹木吉他 + 空气感长笛 + 温暖马林巴）",
+      "mood": ["独立游戏", "像素风", "治愈", "城镇", "纯器乐", "木吉他", "长笛", "马林巴", "无缝循环", "看图配乐"],
+      "promptStory": "根据阳光像素小镇游戏画面看图生成的轻灵治愈独立游戏背景音乐，纯器乐无歌词，明快木吉他、轻盈长笛与温暖马林巴，适合游戏城镇循环播放。",
+      "recommendedDropSec": 22.0,
+      "source": "h.51melo.com-live-generated-from-image"
+    },
+    {
+      "id": "street_lantern",
+      "file": "music/melo-custom/street_lantern.m4a",
+      "lrcFile": "music/melo-custom/street_lantern.lrc",
+      "title": "街角有灯",
+      "language": "zh-CN",
+      "genre": "治愈中文流行 / 原声民谣 / 木吉他 + 温暖钢琴",
+      "mood": ["下班", "治愈", "晚风", "街角", "便利店", "木吉他", "钢琴", "清甜女声"],
+      "promptStory": "下班路过街角亮灯的便利店、晚风吹散一整天的疲惫，木吉他搭配温暖钢琴伴奏，温柔清甜的女声演唱。",
+      "recommendedDropSec": 70.6,
+      "chorusQuote": "街角有灯我站在这里，晚风替我把今天轻轻擦去",
+      "source": "h.51melo.com-live-generated"
     }
   ]
 }

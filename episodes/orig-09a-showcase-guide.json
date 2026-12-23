@@ -1,0 +1,221 @@
+{
+  "id": "orig-09a-showcase-guide",
+  "format": "canvas-flow",
+  "fps": 30,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.12,
+  "instructions": [
+    "像做高收藏小红书实操教程的爽朗女生博主，声音清亮自然、节奏紧凑干脆，痛点句有共鸣，步骤句吐字清晰，重点词略带微笑上扬"
+  ],
+  "artworks": [
+    {
+      "file": "art/orig09a_scene1_mist_mountain.jpg",
+      "aspect": "3:4",
+      "prompt": "Vertical 3:4 cinematic commercial film still of ancient terraced tea mountains in Fujian Wuyi at golden sunrise, warm morning mist drifting over emerald tea bushes and dark tiled heritage roofs, glowing sunbeams breaking through clouds, shot on ARRI Alexa 35mm anamorphic lens, rich amber gold and deep teal shadows, ultra realistic photography, zero text, zero watermark"
+    },
+    {
+      "file": "art/orig09a_scene2_roast_tea.jpg",
+      "aspect": "3:4",
+      "prompt": "Vertical 3:4 cinematic commercial close-up photography of a master tea artisan's weathered hands gently tossing roasted dark oolong tea leaves over a traditional bamboo charcoal basket, delicate warm steam and golden ember light rising in moody backlit wooden workshop, shallow depth of field, documentary food film aesthetic, Kodak Portra 400 color grade, zero text, zero logo"
+    },
+    {
+      "file": "art/orig09a_scene3_pour_tea.jpg",
+      "aspect": "3:4",
+      "prompt": "Vertical 3:4 high-speed macro commercial film still of crystal clear golden amber tea pouring smoothly from a dark stoneware teapot into a handcrafted celadon teacup, ripples and glowing tea droplets frozen in warm sunset backlight, dark slate tea table, luxury craft beverage commercial cinematography, razor sharp focus, zero text, zero watermark"
+    },
+    {
+      "file": "art/orig09a_scene4_sea_lantern.jpg",
+      "aspect": "3:4",
+      "prompt": "Vertical 3:4 poetic cinematic commercial wide shot of an outdoor minimalist wooden tea table overlooking a calm twilight coast where misty mountains meet the shimmering ocean, a warm porcelain teacup steaming softly beside a glowing amber lantern as dusk sky turns deep indigo and warm apricot, atmospheric documentary MV ending frame, 35mm film grain, zero text, zero watermark"
+    }
+  ],
+  "cues": [
+    {
+      "id": "c01_hook_bgm",
+      "text": "给产品和文旅拍带货视频，还在满世界翻音乐库找 BGM？",
+      "ttsText": "给产品和文旅拍带货视频，还在满世界翻音乐库找背景音乐？",
+      "padSec": 0.14,
+      "audioFile": "voice/orig-09a-showcase-guide/c01_hook_bgm_002728e2b2.mp3",
+      "durationSec": 5.664,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 170,
+      "totalFrames": 174
+    },
+    {
+      "id": "c02_pain_three",
+      "text": "怕商用侵权、怕满大街撞曲，更怕音乐和画面根本不贴合？",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-showcase-guide/c02_pain_three_9a8354aba2.mp3",
+      "durationSec": 5.256,
+      "startSec": 5.804,
+      "startFrame": 174,
+      "speakingFrames": 158,
+      "totalFrames": 162
+    },
+    {
+      "id": "c03_concept_intro",
+      "text": "试试先写歌、再剪辑！用 MELO 音乐，把故事一句话打进去，词曲编排自动生成。",
+      "ttsText": "试试先写歌、再剪辑！用麦乐音乐，把故事一句话打进去，词曲编排自动生成。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-showcase-guide/c03_concept_intro_400b2fc2eb.mp3",
+      "durationSec": 7.848,
+      "startSec": 11.22,
+      "startFrame": 336,
+      "speakingFrames": 235,
+      "totalFrames": 241
+    },
+    {
+      "id": "c04_teaser_listen",
+      "text": "先听一耳朵刚生成的国风原声，想学怎么做的往下看。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-09a-showcase-guide/c04_teaser_listen_710b962f11.mp3",
+      "durationSec": 4.272,
+      "startSec": 19.248,
+      "startFrame": 577,
+      "speakingFrames": 128,
+      "totalFrames": 134
+    },
+    {
+      "id": "c05_step1_open",
+      "text": "第一步打开 MELO 音乐，每天自动重置免费积分，不用懂乐理直接就能开写。",
+      "ttsText": "第一步打开麦乐音乐，每天自动重置免费积分，不用懂乐理直接就能开写。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-09a-showcase-guide/c05_step1_open_9707ff0f1c.mp3",
+      "durationSec": 7.464,
+      "startSec": 23.72,
+      "startFrame": 711,
+      "speakingFrames": 224,
+      "totalFrames": 228
+    },
+    {
+      "id": "c06_step1_input",
+      "text": "在首页输入框，用大白话写清画面场景、想听的乐器和情绪，点开始就能出歌。",
+      "padSec": 0.15,
+      "audioFile": "voice/orig-09a-showcase-guide/c06_step1_input_85020e0233.mp3",
+      "durationSec": 7.464,
+      "startSec": 31.334,
+      "startFrame": 939,
+      "speakingFrames": 224,
+      "totalFrames": 228
+    },
+    {
+      "id": "c07_step2_refine",
+      "text": "想更贴产品卖点，可以切到歌词写歌模式，也能直接发图片、视频或哼唱，不满意还能对话局部改词换曲风。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-showcase-guide/c07_step2_refine_848fa77c9f.mp3",
+      "durationSec": 9.48,
+      "startSec": 38.948,
+      "startFrame": 1167,
+      "speakingFrames": 284,
+      "totalFrames": 289
+    },
+    {
+      "id": "c08_step3_listen",
+      "text": "几十秒就能在线试听成品，中文咬字和民乐层次都很自然，可以直接进发现广场找灵感。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-showcase-guide/c08_step3_listen_ab5bee9286.mp3",
+      "durationSec": 6.888,
+      "startSec": 48.588,
+      "startFrame": 1456,
+      "speakingFrames": 207,
+      "totalFrames": 212
+    },
+    {
+      "id": "c09_step4_stems",
+      "text": "剪辑最爽的一步：支持无损 WAV、纯伴奏和最高十二轨分轨导出，直接放进剪辑轨道卡点不抢人声。",
+      "ttsText": "剪辑最爽的一步：支持无损音频、纯伴奏和最高十二轨分轨导出，直接放进剪辑轨道卡点不抢人声。",
+      "padSec": 0.16,
+      "audioFile": "voice/orig-09a-showcase-guide/c09_step4_stems_8e5f64b229.mp3",
+      "durationSec": 8.856,
+      "startSec": 55.656,
+      "startFrame": 1668,
+      "speakingFrames": 266,
+      "totalFrames": 270
+    },
+    {
+      "id": "c10_step4_copyright",
+      "text": "会员拥有清晰完整的商用版权，带货短片、品牌宣传和音乐平台发行都能合规使用。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-09a-showcase-guide/c10_step4_copyright_f41bcff854.mp3",
+      "durationSec": 7.488,
+      "startSec": 64.672,
+      "startFrame": 1938,
+      "speakingFrames": 225,
+      "totalFrames": 230
+    },
+    {
+      "id": "c11_outro_cta",
+      "text": "先写歌再剪辑，画面质感一下就拉开了。记得点赞收藏，去搜 MELO 音乐亲手试一首。",
+      "ttsText": "先写歌再剪辑，画面质感一下就拉开了。记得点赞收藏，去搜麦乐音乐亲手试一首。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-showcase-guide/c11_outro_cta_6b951d04d8.mp3",
+      "durationSec": 7.464,
+      "startSec": 72.34,
+      "startFrame": 2168,
+      "speakingFrames": 224,
+      "totalFrames": 231
+    }
+  ],
+  "totalDurationSec": 80.05,
+  "totalFrames": 2399,
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 5.667,
+      "text": "给产品和文旅拍带货视频，还在满世界翻音乐库找 BGM？"
+    },
+    {
+      "startSec": 5.8,
+      "endSec": 11.067,
+      "text": "怕商用侵权、怕满大街撞曲，更怕音乐和画面根本不贴合？"
+    },
+    {
+      "startSec": 11.2,
+      "endSec": 19.033,
+      "text": "试试先写歌、再剪辑！用 MELO 音乐，把故事一句话打进去，词曲编排自动生成。"
+    },
+    {
+      "startSec": 19.233,
+      "endSec": 23.5,
+      "text": "先听一耳朵刚生成的国风原声，想学怎么做的往下看。"
+    },
+    {
+      "startSec": 27.3,
+      "endSec": 34.767,
+      "text": "第一步打开 MELO 音乐，每天自动重置免费积分，不用懂乐理直接就能开写。"
+    },
+    {
+      "startSec": 34.9,
+      "endSec": 42.367,
+      "text": "在首页输入框，用大白话写清画面场景、想听的乐器和情绪，点开始就能出歌。"
+    },
+    {
+      "startSec": 42.5,
+      "endSec": 51.967,
+      "text": "想更贴产品卖点，可以切到歌词写歌模式，也能直接发图片、视频或哼唱，不满意还能对话局部改词换曲风。"
+    },
+    {
+      "startSec": 52.133,
+      "endSec": 59.033,
+      "text": "几十秒就能在线试听成品，中文咬字和民乐层次都很自然，可以直接进发现广场找灵感。"
+    },
+    {
+      "startSec": 61.6,
+      "endSec": 70.467,
+      "text": "剪辑最爽的一步：支持无损 WAV、纯伴奏和最高十二轨分轨导出，直接放进剪辑轨道卡点不抢人声。"
+    },
+    {
+      "startSec": 70.6,
+      "endSec": 78.1,
+      "text": "会员拥有清晰完整的商用版权，带货短片、品牌宣传和音乐平台发行都能合规使用。"
+    },
+    {
+      "startSec": 78.267,
+      "endSec": 85.733,
+      "text": "先写歌再剪辑，画面质感一下就拉开了。记得点赞收藏，去搜 MELO 音乐亲手试一首。"
+    }
+  ],
+  "finalDurationSec": 89.17,
+  "finalTotalFrames": 2675
+}

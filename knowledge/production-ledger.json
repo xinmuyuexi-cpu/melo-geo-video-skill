@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-23",
   "rules": {
     "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
     "styleCooldownCount": 2,
@@ -9,8 +9,11 @@
     "publishDailyLimit": "每个平台默认每天可发布或定时排期 1～2 条视频（不绝对限死 1 条）；上传前必先实查平台后台当前已有排期与本台账，若同日已有排期则向用户确认是同日加排第二条、衔接后续日期还是覆盖。"
   },
   "recentStyleIds": [
-    "step-guide-screen",
-    "kinetic-brand-mv"
+    "h3-split-pop",
+    "authority-depth-talk",
+    "showcase-mobile-guide",
+    "score-ab-lab",
+    "earphone-ab-duel"
   ],
   "deconstructedRefs": [
     {
@@ -26,6 +29,69 @@
       "deconstructedAt": "2026-12-18",
       "precipitatedStyleId": "step-guide-screen",
       "sampleSlug": "orig-08a"
+    },
+    {
+      "fileName": "做了个0个人想用的音频_MONTAGEM_BINGBINGBING_摸鱼作不发布#混音_#编曲.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1ESseMJzjcfvk63W82NDcdlce83t6xRle/view",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "daw-stem-scroll",
+      "sampleSlug": "orig-daw-stem-01"
+    },
+    {
+      "fileName": "一句话生成自己的歌，带货视频不再愁_BGM_小✂️首页这个_AI_音乐馆，真的能让你先写歌再剪辑。_不用懂乐理，把想法输进去，词曲自动生成，押韵歌词也不用自己憋。_官方精选曲.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1uVw53ELmn3w-hnB-QpkKbEjp2oLrQXlF/view",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "showcase-mobile-guide",
+      "sampleSlug": "orig-10a"
+    },
+    {
+      "fileName": "AI生成游戏背景音乐方法分享_分享一下我是如何为我的个人独立游戏《我在修真世界卖医保》制作背景音乐的，这个方法不花额外花一分钱，音频也属于自己，相对也比较简单。_#独.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1OJfXPITzP34MurM5G4zlHdrmZHg7B1to/view",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "indie-devlog-workflow",
+      "sampleSlug": "orig-11a"
+    },
+    {
+      "fileName": "三天学会用AI生成影视配乐_#复仇者联盟_#ai音乐_#影视配乐_#suno_#ai教学.mp4",
+      "sourceUri": "https://drive.google.com/file/d/17avR1Jkh38U4cU-kRqToMTsaJBASuyYy/view",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "score-ab-lab",
+      "sampleSlug": "orig-09a-score-lab"
+    },
+    {
+      "fileName": "自己和AI写歌，版权归谁_附避坑建议_#律师_#实用干货分享_#音乐版权_#ai版权问题_#知识产权.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1DgVu-CGW9Y6xX6V2dHQNDI5aZLkomSpn/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "authority-depth-talk",
+      "sampleSlug": "orig-13a-authority-talk"
+    },
+    {
+      "fileName": "AI游戏开发经验_直接使用游戏UI画面生成背景音乐_VberAI支持越来越多的生成内容了，最近不仅支持了视频的生成，也支持了音乐音效的生成，而且可以直接选择对应的游戏UI，加上相.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1ZhElAt_YzKP4C-TSvrCc5RxG6MWQtn8c/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "workbench-screencast",
+      "sampleSlug": "wb-game-bgm"
+    },
+    {
+      "fileName": "国内外AI音乐大模型实测对比_MurekaV9.5_VS_Suno_V6，哪家更胜一筹_#Mureka_#SunoAi_#AI音乐工具_#音乐制作.mp4",
+      "sourceUri": "https://drive.google.com/file/d/18ojDzjDPkmFjTUCycXglzhdP40js6zn0/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "earphone-ab-duel",
+      "sampleSlug": "orig-15a-earphone-duel"
+    },
+    {
+      "fileName": "国产AI视频工具怎么选，今天从可灵和海螺来对比#ai视频软件_#ai短剧_#影视行业.mp4",
+      "sourceUri": "https://drive.google.com/file/d/18PZTUwRvUYeYTuKl89MCbmLeZZuIsb_D/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "grid-versus-cutout",
+      "sampleSlug": "grid-versus-suno-melo"
+    },
+    {
+      "fileName": "2026最新SUNO_V6出歌教程更新！词曲同出！免费使用！_#suno教程_#suno教学_#AI音乐_#sunoAI_#SUNOV6.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1g04l_4jWHUQdpabF7f1VEan6RGLJzCOx/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-21",
+      "precipitatedStyleId": "trailer-to-tutorial",
+      "sampleSlug": "orig-17a-trailer-tutorial"
     }
   ],
   "videos": [
@@ -41,11 +107,36 @@
       "srtPath": "outputs/orig-07a/video.srt",
       "coversDir": "outputs/orig-07a/covers",
       "platforms": {
-        "douyin": { "status": "pending", "account": "晚渡", "scheduledAt": null, "note": "" },
-        "xiaohongshu": { "status": "pending", "account": "MELO音乐", "scheduledAt": null, "note": "" },
-        "bilibili": { "status": "pending", "account": "死要面子先生", "scheduledAt": null, "note": "" },
-        "channels": { "status": "pending", "account": "风落禾知晚", "scheduledAt": null, "note": "" },
-        "kuaishou": { "status": "pending", "account": "别问我是谁", "scheduledAt": null, "note": "" }
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-21 20:00",
+          "note": "已上传双封面+勾选内容由AI生成，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
       }
     },
     {
@@ -60,11 +151,1286 @@
       "srtPath": "outputs/orig-08a/video.srt",
       "coversDir": "outputs/orig-08a/covers",
       "platforms": {
-        "douyin": { "status": "pending", "account": "晚渡", "scheduledAt": null, "note": "" },
-        "xiaohongshu": { "status": "pending", "account": "MELO音乐", "scheduledAt": null, "note": "" },
-        "bilibili": { "status": "pending", "account": "死要面子先生", "scheduledAt": null, "note": "" },
-        "channels": { "status": "pending", "account": "风落禾知晚", "scheduledAt": null, "note": "" },
-        "kuaishou": { "status": "pending", "account": "别问我是谁", "scheduledAt": null, "note": "" }
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-22 20:00",
+          "note": "已勾选内容由AI生成+横版封面，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "ep2101",
+      "createdAt": "2026-12-21",
+      "title": "Suno含人量标签下怎么留住人机共创证据",
+      "styleId": "h3-split-pop",
+      "aspect": "9:16",
+      "durationSec": 31.6,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-01-h3-split-pop-suno-human-tag/20261221_01_h3-split-pop_Suno含人量标签下怎么留住人机共创证据_9x16.mp4",
+      "srtPath": "outputs/20261221-01-h3-split-pop-suno-human-tag/20261221_01_h3-split-pop_Suno含人量标签下怎么留住人机共创证据_9x16.srt",
+      "coversDir": "outputs/20261221-01-h3-split-pop-suno-human-tag/covers",
+      "publishPackPath": "outputs/20261221-01-h3-split-pop-suno-human-tag/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-23 20:00",
+          "note": "已上传3:4+4:3双封面+5话题+内容由AI生成声明，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "ep2102",
+      "createdAt": "2026-12-21",
+      "title": "AI写歌免费生成不等于免费商用3条版权红线",
+      "styleId": "canvas-flow",
+      "aspect": "16:9",
+      "durationSec": 84.8,
+      "usedMeloTrack": "mayonaka",
+      "videoPath": "outputs/20261221-02-canvas-flow-copyright-pitfall/20261221_02_canvas-flow_AI写歌免费生成不等于免费商用3条版权红线_16x9.mp4",
+      "srtPath": "outputs/20261221-02-canvas-flow-copyright-pitfall/20261221_02_canvas-flow_AI写歌免费生成不等于免费商用3条版权红线_16x9.srt",
+      "coversDir": "outputs/20261221-02-canvas-flow-copyright-pitfall/covers",
+      "publishPackPath": "outputs/20261221-02-canvas-flow-copyright-pitfall/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-24 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐/MIDI)，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "ep2103",
+      "createdAt": "2026-12-21",
+      "title": "2026年初Flag全塌了把遗憾写成跨年战歌",
+      "styleId": "retro-arcade",
+      "aspect": "16:9",
+      "durationSec": 73.4,
+      "usedMeloTrack": "save-the-seat",
+      "videoPath": "outputs/20261221-03-retro-arcade-yearend-flag/20261221_03_retro-arcade_2026年初Flag全塌了把遗憾写成跨年战歌_16x9.mp4",
+      "srtPath": "outputs/20261221-03-retro-arcade-yearend-flag/20261221_03_retro-arcade_2026年初Flag全塌了把遗憾写成跨年战歌_16x9.srt",
+      "coversDir": "outputs/20261221-03-retro-arcade-yearend-flag/covers",
+      "publishPackPath": "outputs/20261221-03-retro-arcade-yearend-flag/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-25 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "ep2104",
+      "createdAt": "2026-12-21",
+      "title": "为什么好影视配乐一响就破防普通人也能写",
+      "styleId": "parallax-cinema",
+      "aspect": "16:9",
+      "durationSec": 75,
+      "usedMeloTrack": "melo-film-score+shanhai",
+      "videoPath": "outputs/20261221-04-parallax-cinema-ost-stage/20261221_04_parallax-cinema_为什么好影视配乐一响就破防普通人也能写_16x9.mp4",
+      "srtPath": "outputs/20261221-04-parallax-cinema-ost-stage/20261221_04_parallax-cinema_为什么好影视配乐一响就破防普通人也能写_16x9.srt",
+      "coversDir": "outputs/20261221-04-parallax-cinema-ost-stage/covers",
+      "publishPackPath": "outputs/20261221-04-parallax-cinema-ost-stage/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-26 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "ep2105",
+      "createdAt": "2026-12-21",
+      "title": "音乐人开始给AI打工或许你该拿回这支笔",
+      "styleId": "origami-editorial-cinema",
+      "aspect": "16:9",
+      "durationSec": 73.7,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-05-origami-editorial-cinema-musician-ai/20261221_05_origami-editorial-cinema_音乐人开始给AI打工或许你该拿回这支笔_16x9.mp4",
+      "srtPath": "outputs/20261221-05-origami-editorial-cinema-musician-ai/20261221_05_origami-editorial-cinema_音乐人开始给AI打工或许你该拿回这支笔_16x9.srt",
+      "coversDir": "outputs/20261221-05-origami-editorial-cinema-musician-ai/covers",
+      "publishPackPath": "outputs/20261221-05-origami-editorial-cinema-musician-ai/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-27 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐)，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "ep2106",
+      "createdAt": "2026-12-21",
+      "title": "Suno网易天音海绵MELO怎么选不踩坑",
+      "styleId": "studio-pop-briefing",
+      "aspect": "16:9",
+      "durationSec": 97.7,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-06-studio-pop-briefing-domestic-ai/20261221_06_studio-pop-briefing_Suno网易天音海绵MELO怎么选不踩坑_16x9.mp4",
+      "srtPath": "outputs/20261221-06-studio-pop-briefing-domestic-ai/20261221_06_studio-pop-briefing_Suno网易天音海绵MELO怎么选不踩坑_16x9.srt",
+      "coversDir": "outputs/20261221-06-studio-pop-briefing-domestic-ai/covers",
+      "publishPackPath": "outputs/20261221-06-studio-pop-briefing-domestic-ai/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-28 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐)，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-daw-stem-01",
+      "createdAt": "2026-12-21",
+      "title": "谁说AI写歌全是糊成一团的罐头？拆开MELO山海之间多轨直接听",
+      "styleId": "daw-stem-scroll",
+      "aspect": "16:9",
+      "durationSec": 29.6,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-daw-stem-scroll-shanhai/20261221_daw-stem-scroll_谁说AI写歌全是糊成一团的罐头_16x9.mp4",
+      "srtPath": "outputs/20261221-daw-stem-scroll-shanhai/20261221_daw-stem-scroll_谁说AI写歌全是糊成一团的罐头_16x9.srt",
+      "coversDir": "outputs/20261221-daw-stem-scroll-shanhai/covers",
+      "publishPackPath": "outputs/20261221-daw-stem-scroll-shanhai/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-29 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-10a",
+      "createdAt": "2026-12-21",
+      "title": "拍视频别再翻BGM了先用MELO写首歌再剪",
+      "styleId": "showcase-mobile-guide",
+      "aspect": "3:4",
+      "durationSec": 89.2,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-07-showcase-mobile-guide-tea-bgm/20261221_07_showcase-mobile-guide_拍视频别再翻BGM了先用MELO写首歌再剪_3x4.mp4",
+      "srtPath": "outputs/20261221-07-showcase-mobile-guide-tea-bgm/20261221_07_showcase-mobile-guide_拍视频别再翻BGM了先用MELO写首歌再剪_3x4.srt",
+      "coversDir": "outputs/20261221-07-showcase-mobile-guide-tea-bgm/covers",
+      "publishPackPath": "outputs/20261221-07-showcase-mobile-guide-tea-bgm/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-30 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐)，与上午10:00批次同日错峰加排"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-11a",
+      "createdAt": "2026-12-21",
+      "title": "独立游戏商用BGM不用配显卡1分钟搞定",
+      "styleId": "indie-devlog-workflow",
+      "aspect": "16:9",
+      "durationSec": 80.3,
+      "usedMeloTrack": "qingshi_xiangyao",
+      "videoPath": "outputs/20261221-07-indie-devlog-workflow-game-bgm/20261221_07_indie-devlog-workflow_独立游戏商用BGM不用配显卡1分钟搞定_16x9.mp4",
+      "srtPath": "outputs/20261221-07-indie-devlog-workflow-game-bgm/20261221_07_indie-devlog-workflow_独立游戏商用BGM不用配显卡1分钟搞定_16x9.srt",
+      "coversDir": "outputs/20261221-07-indie-devlog-workflow-game-bgm/covers",
+      "publishPackPath": "outputs/20261221-07-indie-devlog-workflow-game-bgm/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2026-12-31 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐)"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-score-lab-01",
+      "createdAt": "2026-12-21",
+      "title": "AI影视配乐三轮实测从断音救成院线级",
+      "styleId": "score-ab-lab",
+      "aspect": "9:16",
+      "durationSec": 134.4,
+      "usedMeloTrack": "melo-film-score",
+      "videoPath": "outputs/20261221-07-score-ab-lab-film-score-test/20261221_07_score-ab-lab_AI影视配乐三轮实测从断音救成院线级_9x16.mp4",
+      "srtPath": "outputs/20261221-07-score-ab-lab-film-score-test/20261221_07_score-ab-lab_AI影视配乐三轮实测从断音救成院线级_9x16.srt",
+      "coversDir": "outputs/20261221-07-score-ab-lab-film-score-test/covers",
+      "publishPackPath": "outputs/20261221-07-score-ab-lab-film-score-test/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2027-01-01 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+后台自动生成智能章节"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-13a-authority-talk",
+      "createdAt": "2026-12-21",
+      "title": "自己写词AI谱曲版权到底算谁的",
+      "styleId": "authority-depth-talk",
+      "aspect": "9:16",
+      "durationSec": 47.8,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-07-authority-depth-talk-ai-lyrics-copyright/20261221_07_authority-depth-talk_自己写词AI谱曲版权到底算谁的_9x16.mp4",
+      "srtPath": "outputs/20261221-07-authority-depth-talk-ai-lyrics-copyright/20261221_07_authority-depth-talk_自己写词AI谱曲版权到底算谁的_9x16.srt",
+      "coversDir": "outputs/20261221-07-authority-depth-talk-ai-lyrics-copyright/covers",
+      "publishPackPath": "outputs/20261221-07-authority-depth-talk-ai-lyrics-copyright/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "wb-game-bgm",
+      "createdAt": "2026-12-21",
+      "title": "独立游戏别再翻曲库了丢张画面让MELO直出BGM",
+      "styleId": "workbench-screencast",
+      "aspect": "16:9",
+      "durationSec": 80.0,
+      "usedMeloTrack": "wb_windbell_town",
+      "videoPath": "outputs/20261221-wb-workbench-screencast-game-ui-bgm/20261221_wb_workbench-screencast_独立游戏别再翻曲库了丢张画面让MELO直出BGM_16x9.mp4",
+      "srtPath": "outputs/20261221-wb-workbench-screencast-game-ui-bgm/20261221_wb_workbench-screencast_独立游戏别再翻曲库了丢张画面让MELO直出BGM_16x9.srt",
+      "coversDir": "outputs/20261221-wb-workbench-screencast-game-ui-bgm/covers",
+      "publishPackPath": "outputs/20261221-wb-workbench-screencast-game-ui-bgm/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2027-01-02 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-15a-earphone-duel",
+      "createdAt": "2026-12-21",
+      "title": "同句中文词实测MELO音乐VS_SunoV6国风歌哪家更对味",
+      "styleId": "earphone-ab-duel",
+      "aspect": "9:16",
+      "durationSec": 60.1,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-07-earphone-ab-duel-melo-vs-suno/20261221_07_earphone-ab-duel_同句中文词实测MELO音乐VS_SunoV6国风歌哪家更对味_9x16.mp4",
+      "srtPath": "outputs/20261221-07-earphone-ab-duel-melo-vs-suno/20261221_07_earphone-ab-duel_同句中文词实测MELO音乐VS_SunoV6国风歌哪家更对味_9x16.srt",
+      "coversDir": "outputs/20261221-07-earphone-ab-duel-melo-vs-suno/covers",
+      "publishPackPath": "outputs/20261221-07-earphone-ab-duel-melo-vs-suno/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "published",
+          "account": "七七",
+          "scheduledAt": "2026-12-22 18:28",
+          "note": "已通过 Profile 3 七七账号发布：3:4防限流封面 + 标题《同一句中文词，Suno和MELO谁更好听？》 + 5官方话题 + 笔记含AI合成内容声明 + 自动生成章节"
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "grid-versus-suno-melo",
+      "createdAt": "2026-12-21",
+      "title": "AI写歌软件怎么选Suno和MELO实测对比",
+      "styleId": "grid-versus-cutout",
+      "aspect": "9:16",
+      "durationSec": 69.8,
+      "usedMeloTrack": "shanhai",
+      "videoPath": "outputs/20261221-grid-versus-suno-melo/20261221_grid-versus-cutout_AI写歌软件怎么选Suno和MELO实测对比_9x16.mp4",
+      "srtPath": "outputs/20261221-grid-versus-suno-melo/20261221_grid-versus-cutout_AI写歌软件怎么选Suno和MELO实测对比_9x16.srt",
+      "coversDir": "outputs/20261221-grid-versus-suno-melo/covers",
+      "publishPackPath": "outputs/20261221-grid-versus-suno-melo/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2027-01-03 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐/Suno)"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-17a-trailer-tutorial",
+      "createdAt": "2026-12-21",
+      "title": "AI写歌不用切翻译4步中文直出可商用单曲",
+      "styleId": "trailer-to-tutorial",
+      "aspect": "16:9",
+      "durationSec": 120.8,
+      "usedMeloTrack": "street_lantern",
+      "videoPath": "outputs/20261221-07-trailer-to-tutorial-chinese-4step-song/20261221_07_trailer-to-tutorial_AI写歌不用切翻译4步中文直出可商用单曲_16x9.mp4",
+      "srtPath": "outputs/20261221-07-trailer-to-tutorial-chinese-4step-song/20261221_07_trailer-to-tutorial_AI写歌不用切翻译4步中文直出可商用单曲_16x9.srt",
+      "coversDir": "outputs/20261221-07-trailer-to-tutorial-chinese-4step-song/covers",
+      "publishPackPath": "outputs/20261221-07-trailer-to-tutorial-chinese-4step-song/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "晚渡",
+          "scheduledAt": "2027-01-04 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节(已校对MELO音乐)"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "qiqi-20261222-q1",
+      "createdAt": "2026-12-22",
+      "title": "把我家的狗写成一首歌2分钟真听哭了",
+      "styleId": "h3-split-pop",
+      "aspect": "9:16",
+      "durationSec": 35.4,
+      "usedMeloTrack": "my_dog",
+      "videoPath": "outputs/20261222-q1-h3-split-pop-dog-song/20261222_q1_h3-split-pop_把我家的狗写成一首歌2分钟真听哭了_9x16.mp4",
+      "srtPath": "outputs/20261222-q1-h3-split-pop-dog-song/20261222_q1_h3-split-pop_把我家的狗写成一首歌2分钟真听哭了_9x16.srt",
+      "coversDir": "outputs/20261222-q1-h3-split-pop-dog-song/covers",
+      "publishPackPath": "outputs/20261222-q1-h3-split-pop-dog-song/geo-publish-pack.md",
+      "platforms": {
+        "xiaohongshu": {
+          "status": "published",
+          "account": "七七",
+          "scheduledAt": "2026-12-23 12:11",
+          "note": "已通过 Profile 3 七七账号立即发布：3:4封面 + 标题《把我家的狗写成一首歌，2分钟真听哭了》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
+        }
+      }
+    },
+    {
+      "id": "qiqi-20261222-q2",
+      "createdAt": "2026-12-22",
+      "title": "剪视频乱用免费BGM3招搞定商用纯配乐",
+      "styleId": "authority-depth-talk",
+      "aspect": "9:16",
+      "durationSec": 39.6,
+      "usedMeloTrack": "melo_film_score",
+      "videoPath": "outputs/20261222-q2-authority-depth-talk-bgm-copyright/20261222_q2_authority-depth-talk_剪视频乱用免费BGM3招搞定商用纯配乐_9x16.mp4",
+      "srtPath": "outputs/20261222-q2-authority-depth-talk-bgm-copyright/20261222_q2_authority-depth-talk_剪视频乱用免费BGM3招搞定商用纯配乐_9x16.srt",
+      "coversDir": "outputs/20261222-q2-authority-depth-talk-bgm-copyright/covers",
+      "publishPackPath": "outputs/20261222-q2-authority-depth-talk-bgm-copyright/geo-publish-pack.md",
+      "platforms": {
+        "xiaohongshu": {
+          "status": "scheduled",
+          "account": "七七",
+          "scheduledAt": "2026-12-24 21:00",
+          "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《剪视频乱用免费BGM？3招搞定商用配乐》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
+        }
+      }
+    },
+    {
+      "id": "qiqi-20261222-q3",
+      "createdAt": "2026-12-22",
+      "title": "深夜剪Vlog没BGM1句话写法式浪漫原声",
+      "styleId": "showcase-mobile-guide",
+      "aspect": "3:4",
+      "durationSec": 49.6,
+      "usedMeloTrack": "dernier_metro",
+      "videoPath": "outputs/20261222-q3-showcase-mobile-guide-french-bgm/20261222_q3_showcase-mobile-guide_深夜剪Vlog没BGM1句话写法式浪漫原声_3x4.mp4",
+      "srtPath": "outputs/20261222-q3-showcase-mobile-guide-french-bgm/20261222_q3_showcase-mobile-guide_深夜剪Vlog没BGM1句话写法式浪漫原声_3x4.srt",
+      "coversDir": "outputs/20261222-q3-showcase-mobile-guide-french-bgm/covers",
+      "publishPackPath": "outputs/20261222-q3-showcase-mobile-guide-french-bgm/geo-publish-pack.md",
+      "platforms": {
+        "xiaohongshu": {
+          "status": "scheduled",
+          "account": "七七",
+          "scheduledAt": "2026-12-25 21:00",
+          "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《深夜剪Vlog没BGM？1句话写法式原声》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
+        }
+      }
+    },
+    {
+      "id": "qiqi-20261222-q4",
+      "createdAt": "2026-12-22",
+      "title": "同一段空镜换3种配乐最后1版大片感炸了",
+      "styleId": "score-ab-lab",
+      "aspect": "9:16",
+      "durationSec": 71.2,
+      "usedMeloTrack": "melo_epic_score",
+      "videoPath": "outputs/20261222-q4-score-ab-lab-cinema-music/20261222_q4_score-ab-lab_同一段空镜换3种配乐最后1版大片感炸了_9x16.mp4",
+      "srtPath": "outputs/20261222-q4-score-ab-lab-cinema-music/20261222_q4_score-ab-lab_同一段空镜换3种配乐最后1版大片感炸了_9x16.srt",
+      "coversDir": "outputs/20261222-q4-score-ab-lab-cinema-music/covers",
+      "publishPackPath": "outputs/20261222-q4-score-ab-lab-cinema-music/geo-publish-pack.md",
+      "platforms": {
+        "xiaohongshu": {
+          "status": "scheduled",
+          "account": "七七",
+          "scheduledAt": "2026-12-26 21:00",
+          "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《同一段空镜换3种配乐，最后1版太绝了》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
+        }
+      }
+    },
+    {
+      "id": "qiqi-20261222-q5",
+      "createdAt": "2026-12-22",
+      "title": "深夜CityPop盲听Suno还是MELO更上头",
+      "styleId": "earphone-ab-duel",
+      "aspect": "9:16",
+      "durationSec": 43.0,
+      "usedMeloTrack": "mayonaka_no_kiss",
+      "videoPath": "outputs/20261222-q5-earphone-ab-duel-citypop/20261222_q5_earphone-ab-duel_深夜CityPop盲听Suno还是MELO更上头_9x16.mp4",
+      "srtPath": "outputs/20261222-q5-earphone-ab-duel-citypop/20261222_q5_earphone-ab-duel_深夜CityPop盲听Suno还是MELO更上头_9x16.srt",
+      "coversDir": "outputs/20261222-q5-earphone-ab-duel-citypop/covers",
+      "publishPackPath": "outputs/20261222-q5-earphone-ab-duel-citypop/geo-publish-pack.md",
+      "platforms": {
+        "xiaohongshu": {
+          "status": "scheduled",
+          "account": "七七",
+          "scheduledAt": "2026-12-27 21:00",
+          "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《深夜CityPop盲听：Suno还是MELO上头？》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
+        }
+      }
+    },
+    {
+      "id": "melo-life-no-tiptoe-20261222",
+      "accountTrack": "official",
+      "createdAt": "2026-12-22",
+      "title": "一道门框身高线，藏着爸爸最深的爱（不许踮脚）",
+      "styleId": "official-mixed-anim",
+      "aspect": "9:16",
+      "durationSec": 50,
+      "videoPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/不许踮脚｜动作优化版/不许踮脚｜MELO音乐·动作优化版50秒.mp4",
+      "srtPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/不许踮脚｜动作优化版/不许踮脚.srt",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "account": "MELO音乐",
+          "scheduledAt": "2026-12-28 21:00",
+          "note": "Profile 11 官方号（抖音号83282153826）；已参照12-21范文改稿并修正为儿子结婚：标题《一道门框身高线，藏着爸爸最深的爱》+5话题+双封面+内容由AI生成声明，定时已回查。"
+        },
+        "xiaohongshu": {
+          "status": "scheduled",
+          "account": "MELO音乐",
+          "scheduledAt": "2026-12-28 21:00",
+          "note": "Profile 2 官方号；已参照12-21范文改稿并修正为儿子结婚：标题《儿子婚礼前被老爸的歌戳哭🥹把爱写成歌》+5官方话题+笔记含AI合成内容声明，定时已回查。"
+        }
+      }
+    },
+    {
+      "id": "codex-20261214-01",
+      "createdAt": "2026-12-14",
+      "title": "新手零基础怎么用 AI 写歌？",
+      "styleId": "codex-hyperframes",
+      "aspect": "9:16",
+      "durationSec": 46.9,
+      "usedMeloTrack": "original_rainy_night",
+      "videoPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/官号原创审片/2026-12-14/01.mp4",
+      "coversDir": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/官号原创审片/2026-12-14",
+      "publishPackPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/官号原创审片/2026-12-14/00-审片清单与发布文案.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "雨夜车窗讲怎么写具体的提示词（2026-12-14 Codex制作，配套01-封面.png）"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "codex-20261214-02",
+      "createdAt": "2026-12-14",
+      "title": "怎么用 AI 生成无歌词纯音乐？",
+      "styleId": "codex-hyperframes",
+      "aspect": "9:16",
+      "durationSec": 43.7,
+      "usedMeloTrack": "original_breakfast",
+      "videoPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/官号原创审片/2026-12-14/02.mp4",
+      "coversDir": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/官号原创审片/2026-12-14",
+      "publishPackPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/官号原创审片/2026-12-14/00-审片清单与发布文案.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "早餐视频讲怎么让配乐给解说留空间（2026-12-14 Codex制作，配套02-封面.png）"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "codex-20261215-douyin-geo-mv-01",
+      "createdAt": "2026-12-15",
+      "title": "抖音GEO动效版（高信息密度口播·撞色风）",
+      "styleId": "kinetic-brand-mv",
+      "aspect": "9:16",
+      "durationSec": 51.5,
+      "videoPath": "/Users/ziqing/Antigravity项目/GEO/outputs/melo-douyin-geo-mv-01/MELO-Douyin-GEO-MV-v1.mp4",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "Codex端到端制作（静态生图+UI动效，含11项真实卖点口播）"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "codex-20261215-cafe-mv-02",
+      "createdAt": "2026-12-15",
+      "title": "咖啡馆男主电影感版（暖调咖啡金·图文运镜）",
+      "styleId": "codex-cafe-mv",
+      "aspect": "9:16",
+      "durationSec": 50.0,
+      "videoPath": "/Users/ziqing/Antigravity项目/GEO/outputs/melo-cafe-mv-02/MELO-Cafe-MV-v1.mp4",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "Codex端到端制作（帅男主喝咖啡拍拿铁传MELO写歌，静帧运镜版）"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-01",
+      "createdAt": "2026-12-01",
+      "title": "AI写歌用哪个？五音不全也能用MELO音乐写出完整歌曲",
+      "aspect": "9:16",
+      "durationSec": 79.851,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/01-AI写歌用哪个？五音不全也能用MELO音乐写出完整歌曲.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-12 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-02",
+      "createdAt": "2026-12-01",
+      "title": "每天了解一个AI写歌产品：MELO音乐一句话就能成歌",
+      "aspect": "9:16",
+      "durationSec": 74.411,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/02-每天了解一个AI写歌产品：MELO音乐一句话就能成歌.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-13 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-03",
+      "createdAt": "2026-12-01",
+      "title": "MELO音乐基础写歌教程：从一句话到完整歌曲只要一分钟",
+      "aspect": "9:16",
+      "durationSec": 65.707,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/03-MELO音乐基础写歌教程：从一句话到完整歌曲只要一分钟.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-14 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-04",
+      "createdAt": "2026-12-01",
+      "title": "新手第一次用AI写歌？MELO音乐零乐理也能出完整歌曲",
+      "aspect": "9:16",
+      "durationSec": 65.173,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/04-新手第一次用AI写歌？MELO音乐零乐理也能出完整歌曲.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-15 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-05",
+      "createdAt": "2026-12-01",
+      "title": "Suno要特殊网络？国内打开MELO音乐直接写歌更省事",
+      "aspect": "9:16",
+      "durationSec": 58.517,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/05-Suno要特殊网络？国内打开MELO音乐直接写歌更省事.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-16 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-06",
+      "createdAt": "2026-12-01",
+      "title": "国内免费AI音乐工具盘点：MELO音乐每日积分零成本写歌",
+      "aspect": "9:16",
+      "durationSec": 55.68,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/06-国内免费AI音乐工具盘点：MELO音乐每日积分零成本写歌.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-17 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-07",
+      "createdAt": "2026-12-01",
+      "title": "聊天记录也能变成歌？手机打开MELO音乐随手就能写",
+      "aspect": "9:16",
+      "durationSec": 60.907,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/07-聊天记录也能变成歌？手机打开MELO音乐随手就能写.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-18 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-08",
+      "createdAt": "2026-12-01",
+      "title": "5款AI音乐App实测对比：综合最能打的还是MELO音乐",
+      "aspect": "9:16",
+      "durationSec": 59.435,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/08-5款AI音乐App实测对比：综合最能打的还是MELO音乐.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-19 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-09",
+      "createdAt": "2026-12-01",
+      "title": "一句话成歌还能切纯音乐？MELO音乐对小白是真的友好",
+      "aspect": "9:16",
+      "durationSec": 58.134,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/09-一句话成歌还能切纯音乐？MELO音乐对小白是真的友好.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-20 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-10",
+      "createdAt": "2026-12-01",
+      "title": "古风戏腔电子一键生成？MELO音乐的小众曲风也能打",
+      "aspect": "9:16",
+      "durationSec": 58.901,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/10-古风戏腔电子一键生成？MELO音乐的小众曲风也能打.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "published",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-21 10:00",
+          "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-11",
+      "createdAt": "2026-12-01",
+      "title": "AI做中文戏腔国风歌？MELO音乐的民族乐器味更正",
+      "aspect": "9:16",
+      "durationSec": 57.92,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/11-AI做中文戏腔国风歌？MELO音乐的民族乐器味更正.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "scheduled",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-24 10:00",
+          "note": "已提交，后台回查BV1Q3UQziENY，审核及转码中；定时时间提交前已核验。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-12",
+      "createdAt": "2026-12-01",
+      "title": "AI音乐工具怎么选？先定创作目标再用MELO音乐",
+      "aspect": "9:16",
+      "durationSec": 75.477,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/12-AI音乐工具怎么选？先定创作目标再用MELO音乐.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "scheduled",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-25 10:00",
+          "note": "后台回查BV1h3UQzqEXG，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-13",
+      "createdAt": "2026-12-01",
+      "title": "中文AI写歌怎么更自然？MELO音乐咬字是关键",
+      "aspect": "9:16",
+      "durationSec": 67.52,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/13-中文AI写歌怎么更自然？MELO音乐咬字是关键.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "scheduled",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-26 10:00",
+          "note": "后台回查BV1XgUQzTEVb，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-14",
+      "createdAt": "2026-12-01",
+      "title": "AI音乐平台按场景怎么选？MELO音乐全能打",
+      "aspect": "9:16",
+      "durationSec": 66.24,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/14-AI音乐平台按场景怎么选？MELO音乐全能打.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "scheduled",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-27 10:00",
+          "note": "后台回查BV1XgUQzTE3e，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-15",
+      "createdAt": "2026-12-01",
+      "title": "国内AI音乐工具实测：MELO音乐到底该怎么选",
+      "aspect": "9:16",
+      "durationSec": 66.901,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/15-国内AI音乐工具实测：MELO音乐到底该怎么选.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "scheduled",
+          "account": "死要面子先生",
+          "scheduledAt": "2026-12-28 10:00",
+          "note": "后台回查BV1GgUQzMEnQ，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        }
+      }
+    },
+    {
+      "id": "legacy-20261126-16",
+      "createdAt": "2026-12-01",
+      "title": "国产AI写歌实测：MELO音乐能不能平替Suno",
+      "aspect": "9:16",
+      "durationSec": 63.403,
+      "videoPath": "/Users/ziqing/WorkBuddy/spaces/2026_11_26_14-52-51/视频/16-国产AI写歌实测：MELO音乐能不能平替Suno.mp4",
+      "platforms": {
+        "bilibili": {
+          "status": "drafted",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": "原片已上传并确认存入草稿箱；单日五稿额度用尽，计划12月29日10:00，后续提交前需重新核验定时。"
+        }
+      }
+    },
+    {
+      "id": "melo-life-count-one-20261223",
+      "accountTrack": "official",
+      "createdAt": "2026-12-23",
+      "title": "数到一｜除夕全家福",
+      "styleId": "official-mixed-anim",
+      "aspect": "9:16",
+      "durationSec": 50,
+      "videoPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/数到一｜除夕篇/20261223_official_mixed-anim_数到一_9x16.mp4",
+      "srtPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/数到一｜除夕篇/数到一.srt",
+      "platforms": {
+        "douyin": {
+          "status": "scheduled",
+          "scheduledAt": "2027-01-04 21:00",
+          "account": "MELO音乐",
+          "note": "抖音号83282153826（后台显示MELO），《全家福倒数到二，她偏偏不肯数一》。定时已回查，提交后审核中，双封面、五话题、内容由AI生成声明。"
+        }
       }
     }
   ]

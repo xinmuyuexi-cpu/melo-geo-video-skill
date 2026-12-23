@@ -5,9 +5,12 @@ outputs/
 studio/public/voice/
 studio/public/bgm/
 studio/public/music/melo-custom/
-studio/public/sfx/*.wav
-studio/public/h3/*/*.mp4
-studio/public/h3/*/*.mp3
+studio/public/music/duel-orig09a/
+studio/public/music/qiqi-b5/
+studio/public/sfx/
+studio/public/h3/
+studio/public/art/
+studio/public/real_ui/
 *.log
 .DS_Store
 studio/out/

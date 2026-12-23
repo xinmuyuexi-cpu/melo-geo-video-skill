@@ -1,0 +1,19 @@
+{
+  "artworks": [
+    {
+      "file": "art/orig09a_game_title.jpg",
+      "aspect": "16:9",
+      "prompt": "Breathtaking Chinese Xianxia indie game title screen key art, floating misty celadon mountain village above a sea of clouds at golden twilight, traditional curved timber rooftops with warm glowing amber lanterns, gentle waterfall, distant tiny silhouettes of sword-flying cultivators in the open sky, painterly Ghibli meets traditional Chinese blue-green shanshui watercolor aesthetic, rich atmospheric depth, open clean sky in upper center for title composition, absolutely no text, no letters, no UI, no watermark"
+    },
+    {
+      "file": "art/orig09a_game_town.jpg",
+      "aspect": "16:9",
+      "prompt": "Exquisite stylized Chinese Xianxia cozy management indie game in-game scene art, tranquil bamboo courtyard tea house and spirit apothecary beside a jade stream, warm paper lanterns, stone bridge, soft drifting fireflies and blossom petals, cozy high-craft painterly 2.5D game background illustration, warm teal and golden amber palette, clean unobstructed composition, absolutely no text, no HUD, no UI, no characters talking, no watermark"
+    },
+    {
+      "file": "art/orig09a_desk_wallpaper.jpg",
+      "aspect": "16:9",
+      "prompt": "Ultra-clean minimalist dark developer desktop wallpaper, subtle misty midnight indigo mountain ridge silhouettes with soft teal moonlit fog, calm serene matte texture, low contrast unobtrusive dark background suitable behind application windows, no icons, no text, no UI, no bright distractions"
+    }
+  ]
+}

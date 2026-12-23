@@ -1,0 +1,25 @@
+{
+  "artworks": [
+    {
+      "file": "art/orig09_hero_stage.jpg",
+      "aspect": "16:9",
+      "prompt": "Epic cinematic wide-angle movie frame, a modern young Chinese music creator standing in dramatic twilight golden-hour sunbeams inside a breathtaking open-air contemporary glass concert pavilion overlooking misty eastern mountains, glowing golden soundwave light threads swirling gently in mid-air like luminous silk ribbons, rich warm amber gold and deep midnight teal color grading, anamorphic lens flare, 35mm film grain, ultra detailed masterpiece, zero text, no letters, no watermark"
+    },
+    {
+      "file": "art/orig09_genre_burst.jpg",
+      "aspect": "16:9",
+      "prompt": "Editorial high-fashion cinema portrait centered symmetrically in 16:9 frame, a stylish young East Asian musician wearing sleek studio headphones looking confidently forward, behind them radiates an artistic warm golden and cyan acoustic halo ring of light particles, dark moody vignette on both left and right sides leaving clean negative space for graphics, crisp rim lighting, luxury music documentary film aesthetic, zero text, no letters, no logo"
+    },
+    {
+      "file": "art/orig09_band_team.jpg",
+      "aspect": "16:9",
+      "cutoutFile": "art/orig09_band_cutout.png",
+      "prompt": "Studio commercial photography on a completely clean solid pure light gray background, three confident music industry producers and composers standing close together with arms crossed wearing smart-casual dark blazers and studio headphones, sharp focus, crisp studio lighting, clean silhouette ideal for foreground cutout, zero text, no props on background"
+    },
+    {
+      "file": "art/orig09_street_lantern.jpg",
+      "aspect": "16:9",
+      "prompt": "Poetic cinematic twilight photography of a quiet Chinese city street corner after sunset, warm amber glowing convenience store window casting soft golden reflections onto evening asphalt pavement, gentle evening breeze moving tree leaves, dreamy bokeh warm streetlamps against deep cobalt dusk sky, healing Wong Kar-wai and Makoto Shinkai live-action film mood, 35mm Kodak Portra film grain, zero text, no signage characters"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "orig-09a-devlog-bgm",
+  "format": "canvas-flow",
+  "fps": 30,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.06,
+  "instructions": [
+    "像个人独立游戏开发者在电脑前录屏分享干货的男声，语气真诚自然松弛，像跟同行朋友聊天，吐字清楚有节奏感，绝不播音腔，也绝不推销感"
+  ],
+  "cues": [
+    {
+      "id": "c01_hook",
+      "text": "做个人独立游戏，最头疼的就是背景音乐。外包请不起，免费曲库又怕商用侵权。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-devlog-bgm/c01_hook_7728dfdacc.mp3",
+      "durationSec": 7.272,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 218,
+      "totalFrames": 226
+    },
+    {
+      "id": "c02_pain",
+      "text": "以前很多人本地部署开源模型，光模型就二十个 G，还得配高配显卡，开翻译写英文参数，跑一首等十几分钟。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-devlog-bgm/c02_pain_60b9a662a9.mp3",
+      "durationSec": 9.048,
+      "startSec": 7.522,
+      "startFrame": 226,
+      "speakingFrames": 271,
+      "totalFrames": 279
+    },
+    {
+      "id": "c03_pivot",
+      "text": "其实完全不用折腾这些。现在我直接用国产的 MELO 音乐，打开网页就能写，每天还自带免费积分。",
+      "ttsText": "其实完全不用折腾这些。现在我直接用国产的麦乐音乐，打开网页就能写，每天还自带免费积分。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-devlog-bgm/c03_pivot_0737f42eeb.mp3",
+      "durationSec": 7.056,
+      "startSec": 16.82,
+      "startFrame": 505,
+      "speakingFrames": 212,
+      "totalFrames": 219
+    },
+    {
+      "id": "c04_mindset",
+      "text": "如果你不懂乐理，记住一个心法：别硬憋专业术语，直接用中文告诉它，音乐用在哪、要什么氛围就行。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-devlog-bgm/c04_mindset_d6995d3ba8.mp3",
+      "durationSec": 7.488,
+      "startSec": 24.126,
+      "startFrame": 724,
+      "speakingFrames": 225,
+      "totalFrames": 232
+    },
+    {
+      "id": "c05_plans",
+      "text": "你看，它直接像专业配乐师一样，把古筝、竹笛分工、速度和无缝循环全替你拆好了，挑一个顺眼的方案就行。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-devlog-bgm/c05_plans_87b9621245.mp3",
+      "durationSec": 8.472,
+      "startSec": 31.864,
+      "startFrame": 956,
+      "speakingFrames": 254,
+      "totalFrames": 262
+    },
+    {
+      "id": "c06_generate",
+      "text": "确认之后一分钟左右出成品，不满意还能继续对话局部微调。来，把刚生成的纯音乐装进游戏里听一下。",
+      "padSec": 0.3,
+      "audioFile": "voice/orig-09a-devlog-bgm/c06_generate_48663f6b8a.mp3",
+      "durationSec": 7.872,
+      "startSec": 40.586,
+      "startFrame": 1218,
+      "speakingFrames": 236,
+      "totalFrames": 245
+    },
+    {
+      "id": "c07_showcase",
+      "text": "听听这个古筝和竹笛的层次感，仙山集市的烟火气一下子就出来了。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-09a-devlog-bgm/c07_showcase_cd002cc77f.mp3",
+      "durationSec": 5.664,
+      "startSec": 48.758,
+      "startFrame": 1463,
+      "speakingFrames": 170,
+      "totalFrames": 176
+    },
+    {
+      "id": "c08_export",
+      "text": "导出也很省心，支持无损音频、MIDI 和最高十二分轨，方便进引擎或音频软件精修，会员也自带完整商用版权。",
+      "ttsText": "导出也很省心，支持无损音频、米迪和最高十二分轨，方便进引擎或音频软件精修，会员也自带完整商用版权。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-09a-devlog-bgm/c08_export_6dce14f427.mp3",
+      "durationSec": 8.832,
+      "startSec": 54.622,
+      "startFrame": 1639,
+      "speakingFrames": 265,
+      "totalFrames": 272
+    },
+    {
+      "id": "c09_outro",
+      "text": "这就是我给独立项目配乐的全流程，不用堆显卡，也不用懂乐理。觉得有用记得点赞收藏，评论区聊聊你在做什么项目。",
+      "padSec": 0.8,
+      "audioFile": "voice/orig-09a-devlog-bgm/c09_outro_52c6cf60b2.mp3",
+      "durationSec": 7.848,
+      "startSec": 63.704,
+      "startFrame": 1911,
+      "speakingFrames": 235,
+      "totalFrames": 259
+    }
+  ],
+  "totalDurationSec": 80.35,
+  "totalFrames": 2410,
+  "srtEntries": [
+    { "startSec": 0.0, "endSec": 7.27, "text": "做个人独立游戏，最头疼的就是背景音乐。外包请不起，免费曲库又怕商用侵权。" },
+    { "startSec": 7.53, "endSec": 16.58, "text": "以前很多人本地部署开源模型，光模型就二十个 G，还得配高配显卡，开翻译写英文参数，跑一首等十几分钟。" },
+    { "startSec": 16.83, "endSec": 23.89, "text": "其实完全不用折腾这些。现在我直接用国产的 MELO 音乐，打开网页就能写，每天还自带免费积分。" },
+    { "startSec": 24.13, "endSec": 31.62, "text": "如果你不懂乐理，记住一个心法：别硬憋专业术语，直接用中文告诉它，音乐用在哪、要什么氛围就行。" },
+    { "startSec": 31.87, "endSec": 40.34, "text": "你看，它直接像专业配乐师一样，把古筝、竹笛分工、速度和无缝循环全替你拆好了，挑一个顺眼的方案就行。" },
+    { "startSec": 40.6, "endSec": 48.47, "text": "确认之后一分钟左右出成品，不满意还能继续对话局部微调。来，把刚生成的纯音乐装进游戏里听一下。" },
+    { "startSec": 48.77, "endSec": 54.43, "text": "听听这个古筝和竹笛的层次感，仙山集市的烟火气一下子就出来了。" },
+    { "startSec": 62.63, "endSec": 71.46, "text": "导出也很省心，支持无损音频、MIDI 和最高十二分轨，方便进引擎或音频软件精修，会员也自带完整商用版权。" },
+    { "startSec": 71.7, "endSec": 79.55, "text": "这就是我给独立项目配乐的全流程，不用堆显卡，也不用懂乐理。觉得有用记得点赞收藏，评论区聊聊你在做什么项目。" }
+  ]
+}

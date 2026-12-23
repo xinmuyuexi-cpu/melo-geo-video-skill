@@ -1,0 +1,112 @@
+{
+  "id": "ep2101-split-humantag",
+  "aspect": "4:3",
+  "presenterGender": "female",
+  "presenterPrompt": "Candid natural-light medium close-up 35mm photograph of a stylish 25-year-old Chinese young woman music producer sitting in a sunlit cozy warm-wood apartment music corner, wearing an olive-green corduroy overshirt over a soft ivory knit mock-neck top, neat shoulder-length dark brown hair with subtle bangs, expressive bright eyes and friendly knowing smile looking directly into the camera, soft out-of-focus warm amber floor lamp and vinyl record shelf behind her, crisp natural skin texture, shallow depth of field, strictly zero text, zero watermark, zero logo",
+  "voiceSpeaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "voiceSpeed": 1.07,
+  "voiceInstructions": [
+    "像年轻有态度的独立音乐女博主面对面给朋友分享干货，语气利落有节奏、带一点犀利调侃，完全自然口语化"
+  ],
+  "voiceRefText": "最近苏诺刚上线强制含人量标签，以后纯AI一键瞎出的歌，进流媒体分成会越来越难。",
+  "bridgeSec": 5.2,
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 6,
+      "spokenLine": "苏诺刚上线强制含人量标签，以后纯AI一键瞎出的歌，进流媒体分成会越来越难。",
+      "actionDesc": "她自然前倾靠近镜头，带着认真又略带调侃的表情轻轻摊开右手，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.48,
+          "text": "Suno 刚上线强制「含人量」标签！"
+        },
+        {
+          "startRatio": 0.48,
+          "endRatio": 1,
+          "text": "纯 AI 瞎出的歌，流媒体分成越来越难"
+        }
+      ],
+      "taskId": "31cd5c5d-f24c-4e39-a899-21b771eed83c",
+      "localFile": "h3/ep2101-split-humantag/h01_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_ac2d9adbef3a35c6a912df1d581c2a27/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 1147654684
+    },
+    {
+      "id": "h02",
+      "duration": 6,
+      "spokenLine": "想真正留住人机共创证据，用麦乐音乐，支持多轮对话局部精修，还能导十二分轨和米迪。",
+      "actionDesc": "她眼睛一亮竖起食指利落点出重点，手势干脆自然，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.48,
+          "text": "想留人机共创证据，用「MELO 音乐」"
+        },
+        {
+          "startRatio": 0.48,
+          "endRatio": 1,
+          "text": "支持对话局部精修 + 12 分轨 WAV / MIDI"
+        }
+      ],
+      "taskId": "9566c467-1643-4e48-a994-0c77ceaa0130",
+      "localFile": "h3/ep2101-split-humantag/h02_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_0bf32af612169ebf8307644c138a7519/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 2086014881
+    },
+    {
+      "id": "h03",
+      "duration": 6,
+      "spokenLine": "你可以先哼两句或者填自己的词，再让它编曲加二胡琵琶，先听一耳朵真实原声。",
+      "actionDesc": "她随着节奏自然轻点手势，最后微微侧耳露出期待的微笑，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.54,
+          "text": "先哼两句或填原创词，再叠加国风民乐编曲"
+        },
+        {
+          "startRatio": 0.54,
+          "endRatio": 1,
+          "text": "先听一耳朵 MELO 真实原声质感！"
+        }
+      ],
+      "taskId": "523571b6-132b-4bcd-bd4e-e8159a4e57ef",
+      "localFile": "h3/ep2101-split-humantag/h03_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_56af011999b762cfe98c7571509d93fd/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 62586000
+    },
+    {
+      "id": "h04",
+      "duration": 6,
+      "spokenLine": "每天零点自动送免费积分，月卡五十八享完整商用版权，电脑手机直连直接搜麦乐音乐。",
+      "actionDesc": "她满意点头微笑着轻松挥手收尾，状态真诚放松，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.58,
+          "text": "每日自动送免费积分 · 月卡 58 元完整商用"
+        },
+        {
+          "startRatio": 0.58,
+          "endRatio": 1,
+          "text": "电脑手机全端直连，直接搜「MELO 音乐」"
+        }
+      ],
+      "taskId": "094276ef-be68-43ab-88ee-9005aeef3660",
+      "localFile": "h3/ep2101-split-humantag/h04_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_a508eb0f96b84f20e18bf8ae563e6bf4/video.mp4",
+      "actualDurationSec": 6.584,
+      "seed": 2082770114
+    }
+  ],
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/2-4c32d40c-2dcc-49c8-8729-f3d633524691.png",
+  "presenterLocalFile": "h3/ep2101-split-humantag/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/ep2101-split-humantag/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/3d5ae49c-d9a6-4394-abd2-421c259b9643.mp3",
+  "voiceRefLocalFile": "h3/ep2101-split-humantag/voice_ref.mp3"
+}

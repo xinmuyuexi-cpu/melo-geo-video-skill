@@ -29,6 +29,12 @@ import orig05aEp from "../../episodes/orig-05a-origami-song.json";
 import orig06aEp from "../../episodes/orig-06a-music-bill-16x9.json";
 import orig07aEp from "../../episodes/orig-07a-cues.json";
 import orig08aEp from "../../episodes/orig-08a-cues.json";
+import orig09aEp from "../../episodes/orig-09a-cues.json";
+import orig09aScoreLabEp from "../../episodes/orig-09a-score-lab.json";
+import devlogBgmEp from "../../episodes/orig-09a-devlog.json";
+import orig10aShowcaseEp from "../../episodes/orig-09a-showcase-guide.json";
+import orig09aAuthEp from "../../episodes/orig-09a-authority-talk.json";
+import origDawStem01Ep from "../../episodes/orig-daw-stem-01.json";
 import { Orig01ACover, Orig01ASplitUdio, computeSplitTimeline, type Orig01Episode, type Orig01Props } from "./episodes/Orig01ASplitUdio";
 import { Orig01BCover, Orig01BSplitLyria } from "./episodes/Orig01BSplitLyria";
 import { Orig02ACanvasQishui, Orig02ACover, type Orig02AEpisode, type Orig02AProps } from "./episodes/Orig02ACanvasQishui";
@@ -41,6 +47,44 @@ import { Orig05ACover, Orig05AOrigamiSong, type Orig05AEpisode, type Orig05AProp
 import { Orig06ACover, Orig06APopBriefing, computeOrig06Timeline, type Orig06AEpisode, type Orig06AProps } from "./episodes/Orig06APopBriefing";
 import { Orig07ACover, Orig07AKineticMV, computeOrig07Timeline, type Orig07Episode, type Orig07Props } from "./episodes/Orig07AKineticMV";
 import { Orig08ACover, Orig08AStepGuide, computeOrig08Timeline, type Orig08Episode, type Orig08Props } from "./episodes/Orig08AStepGuide";
+import { Orig09ACover, Orig09ATrailerTutorial, computeOrig09Timeline, type Orig09Episode, type Orig09Props } from "./episodes/Orig09ATrailerTutorial";
+import { Orig09ACover as Orig09AScoreLabCover, Orig09AScoreLab, computeOrig09Timeline as computeScoreLabTimeline, type Orig09Episode as ScoreLabEpisode, type Orig09Props as ScoreLabProps } from "./episodes/Orig09AScoreLab";
+import { Orig09ACover as DevlogBgmCover, Orig09ADevlogBgm, computeOrig09Timeline as computeDevlogBgmTimeline, type Orig09Episode as DevlogBgmEpisode, type Orig09Props as DevlogBgmProps } from "./episodes/Orig09ADevlogBgm";
+import { Orig09ACover as Orig10AShowcaseCover, Orig09AShowcaseGuide as Orig10AShowcaseGuide, computeOrig09Timeline as computeOrig10ShowcaseTimeline, type Orig09AEpisode as Orig10AShowcaseEpisode, type Orig09AProps as Orig10AShowcaseProps } from "./episodes/Orig09AShowcaseGuide";
+import { Orig09AAuthorityTalk, Orig09ACover as Orig09AAuthCover, computeOrig09Timeline as computeAuthTimeline, type Orig09Episode as AuthEpisode, type Orig09Props as AuthProps } from "./episodes/Orig09AAuthorityTalk";
+import { OrigDawStem01, OrigDawStem01Cover, type OrigDawStemEpisode, type OrigDawStemProps } from "./episodes/OrigDawStem01";
+import origEarphoneDuelEp from "../../episodes/orig-09a-earphone-duel.json";
+import { Orig09ACover as OrigEarphoneDuel01Cover, Orig09AEarphoneDuel as OrigEarphoneDuel01, computeOrig09ATimeline as computeEarphoneDuelTimeline, type Orig09AEpisode as EarphoneDuelEpisode, type Orig09AProps as EarphoneDuelProps } from "./episodes/Orig09AEarphoneDuel";
+
+// Qiqi (小红书七七) 5-Video Independent Original Batch
+import qiqiQ1Json from "../../episodes/qiqi-q1-dog.json";
+import qiqiQ2Json from "../../episodes/qiqi-q2-copyright.json";
+import qiqiQ3Json from "../../episodes/qiqi-q3-french.json";
+import qiqiQ4Json from "../../episodes/qiqi-q4-scorelab.json";
+import qiqiQ5Json from "../../episodes/qiqi-q5-citypop.json";
+import { Qiqi01Cover, Qiqi01DogSplit, computeQiqi01Timeline, type Qiqi01Episode, type Qiqi01Props } from "./episodes/Qiqi01DogSplit";
+import { Qiqi02CopyrightDepth, Qiqi02Cover, computeQiqi02Timeline, type Qiqi02Episode, type Qiqi02Props } from "./episodes/Qiqi02CopyrightDepth";
+import { Qiqi03Cover, Qiqi03FrenchVlogGuide, computeQiqi03Timeline, type Qiqi03Episode, type Qiqi03Props } from "./episodes/Qiqi03FrenchVlogGuide";
+import { Qiqi04CinemaScoreLab, Qiqi04Cover, computeQiqi04Timeline, type Qiqi04Episode, type Qiqi04Props } from "./episodes/Qiqi04CinemaScoreLab";
+import { Qiqi05CityPopDuel, Qiqi05Cover, computeQiqi05Timeline, type Qiqi05Episode, type Qiqi05Props } from "./episodes/Qiqi05CityPopDuel";
+
+// 2026-12-21 Batch 01–06 Independent Original Directors
+import ep2101Json from "../../episodes/ep2101-split-humantag.json";
+import ep2102Json from "../../episodes/ep2102-canvas-copyright.json";
+import ep2103Json from "../../episodes/ep2103-retro-flag.json";
+import ep2104Json from "../../episodes/ep2104-cinema-ost.json";
+import ep2105Json from "../../episodes/ep2105-origami-musician.json";
+import ep2106Json from "../../episodes/ep2106-pop-domestic.json";
+import { Ep2101Cover, Ep2101SplitHumanTag, computeEp2101Timeline, type Ep2101Episode, type Ep2101Props } from "./episodes/Ep2101SplitHumanTag";
+import { Ep2102CanvasCopyright, Ep2102Cover, type Ep2102Episode, type Ep2102Props } from "./episodes/Ep2102CanvasCopyright";
+import { Ep2103Cover, Ep2103RetroFlag, type Ep2103Episode, type Ep2103Props } from "./episodes/Ep2103RetroFlag";
+import { Ep2104CinemaOst, Ep2104Cover, type Ep2104Episode, type Ep2104Props } from "./episodes/Ep2104CinemaOst";
+import { Ep2105Cover, Ep2105OrigamiMusician, type Ep2105Episode, type Ep2105Props } from "./episodes/Ep2105OrigamiMusician";
+import { Ep2106Cover, Ep2106PopDomestic, computeEp2106Timeline, type Ep2106Episode, type Ep2106Props } from "./episodes/Ep2106PopDomestic";
+import wbGameBgmEp from "../../episodes/wb-game-bgm-cues.json";
+import { WbGameBgmCover, WbGameBgmScreencast, computeWbGameBgmTimeline, type WbGameBgmEpisode, type WbGameBgmProps } from "./episodes/WbGameBgmScreencast";
+import gridVersusEp from "../../episodes/grid-versus-suno-melo.json";
+import { GridVersusSunoMelo, GridVersusSunoMeloCover, computeGridVersusTimeline, type GridVersusEpisode, type GridVersusProps } from "./episodes/GridVersusSunoMelo";
 
 import { CoverCard, type CoverProps, type CoverRatio } from "./scenes/CoverCard";
 import { DEFAULT_POP_COVER, PopHumanCover, type PopHumanCoverProps } from "./scenes/PopHumanCover";
@@ -65,7 +109,27 @@ const d04b = orig04bEp as unknown as Orig04BEpisode;
 const d05a = orig05aEp as unknown as Orig05AEpisode;
 const d06a = orig06aEp as unknown as Orig06AEpisode;
 const d07a = orig07aEp as unknown as Orig07Episode;
+const dGridVersus = gridVersusEp as unknown as GridVersusEpisode;
 const d08a = orig08aEp as unknown as Orig08Episode;
+const d09a = orig09aEp as unknown as Orig09Episode;
+const d09aScoreLab = orig09aScoreLabEp as unknown as ScoreLabEpisode;
+const dDevlogBgm = devlogBgmEp as unknown as DevlogBgmEpisode;
+const d10aShowcase = orig10aShowcaseEp as unknown as Orig10AShowcaseEpisode;
+const dEarphoneDuel01 = origEarphoneDuelEp as unknown as EarphoneDuelEpisode;
+const dQiqi01 = qiqiQ1Json as unknown as Qiqi01Episode;
+const dQiqi02 = qiqiQ2Json as unknown as Qiqi02Episode;
+const dQiqi03 = qiqiQ3Json as unknown as Qiqi03Episode;
+const dQiqi04 = qiqiQ4Json as unknown as Qiqi04Episode;
+const dQiqi05 = qiqiQ5Json as unknown as Qiqi05Episode;
+const d09aAuth = orig09aAuthEp as unknown as AuthEpisode;
+const dDawStem01 = origDawStem01Ep as unknown as OrigDawStemEpisode;
+const d2101 = ep2101Json as unknown as Ep2101Episode;
+const d2102 = ep2102Json as unknown as Ep2102Episode;
+const d2103 = ep2103Json as unknown as Ep2103Episode;
+const d2104 = ep2104Json as unknown as Ep2104Episode;
+const d2105 = ep2105Json as unknown as Ep2105Episode;
+const d2106 = ep2106Json as unknown as Ep2106Episode;
+const dWbGameBgm = wbGameBgmEp as unknown as WbGameBgmEpisode;
 
 const COVER_DIMS: Array<{ key: string; ratio: CoverRatio; w: number; h: number }> = [
   { key: "16x9", ratio: "16:9", w: 1920, h: 1080 },
@@ -464,6 +528,454 @@ export const RemotionRoot: React.FC = () => {
           defaultProps={{ episode: d08a, ratio: d.ratio }}
         />
       ))}
+      <Composition<any, Orig09Props>
+        id="Orig09ATrailer-16x9"
+        component={Orig09ATrailerTutorial}
+        width={1920}
+        height={1080}
+        fps={24}
+        durationInFrames={computeOrig09Timeline(d09a, 24).totalFrames}
+        defaultProps={{ episode: d09a }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d09a;
+          return { fps: 24, durationInFrames: computeOrig09Timeline(ep, 24).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Orig09Episode; ratio: CoverRatio }>
+          key={`Orig09ATrailerCover-${d.key}`}
+          id={`Orig09ATrailerCover-${d.key}`}
+          component={Orig09ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: d09a, ratio: d.ratio }}
+        />
+      ))}
+      <Composition<any, ScoreLabProps>
+        id="Orig09AScoreLab-9x16"
+        component={Orig09AScoreLab}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={computeScoreLabTimeline(d09aScoreLab, 30).totalFrames}
+        defaultProps={{ episode: d09aScoreLab }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d09aScoreLab;
+          return { fps: 30, durationInFrames: computeScoreLabTimeline(ep, 30).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Orig09AScoreLabCover-${d.key}`}
+          id={`Orig09AScoreLabCover-${d.key}`}
+          component={Orig09AScoreLabCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* DevlogBgm: 16:9 横屏 · 创作者桌面实战 × 双窗联动 × 游戏实装验收 (修真独游商用纯器乐 BGM) */}
+      <Composition<any, DevlogBgmProps>
+        id="DevlogBgm-16x9"
+        component={Orig09ADevlogBgm}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computeDevlogBgmTimeline(dDevlogBgm, 30).totalFrames}
+        defaultProps={{ episode: dDevlogBgm }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dDevlogBgm;
+          return { fps: 30, durationInFrames: computeDevlogBgmTimeline(ep, 30).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`DevlogBgmCover-${d.key}`}
+          id={`DevlogBgmCover-${d.key}`}
+          component={DevlogBgmCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 10A: 3:4 原生竖屏 · 成品先炸 × 悬浮同步歌词卡 × 手机真机保姆级实操教学 */}
+      <Composition<any, Orig10AShowcaseProps>
+        id="Orig10A-3x4"
+        component={Orig10AShowcaseGuide}
+        width={1080}
+        height={1440}
+        fps={30}
+        durationInFrames={computeOrig10ShowcaseTimeline(d10aShowcase, 30).totalFrames}
+        defaultProps={{ episode: d10aShowcase }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d10aShowcase;
+          return { fps: 30, durationInFrames: computeOrig10ShowcaseTimeline(ep, 30).totalFrames, width: 1080, height: 1440 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Orig10ACover-${d.key}`}
+          id={`Orig10ACover-${d.key}`}
+          component={Orig10AShowcaseCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 09A: 9:16 竖屏 · 权威专家全屏口播 × 人物背后穿梭大字 × 聚光圈焦 (自己填词AI谱曲版权归谁) */}
+      <Composition<any, AuthProps>
+        id="Orig09A-9x16"
+        component={Orig09AAuthorityTalk}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeAuthTimeline(d09aAuth, 24).totalFrames}
+        defaultProps={{ episode: d09aAuth }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d09aAuth;
+          return { fps: 24, durationInFrames: computeAuthTimeline(ep, 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: AuthEpisode; ratio: CoverRatio }>
+          key={`Orig09ACover-${d.key}`}
+          id={`Orig09ACover-${d.key}`}
+          component={Orig09AAuthCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: d09aAuth, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* ==================== 2026-12-21 BATCH 01–06 ORIGINAL DIRECTORS ==================== */}
+      <Composition<any, Ep2101Props>
+        id="Ep2101-9x16"
+        component={Ep2101SplitHumanTag}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeEp2101Timeline(d2101, 24).totalFrames}
+        defaultProps={{ episode: d2101 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d2101;
+          return { fps: 24, durationInFrames: computeEp2101Timeline(ep, 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Ep2101Episode; ratio: CoverRatio }>
+          key={`Ep2101Cover-${d.key}`}
+          id={`Ep2101Cover-${d.key}`}
+          component={Ep2101Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: d2101, ratio: d.ratio }}
+        />
+      ))}
+
+      <Composition<any, Ep2102Props>
+        id="Ep2102-16x9"
+        component={Ep2102CanvasCopyright}
+        width={1920}
+        height={1080}
+        fps={24}
+        durationInFrames={d2102.totalFrames || 2034}
+        defaultProps={{ episode: d2102 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d2102;
+          return { fps: ep.fps || 24, durationInFrames: ep.totalFrames || 2034, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Ep2102Cover-${d.key}`}
+          id={`Ep2102Cover-${d.key}`}
+          component={Ep2102Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      <Composition<any, Ep2103Props>
+        id="Ep2103-16x9"
+        component={Ep2103RetroFlag}
+        width={1920}
+        height={1080}
+        fps={24}
+        durationInFrames={d2103.totalFrames || 1762}
+        defaultProps={{ episode: d2103 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d2103;
+          return { fps: ep.fps || 24, durationInFrames: ep.totalFrames || 1762, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Ep2103Cover-${d.key}`}
+          id={`Ep2103Cover-${d.key}`}
+          component={Ep2103Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      <Composition<any, Ep2104Props>
+        id="Ep2104-16x9"
+        component={Ep2104CinemaOst}
+        width={1920}
+        height={1080}
+        fps={24}
+        durationInFrames={d2104.totalFrames || 1800}
+        defaultProps={{ episode: d2104 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d2104;
+          return { fps: ep.fps || 24, durationInFrames: ep.totalFrames || 1800, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Ep2104Cover-${d.key}`}
+          id={`Ep2104Cover-${d.key}`}
+          component={Ep2104Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      <Composition<any, Ep2105Props>
+        id="Ep2105-16x9"
+        component={Ep2105OrigamiMusician}
+        width={1920}
+        height={1080}
+        fps={24}
+        durationInFrames={d2105.totalFrames || 1768}
+        defaultProps={{ episode: d2105 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d2105;
+          return { fps: ep.fps || 24, durationInFrames: ep.totalFrames || 1768, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Ep2105Cover-${d.key}`}
+          id={`Ep2105Cover-${d.key}`}
+          component={Ep2105Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      <Composition<any, Ep2106Props>
+        id="Ep2106-16x9"
+        component={Ep2106PopDomestic}
+        width={1920}
+        height={1080}
+        fps={24}
+        durationInFrames={computeEp2106Timeline(d2106, 24).totalFrames}
+        defaultProps={{ episode: d2106 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? d2106;
+          return { fps: ep.fps || 24, durationInFrames: computeEp2106Timeline(ep, 24).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Ep2106Episode; ratio: CoverRatio }>
+          key={`Ep2106Cover-${d.key}`}
+          id={`Ep2106Cover-${d.key}`}
+          component={Ep2106Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: d2106, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* DAW Stem Scroll 01: 16:9 横屏 · DAW 多轨走带实录 × 真实物理波形卡点 (《山海之间》12分轨拆解) */}
+      <Composition<any, OrigDawStemProps>
+        id="OrigDawStem01-16x9"
+        component={OrigDawStem01}
+        width={1920}
+        height={1080}
+        fps={dDawStem01.fps || 30}
+        durationInFrames={Math.round((dDawStem01.durationSec || 29.6) * (dDawStem01.fps || 30))}
+        defaultProps={{ episode: dDawStem01 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dDawStem01;
+          const f = ep.fps || 30;
+          return { fps: f, durationInFrames: Math.round((ep.durationSec || 29.6) * f), width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`OrigDawStem01Cover-${d.key}`}
+          id={`OrigDawStem01Cover-${d.key}`}
+          component={OrigDawStem01Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* Earphone AB Duel 01: 9:16 竖屏 · 居家真人戴耳机试听 Reaction × 同题 AB 双封面波形对决 (MELO VS Suno v6) */}
+      <Composition<any, EarphoneDuelProps>
+        id="OrigEarphoneDuel01-9x16"
+        component={OrigEarphoneDuel01}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeEarphoneDuelTimeline(dEarphoneDuel01, 24).totalFrames}
+        defaultProps={{ episode: dEarphoneDuel01 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dEarphoneDuel01;
+          return { fps: ep.fps || 24, durationInFrames: computeEarphoneDuelTimeline(ep, ep.fps || 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: EarphoneDuelEpisode; ratio: CoverRatio }>
+          key={`OrigEarphoneDuel01Cover-${d.key}`}
+          id={`OrigEarphoneDuel01Cover-${d.key}`}
+          component={OrigEarphoneDuel01Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: dEarphoneDuel01, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* Workbench Screencast: 16:9 横屏 · Screen Studio 第一视角创作者工作台实测流 (像素游戏看图直出 MELO BGM) */}
+      <Composition<any, WbGameBgmProps>
+        id="WbGameBgm-16x9"
+        component={WbGameBgmScreencast}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computeWbGameBgmTimeline(dWbGameBgm, 30).totalFrames}
+        defaultProps={{ episode: dWbGameBgm }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dWbGameBgm;
+          return { fps: ep.fps || 30, durationInFrames: computeWbGameBgmTimeline(ep, ep.fps || 30).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`WbGameBgmCover-${d.key}`}
+          id={`WbGameBgmCover-${d.key}`}
+          component={WbGameBgmCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* Grid Versus Cutout: 9:16 竖屏 · 暗黑透视网格双强横评 × 白边贴纸抠图真人决策 (Suno vs MELO) */}
+      <Composition<any, GridVersusProps>
+        id="GridVersusSunoMelo-9x16"
+        component={GridVersusSunoMelo}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={computeGridVersusTimeline(dGridVersus).totalFrames}
+        defaultProps={{ episode: dGridVersus }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dGridVersus;
+          return { fps: ep.fps || 30, durationInFrames: computeGridVersusTimeline(ep).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: GridVersusEpisode; ratio: CoverRatio }>
+          key={`GridVersusCover-${d.key}`}
+          id={`GridVersusCover-${d.key}`}
+          component={GridVersusSunoMeloCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: dGridVersus, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* ==================== QIQI (小红书七七) 5 ORIGINAL VIDEOS ==================== */}
+      <Composition<any, Qiqi01Props>
+        id="Qiqi01-9x16"
+        component={Qiqi01DogSplit}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeQiqi01Timeline(dQiqi01, 24).totalFrames}
+        defaultProps={{ episode: dQiqi01 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dQiqi01;
+          return { fps: 24, durationInFrames: computeQiqi01Timeline(ep, 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      <Still<any, { episode: Qiqi01Episode; ratio: CoverRatio }> id="Qiqi01Cover-3x4" component={Qiqi01Cover} width={1080} height={1440} defaultProps={{ episode: dQiqi01, ratio: "3:4" }} />
+      <Still<any, { episode: Qiqi01Episode; ratio: CoverRatio }> id="Qiqi01Cover-9x16" component={Qiqi01Cover} width={1080} height={1920} defaultProps={{ episode: dQiqi01, ratio: "9:16" }} />
+
+      <Composition<any, Qiqi02Props>
+        id="Qiqi02-9x16"
+        component={Qiqi02CopyrightDepth}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeQiqi02Timeline(dQiqi02, 24).totalFrames}
+        defaultProps={{ episode: dQiqi02 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dQiqi02;
+          return { fps: 24, durationInFrames: computeQiqi02Timeline(ep, 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      <Still<any, { episode: Qiqi02Episode; ratio: CoverRatio }> id="Qiqi02Cover-3x4" component={Qiqi02Cover} width={1080} height={1440} defaultProps={{ episode: dQiqi02, ratio: "3:4" }} />
+      <Still<any, { episode: Qiqi02Episode; ratio: CoverRatio }> id="Qiqi02Cover-9x16" component={Qiqi02Cover} width={1080} height={1920} defaultProps={{ episode: dQiqi02, ratio: "9:16" }} />
+
+      <Composition<any, Qiqi03Props>
+        id="Qiqi03-3x4"
+        component={Qiqi03FrenchVlogGuide}
+        width={1080}
+        height={1440}
+        fps={24}
+        durationInFrames={computeQiqi03Timeline(dQiqi03, 24).totalFrames}
+        defaultProps={{ episode: dQiqi03 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dQiqi03;
+          return { fps: 24, durationInFrames: computeQiqi03Timeline(ep, 24).totalFrames, width: 1080, height: 1440 };
+        }}
+      />
+      <Still<any, { episode: Qiqi03Episode; ratio: CoverRatio }> id="Qiqi03Cover-3x4" component={Qiqi03Cover} width={1080} height={1440} defaultProps={{ episode: dQiqi03, ratio: "3:4" }} />
+      <Still<any, { episode: Qiqi03Episode; ratio: CoverRatio }> id="Qiqi03Cover-9x16" component={Qiqi03Cover} width={1080} height={1920} defaultProps={{ episode: dQiqi03, ratio: "9:16" }} />
+
+      <Composition<any, Qiqi04Props>
+        id="Qiqi04-9x16"
+        component={Qiqi04CinemaScoreLab}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeQiqi04Timeline(dQiqi04, 24).totalFrames}
+        defaultProps={{ episode: dQiqi04 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dQiqi04;
+          return { fps: 24, durationInFrames: computeQiqi04Timeline(ep, 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      <Still<any, { episode: Qiqi04Episode; ratio: CoverRatio }> id="Qiqi04Cover-3x4" component={Qiqi04Cover} width={1080} height={1440} defaultProps={{ episode: dQiqi04, ratio: "3:4" }} />
+      <Still<any, { episode: Qiqi04Episode; ratio: CoverRatio }> id="Qiqi04Cover-9x16" component={Qiqi04Cover} width={1080} height={1920} defaultProps={{ episode: dQiqi04, ratio: "9:16" }} />
+
+      <Composition<any, Qiqi05Props>
+        id="Qiqi05-9x16"
+        component={Qiqi05CityPopDuel}
+        width={1080}
+        height={1920}
+        fps={24}
+        durationInFrames={computeQiqi05Timeline(dQiqi05, 24).totalFrames}
+        defaultProps={{ episode: dQiqi05 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dQiqi05;
+          return { fps: 24, durationInFrames: computeQiqi05Timeline(ep, 24).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      <Still<any, { episode: Qiqi05Episode; ratio: CoverRatio }> id="Qiqi05Cover-3x4" component={Qiqi05Cover} width={1080} height={1440} defaultProps={{ episode: dQiqi05, ratio: "3:4" }} />
+      <Still<any, { episode: Qiqi05Episode; ratio: CoverRatio }> id="Qiqi05Cover-9x16" component={Qiqi05Cover} width={1080} height={1920} defaultProps={{ episode: dQiqi05, ratio: "9:16" }} />
     </>
   );
 };

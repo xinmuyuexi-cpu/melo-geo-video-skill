@@ -1,13 +1,94 @@
 {
   "version": "1.0",
   "description": "账号一致性档案库（默认清空不硬塞预设）。使用时直接选已建好的真实账号，或一键新增账号；支持把任何想长期保持一致的元素（出镜人/IP角色、声线、场景环境、画风形态、定制封面审美、片头口头禅、BGM 曲风等）绑定到该账号下，锁定后每期自动沿用，除非用户明确提出修改。",
-  "accounts": [],
+  "accounts": [
+    {
+      "id": "xhs-qiqi",
+      "name": "七七（小红书）",
+      "xhsId": "11562908705",
+      "egoProfileId": "Profile 3",
+      "isOfficialBrandAccount": false,
+      "region": "cn",
+      "platforms": ["小红书"],
+      "lockedElements": {
+        "visualStyleId": "",
+        "preferredStyleIds": [
+          "earphone-ab-duel",
+          "h3-split-pop",
+          "authority-depth-talk",
+          "showcase-mobile-guide",
+          "score-ab-lab"
+        ],
+        "defaultAspect": "9:16",
+        "characterOrHost": {
+          "assetRef": "host15_homeEarphoneGirl",
+          "aliases": ["15号人物", "七七", "15号居家女生"],
+          "description": "25岁自然光居家年轻中国女生AI音乐博主（米灰色针织开衫、无线领夹麦、暖光卧室背景；含不戴耳机口播态与戴奶油白监听大耳机试听态，支持用图生图 edit 换穿搭/换场景保持同一张脸）",
+          "keyframeLocalFile": "h3/orig-09a/presenter_no_hp.jpg",
+          "keyframeRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/13-f8e1c673-619e-4c13-bc71-540eb6c40ac4.png",
+          "headphoneKeyframeLocalFile": "h3/orig-09a/presenter_with_hp.jpg",
+          "headphoneKeyframeRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/12-b0913f2b-781a-446e-8145-6e2fccde026a.png",
+          "cutoutLocalFile": "h3/orig-09a/presenter_no_hp_cutout.png",
+          "headphoneCutoutLocalFile": "h3/orig-09a/presenter_with_hp_cutout.png",
+          "avatarNaturalFile": "h3/orig-09a/avatar_1x1_natural.jpg",
+          "avatarHeadphoneFile": "h3/orig-09a/avatar_1x1_headphone.jpg"
+        },
+        "voice": {
+          "description": "清脆温柔松弛的25岁年轻中国女生近讲干声（像跟朋友聊天）",
+          "ttsSpeaker": "multi_female_vv_v3_uranus_bigtts",
+          "voiceRefLocalFile": "h3/orig-09a/voice_ref.mp3",
+          "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/83bdcf2f-02d1-48a1-bdce-ced5dc3a5062.mp3"
+        },
+        "sceneOrSetting": "默认居家暖光卧室书桌自然光实拍感（也可按选题做图生图微调换穿搭或书房/咖啡馆场景，保持同一张脸）",
+        "coverStyle": {
+          "aestheticDirection": "native-clean 小红书 3:4 原生生活杂志风（自然光真人主体 + 简洁双行活人话主标题 + 极简对比元素）",
+          "customPreferences": "零元数据废话胶囊、零价格促销红标、零站外引流词、默认输出 3:4 封面优先",
+          "complianceGuard": "严格遵守小红书防限流底线与笔记含AI合成内容声明"
+        },
+        "musicOrBgmVibe": "盲听对决类优先 100% 真实对比曲原声；科普/分屏类用克制轻快纯器乐铺底 + MELO 真歌高光",
+        "customLocks": [
+          "七七人设口吻：热爱研究AI的亲和真实博主，不吹牛、不硬广、爱把评判权交给评论区",
+          "发布到小红书 Profile 3 时自动勾选「笔记含AI合成内容」，优先尝试「智能生成章节」（无法生成则直接略过不手添）"
+        ]
+      },
+      "notes": "2026-12-22 用户指定将 15 号人物（七七）全部视频统一发往该小红书号（Profile 3，仅操作小红书端，快手端只读勿碰）"
+    }
+  ],
   "_reusableStarterAssets": {
     "note": "如团队想直接复用本仓库已跑通的真人/官方资产，新建账号时可一键引用，无需重新生图或克隆声线。",
     "demoFemalePresenter": {
       "presenterLocalFile": "h3/h3-split-suno61/presenter_keyframe.jpg",
       "presenterCutoutFile": "h3/h3-split-suno61/presenter_cutout.png",
       "voiceRefLocalFile": "h3/h3-split-suno61/voice_ref.mp3"
+    },
+    "host13_authorityMale": {
+      "aliases": ["13号人物", "13号男生", "陈序", "13号西装男生", "13号版权顾问男生"],
+      "description": "32岁知性沉稳中国男性音乐版权顾问/独立制作人（深藏青修身西装+浅灰蓝衬衫、短发利落、深墨绿垂坠丝绒书房与暖木桌面笔记本/监听耳机背景；支持直接复用原定妆照与声线做同景口播，也支持基于原图做 nano-banana-2.1 图生图 edit 换场景/换穿搭保持同一张脸）",
+      "defaultAspect": "9:16",
+      "sourceStyleId": "authority-depth-talk",
+      "presenterGender": "male",
+      "presenterLocalFile": "h3/orig-09a-authority-talk/presenter_keyframe.jpg",
+      "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/1-dabf0ad3-de66-455c-9ec3-16ed7375a3d1.png",
+      "presenterCutoutFile": "h3/orig-09a-authority-talk/presenter_cutout.png",
+      "voiceSpeaker": "multi_male_taocheng_v3_uranus_bigtts",
+      "voiceSpeed": 1.08,
+      "voiceRefLocalFile": "h3/orig-09a-authority-talk/voice_ref.mp3",
+      "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/2687cd0a-6738-48b5-87b6-3d0e740994d2.mp3"
+    },
+    "host15_homeEarphoneGirl": {
+      "aliases": ["15号人物", "15号女生", "15号居家女生", "戴白耳机居家女生"],
+      "description": "25岁自然光居家年轻中国女生音乐博主（米灰色针织开衫、无线领夹麦、暖光卧室衣柜与床头灯背景；含不戴耳机口播态与同人同景戴奶油白色监听大耳机试听态，也支持用原图做 nano-banana-2.1 图生图 edit 换场景/换穿搭保持同一张脸）",
+      "defaultAspect": "9:16",
+      "sourceStyleId": "earphone-ab-duel",
+      "presenterNoHpLocalFile": "h3/orig-09a/presenter_no_hp.jpg",
+      "presenterNoHpRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/13-f8e1c673-619e-4c13-bc71-540eb6c40ac4.png",
+      "presenterNoHpCutoutFile": "h3/orig-09a/presenter_no_hp_cutout.png",
+      "presenterWithHpLocalFile": "h3/orig-09a/presenter_with_hp.jpg",
+      "presenterWithHpRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261221/12-b0913f2b-781a-446e-8145-6e2fccde026a.png",
+      "presenterWithHpCutoutFile": "h3/orig-09a/presenter_with_hp_cutout.png",
+      "voiceSpeaker": "multi_female_vv_v3_uranus_bigtts",
+      "voiceRefLocalFile": "h3/orig-09a/voice_ref.mp3",
+      "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_audios/20261221/83bdcf2f-02d1-48a1-bdce-ced5dc3a5062.mp3"
     },
     "officialSiameseCat": {
       "onlyForOfficialAccount": true,

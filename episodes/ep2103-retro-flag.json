@@ -1,0 +1,128 @@
+{
+  "id": "ep2103-retro-flag",
+  "format": "retro-arcade",
+  "fps": 24,
+  "speaker": "multi_female_vv_v3_uranus_bigtts",
+  "speed": 1.08,
+  "instructions": [
+    "像B站高人气冷幽默吐槽女up主讲段子，语调俏皮有反差、节奏轻快带笑意，关键反转处语气干净利落"
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "十二月下旬了，来看看你 2026 年初立下的 Flag，还剩几根站着？",
+      "ttsText": "十二月下旬了，来看看你二零二六年初立下的Flag，还剩几根站着？",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2103-retro-flag/c01_2a6131800f.mp3",
+      "durationSec": 5.064,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 122,
+      "totalFrames": 127
+    },
+    {
+      "id": "c02",
+      "text": "第一根：每天十一点前睡——结果刷手机刷到凌晨两点，血条直接清零。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2103-retro-flag/c02_1ee12efa7c.mp3",
+      "durationSec": 6.24,
+      "startSec": 5.284,
+      "startFrame": 127,
+      "speakingFrames": 150,
+      "totalFrames": 155
+    },
+    {
+      "id": "c03",
+      "text": "第二根：办卡健身瘦十斤——健身房老板都以为你搬家了，卡在抽屉里吃灰。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2103-retro-flag/c03_4a66dbd26d.mp3",
+      "durationSec": 6.456,
+      "startSec": 11.744,
+      "startFrame": 282,
+      "speakingFrames": 155,
+      "totalFrames": 160
+    },
+    {
+      "id": "c04",
+      "text": "第三根：学会一门乐器写首歌——买回来的吉他，成功晋升为年度晾衣架。",
+      "padSec": 0.28,
+      "audioFile": "voice/ep2103-retro-flag/c04_1e07c316f0.mp3",
+      "durationSec": 5.88,
+      "startSec": 18.42,
+      "startFrame": 442,
+      "speakingFrames": 141,
+      "totalFrames": 148
+    },
+    {
+      "id": "c05",
+      "text": "等等，前两根救不回来了，但「亲手写一首歌」这个 Flag，跨年前三分钟就能翻盘！",
+      "padSec": 0.24,
+      "audioFile": "voice/ep2103-retro-flag/c05_1d2a21f110.mp3",
+      "durationSec": 7.488,
+      "startSec": 24.58,
+      "startFrame": 590,
+      "speakingFrames": 180,
+      "totalFrames": 185
+    },
+    {
+      "id": "c06",
+      "text": "打开 MELO 音乐，零乐理也不用碰复杂参数，直接把今年存的相册照片或年终碎碎念丢进去。",
+      "ttsText": "打开麦乐音乐，零乐理也不用碰复杂参数，直接把今年存的相册照片或年终碎碎念丢进去。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2103-retro-flag/c06_266cae246e.mp3",
+      "durationSec": 7.488,
+      "startSec": 32.308,
+      "startFrame": 775,
+      "speakingFrames": 180,
+      "totalFrames": 185
+    },
+    {
+      "id": "c07",
+      "text": "不管是吐槽加班的摇滚、写给老友的木吉他民谣，还是方言说唱，几句话就能调出完整编曲。",
+      "padSec": 0.24,
+      "audioFile": "voice/ep2103-retro-flag/c07_b2392c33ab.mp3",
+      "durationSec": 7.872,
+      "startSec": 40.016,
+      "startFrame": 960,
+      "speakingFrames": 189,
+      "totalFrames": 195
+    },
+    {
+      "id": "c08",
+      "text": "不信？切掉像素游戏机音效，听一耳朵 MELO 真实生成的温暖原声！",
+      "ttsText": "不信？切掉像素游戏机音效，听一耳朵麦乐真实生成的温暖原声！",
+      "padSec": 5.4,
+      "audioFile": "voice/ep2103-retro-flag/c08_208d62e267.mp3",
+      "durationSec": 5.448,
+      "startSec": 48.128,
+      "startFrame": 1155,
+      "speakingFrames": 131,
+      "totalFrames": 260
+    },
+    {
+      "id": "c09",
+      "text": "配个年度 Vlog 发朋友圈或短视频，既有氛围感又自带完整商用授权不担心静音。",
+      "padSec": 0.22,
+      "audioFile": "voice/ep2103-retro-flag/c09_92f81b1abe.mp3",
+      "durationSec": 6.456,
+      "startSec": 58.976,
+      "startFrame": 1415,
+      "speakingFrames": 155,
+      "totalFrames": 160
+    },
+    {
+      "id": "c10",
+      "text": "每天零点自动重置免费积分，现在搜 MELO 音乐，把 2026 的遗憾写成你的跨年主题曲！",
+      "ttsText": "每天零点自动重置免费积分，现在搜麦乐音乐，把二零二六的遗憾写成你的跨年主题曲！",
+      "padSec": 0.55,
+      "audioFile": "voice/ep2103-retro-flag/c10_654facf827.mp3",
+      "durationSec": 7.248,
+      "startSec": 65.652,
+      "startFrame": 1575,
+      "speakingFrames": 174,
+      "totalFrames": 187
+    }
+  ],
+  "totalDurationSec": 73.45,
+  "totalFrames": 1762
+}
