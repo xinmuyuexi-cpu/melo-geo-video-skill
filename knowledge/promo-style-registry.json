@@ -80,6 +80,31 @@
         "抖音/小红书/视频号/B站/YouTube 官方主号横竖屏同步置顶宣传",
         "活动主宣、商务宣讲、应用商店/合作方展示短片"
       ]
+    },
+    {
+      "id": "warm-story-film",
+      "legacyId": "official-mixed-anim",
+      "name": "04 · 暖金手绘情感微电影 × 真手机实录 × 真歌催泪高潮（原生 9:16 竖屏 · 50秒 · 周一官号专栏）",
+      "category": "暖金手绘治愈微电影 × 真实手机交互 × 原声情感大片",
+      "aspect": "9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": true,
+      "seriesUniverse": "knowledge/warm-story-universe.json（《我们家的歌｜把你的生活写成歌》10 集连续剧宇宙 + 飞书 7 表企划总账 + 现成 14 组正侧面人物图库）",
+      "inspiredBy": "MELO 官号首集标杆成片《后座｜MELO音乐·50秒.mp4》（已通过 2026-12-24 全自动压测：Nano Banana 2.1 直传本地正侧面 PNG 锁定人设 + 免费内部 H3 对口型与手绘动态 + 同相位树干擦镜跨时空变老转场，彻底替代手工去豆包抽视频）",
+      "referenceRoute": "100% 全自动零豆包管线：读取 knowledge/warm-story-universe.json 与飞书故事表（NftZsAMcdhK2uQtSV7Wcfi23nrh）→ scripts/generate-warm-story-clips.ts 自动将本地现成人物正侧面 PNG 以 base64 data URI 直传 Nano Banana 2.1 (capability: edit) 生成全套暖金水彩手绘场景首帧（跨时空变老镜头用前帧链式 edit 像素级锁定构图）→ Seed-TTS 3.0 生成多角色纯干声参考 → 免费内部 MiniMax H3 (h3-normal, costPerSec: 0) 批量排队生成手绘动态镜头与 <d>中文对口型</d> → FFmpeg 同相位跨时空转场合成 → ego-browser 在 h.51melo.com 现场按故事真写本集歌曲并 414×828 净屏实采真实手机端交互 → Remotion/Node 合成 50 秒 1080×1920@30fps 成片与标准黑底单标片尾。",
+      "styleGrammar": "「50 秒四幕黄金情感弧光」：① 00–13s 暖金夕阳日常场景 + 一句孩童/亲人发问 + 一个日常旧物（旧照片/蛋糕/门框/老面碗）立住『千言万语写不进一封信』的情感痛点；② 14–33s 窗外大屏/自然生活转折引入 MELO音乐，切入 100% 真实 h.51melo.com 移动端网页实录 + 手绘人物手指分层点击动画（从空框输入故事 → 选方案 → 确认生成 → 搜作品点播，严禁出现账号隐私或下载安装页，不承诺『一分钟内』）；③ 33–46s 副歌催泪高潮 + 标志性跨时空/回忆同相位视觉魔术（如树干掠过瞬间黑发变白发、门框身高线叠化）+ 一家人团聚温暖落点，100% 释放本集现场生成的 MELO 真实原声副歌；④ 46.5–50s 先让最后一句歌词彻底收住，切 3.5 秒纯黑底单标落版（只出现一次连排无空格『MELO音乐』+ 下一行『把你的生活·翻译成音乐』+ 温柔品牌女声尾音）。",
+      "referenceExampleOnly": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜定稿与制作复盘/后座｜MELO音乐·定稿50秒.mp4（标杆定稿，每集必须按新故事原创分镜与专属本集真歌，严禁套壳复用！）",
+      "reusablePrimitives": [
+        "knowledge/warm-story-universe.json（14 组现成正侧面人物 PNG 库索引 + 飞书 7 表企划总账 + 第 06–10 集剧本路径 + 片尾黑白单标资产）",
+        "scripts/generate-warm-story-clips.ts（本地人物 PNG 直传 Nano Banana 2.1 edit + Seed-TTS 3.0 多角色干声 + 免费内部 H3 批量排队与断点续查 + FFmpeg 同相位跨时空转场）",
+        "ego-browser（Profile 1 414×828 移动视口实采真实 h.51melo.com 写歌与播放全流程）+ 标准黑白单标片尾资产（MELO音乐-白标透明底.png / 片尾定格.png）"
+      ],
+      "bgmPolicy": "前中段取材自本集 MELO 现场真生成歌曲的前奏/纯伴奏铺底（配合触屏、写字、翻纸、秋风等细腻环境拟音，对白/歌曲/拟音独立分轨防抢词）；33s 高潮段 100% 释放本集真实 MELO 原声副歌；46.5s 歌词唱完留白后再进温柔品牌女声尾音，全片综合响度统一 -15.5 LUFS",
+      "bestUseCases": [
+        "每周一 21:00 MELO 抖音官方号 & 小红书官方号《我们家的歌｜把你的生活写成歌》连续剧专栏",
+        "毕业季、结婚纪念日、父亲退休、异地恋、宠物陪伴等强共情节点品牌情感微电影",
+        "无需手工去豆包抽视频，一句话或指定飞书集次即可全自动续拍的官号常青树赛道"
+      ]
     }
   ]
 }

@@ -13,6 +13,7 @@ studio/public/art/
 studio/public/real_ui/
 studio/public/cinema/
 studio/public/surreal/
+studio/public/warm-story/
 *.log
 .DS_Store
 studio/out/

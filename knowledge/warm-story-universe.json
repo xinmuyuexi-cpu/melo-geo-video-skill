@@ -1,0 +1,151 @@
+{
+  "seriesName": "我们家的歌｜把你的生活写成歌",
+  "ownerSkill": "melo-video-promo",
+  "styleId": "warm-story-film",
+  "publishCadence": "每周一 21:00（MELO 音乐抖音官方号 + 小红书官方号专栏主推）",
+  "feishuPlanningSheet": {
+    "url": "https://miaoboai.feishu.cn/sheets/NftZsAMcdhK2uQtSV7Wcfi23nrh",
+    "spreadsheetToken": "NftZsAMcdhK2uQtSV7Wcfi23nrh",
+    "sheets": {
+      "overview": "分集总览",
+      "storyboard": "分镜脚本",
+      "characters": "人物档案",
+      "songPrompts": "写歌素材",
+      "fileIndex": "文件索引",
+      "legacyDoubaoPrompts": "豆包视频提示词",
+      "continuousActions": "10秒连续动作"
+    }
+  },
+  "archiveRoot": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌",
+  "brandOutroAssets": {
+    "whiteLogoTransparent": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/工程/brand/MELO音乐-白标透明底.png",
+    "outroStillStandard": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜片尾字标校正版/片尾定格.png",
+    "spec": "片尾 3.5 秒纯黑底，只出现一次「MELO音乐」（连排、同高、无空格），下一行固定「把你的生活·翻译成音乐」；先让歌词最后一字收住，品牌温柔女声口播再进。"
+  },
+  "characterLibraries": {
+    "coreFamilyDir": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧",
+    "extendedFamilyDir": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面",
+    "reuseRule": "制作第 06–10 集或新番外时，凡本库已有角色（外公/小满/外孙女/小儿子/新娘/面馆老板/班主任/班长/同学）必须直接传入现有全身+面部正侧面 PNG 给 Nano Banana 2.1 (capability: edit) 锁定长相与服装，严禁从零重画导致换脸！仅新增未建档角色（如第 10 集老狗）时才新绘定妆并补入本库。",
+    "characters": [
+      {
+        "code": "01",
+        "name": "外公·现在",
+        "signature": "银白短发、温和笑纹、深苔绿色粗针织开衫 + 米白衬衫",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/01_外公·现在_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/01_外公·现在_侧面朝右.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/01_外公·现在_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/01_外公·现在_侧面朝右.png"
+      },
+      {
+        "code": "02",
+        "name": "外孙女·现在",
+        "signature": "齐刘海短发、黄色小发夹、暖红毛衣 + 粉色/小书包",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/02_外孙女·现在_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/02_外孙女·现在_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/02_外孙女·现在_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/02_外孙女·现在_侧面朝左.png"
+      },
+      {
+        "code": "03",
+        "name": "妈妈（小满）·现在",
+        "signature": "温婉深棕长发、温暖姜黄/米白针织毛衣",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/03_妈妈·现在_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/03_妈妈·现在_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/03_妈妈·现在_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/03_妈妈·现在_侧面朝左.png"
+      },
+      {
+        "code": "04",
+        "name": "外公·年轻时",
+        "signature": "黑发青年父亲、同款深苔绿开衫与米白衬衫",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/04_外公·年轻时_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/04_外公·年轻时_侧面朝右.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/04_外公·年轻时_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/04_外公·年轻时_侧面朝右.png"
+      },
+      {
+        "code": "05",
+        "name": "妈妈（小满）·小时候",
+        "signature": "扎红头绳双马尾、姜黄毛衣与红色小书包",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/05_妈妈·小时候_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/01_全身单人图/05_妈妈·小时候_侧面朝右.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/05_妈妈·小时候_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/后座｜人物正侧面与动画首帧/02_面部单人图/05_妈妈·小时候_侧面朝右.png"
+      },
+      {
+        "code": "P04_pre",
+        "name": "小儿子·婚前",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P04_小儿子·婚前_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P04_小儿子·婚前_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P04_小儿子·婚前_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P04_小儿子·婚前_侧面朝左.png"
+      },
+      {
+        "code": "P04_groom",
+        "name": "小儿子·新郎",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P04_小儿子·新郎_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P04_小儿子·新郎_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P04_小儿子·新郎_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P04_小儿子·新郎_侧面朝左.png"
+      },
+      {
+        "code": "P05_pre",
+        "name": "女友/妻子·婚前",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P05_女友·婚前_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P05_女友·婚前_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P05_女友·婚前_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P05_女友·婚前_侧面朝左.png"
+      },
+      {
+        "code": "P05_bride",
+        "name": "新娘·婚礼",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P05_新娘·婚礼_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P05_新娘·婚礼_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P05_新娘·婚礼_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P05_新娘·婚礼_侧面朝左.png"
+      },
+      {
+        "code": "P06",
+        "name": "面馆老板",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P06_面馆老板_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P06_面馆老板_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P06_面馆老板_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P06_面馆老板_侧面朝左.png"
+      },
+      {
+        "code": "P07",
+        "name": "毕业班班长",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P07_毕业班班长_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P07_毕业班班长_侧面朝右.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P07_毕业班班长_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P07_毕业班班长_侧面朝右.png"
+      },
+      {
+        "code": "P08",
+        "name": "班主任",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P08_班主任_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/P08_班主任_侧面朝左.png",
+        "faceFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P08_班主任_正面.png",
+        "faceSide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/02_面部单人图/P08_班主任_侧面朝左.png"
+      },
+      {
+        "code": "G01",
+        "name": "同学甲 / 同学乙",
+        "fullBodyFront": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/G01_同学甲_正面.png",
+        "fullBodySide": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜新增人物正侧面/01_全身单人图/G01_同学乙_正面.png"
+      }
+    ]
+  },
+  "episodes": [
+    { "ep": "01", "title": "后座", "theme": "父女与外孙女跨时空单车传承", "status": "published-ready", "cast": ["01", "02", "03", "04", "05"] },
+    { "ep": "02", "title": "小满小朋友", "theme": "妈妈生日奶油花", "status": "completed", "cast": ["01", "02", "03", "05"] },
+    { "ep": "03", "title": "不许踮脚", "theme": "儿子婚礼门框身高线", "status": "scheduled-2026-12-28", "cast": ["01", "P04_groom", "P05_bride"] },
+    { "ep": "04", "title": "数到一", "theme": "除夕全家福等外公坐稳", "status": "completed", "cast": ["01", "02", "03", "P04_groom", "P05_bride"] },
+    { "ep": "05", "title": "先松手", "theme": "女儿入园前哄妈妈松手", "status": "completed", "cast": ["02", "03"] },
+    { "ep": "06", "title": "老地方", "theme": "结婚纪念日回到初次约会面馆", "status": "planned", "cast": ["P04_pre", "P05_pre", "P06"], "scriptPath": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜系列构思/第05至10集故事稿/第06集｜老地方.md" },
+    { "ep": "07", "title": "再拖一分钟", "theme": "毕业季全班请求老师拖堂点名", "status": "planned", "cast": ["P07", "P08", "G01"], "scriptPath": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜系列构思/第05至10集故事稿/第07集｜再拖一分钟.md" },
+    { "ep": "08", "title": "明天不用早起", "theme": "父亲退休第一天五点起床女儿陪伴", "status": "planned", "cast": ["01", "03"], "scriptPath": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜系列构思/第05至10集故事稿/第08集｜明天不用早起.md" },
+    { "ep": "09", "title": "到了说一声", "theme": "异地恋车站重逢带着两只大箱子", "status": "planned", "cast": ["P04_pre", "P05_pre"], "scriptPath": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜系列构思/第05至10集故事稿/第09集｜到了说一声.md" },
+    { "ep": "10", "title": "门口那双拖鞋", "theme": "陪伴多年的老狗走慢了小满把拖鞋放到窝边", "status": "planned", "cast": ["03", "NEW:老狗"], "scriptPath": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/我们家的歌｜系列构思/第05至10集故事稿/第10集｜门口那双拖鞋.md" }
+  ]
+}

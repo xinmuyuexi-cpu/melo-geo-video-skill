@@ -1,6 +1,6 @@
 ---
 name: melo-video-promo
-description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（三大官方大片赛道：01 史诗概念视觉 MV / 02 猫眼超现实复古微电影 / 03 官网 3D 动效产品发布片横竖双屏同出 + 内置全平台零插件免登录参考片下载与风格解构进化 + 严禁套壳换字 + 真歌零造假 + 共享台账联动）。适用于 MELO 官网宣传片、版本/功能 Launch 发布片、节气与节点大片、官方主号置顶宣传片，以及丢入外部优秀宣传片链接自动下载解构并沉淀新赛道。
+description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（四大官方大片赛道：01 史诗概念视觉 MV / 02 猫眼超现实复古微电影 / 03 官网 3D 动效产品发布片横竖双屏同出 / 04 暖金手绘情感微电影《我们家的歌》周一官号全自动专栏 + 内置全平台零插件免登录参考片下载与风格解构进化 + 严禁套壳换字 + 真歌零造假 + 共享台账联动）。适用于 MELO 官网宣传片、版本/功能 Launch 发布片、每周一《我们家的歌》情感动画片、节气与节点大片、官方主号置顶宣传片，以及丢入外部优秀宣传片链接自动下载解构并沉淀新赛道。
 ---
 
 # MELO 音乐官方品牌宣传片工厂 Skill（`melo-video-promo`）
@@ -15,28 +15,32 @@ description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（三�
 ## 核心资产与共用底座（仓库内自包含）
 
 - **官方宣传片风格语法库**：`$HOME/melo-geo-video-skill/knowledge/promo-style-registry.json`
+- **《我们家的歌》系列角色宇宙与飞书故事总表**：`$HOME/melo-geo-video-skill/knowledge/warm-story-universe.json`（已登记 14 组现成正侧面人物 PNG 图库 + 飞书 7 表企划总账 `NftZsAMcdhK2uQtSV7Wcfi23nrh` + 第 06–10 集剧本）
 - **MELO 产品事实唯一真值源**：`$HOME/melo-geo-video-skill/knowledge/melo-truth.json`
 - **MELO 真实成品曲库 & 定制纯器乐缓存**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`
 - **双端共享生产与发布台账**：`$HOME/melo-geo-video-skill/knowledge/production-ledger.json`（交付后自动回写并标注 `category: "official-promo"`）
-- **通用 HTML5 3D 宣传片渲染引擎（Chrome Headless CDP + FFmpeg）**：`$HOME/melo-geo-video-skill/scripts/render-html-promo.py`
+- **通用 HTML5 3D 宣传片渲染引擎（03 赛道）**：`$HOME/melo-geo-video-skill/scripts/render-html-promo.py`
+- **暖金手绘情感微电影全自动引擎（04 赛道，零手工豆包）**：`$HOME/melo-geo-video-skill/scripts/generate-warm-story-clips.ts`
 - **全平台零插件免登录参考片下载引擎**：`$HOME/melo-geo-video-skill/scripts/download-ref.py`（快捷命令 `dl-video`，详见 `tool-video-download`）
 - **外部爆款视频解构与 3 方案择优协议**：`$HOME/melo-geo-video-skill/.agents/skills/melo-geo-video/references/video-deconstruct-protocol.md`
 - **真实官方产品入口（严禁凭空手绘假 UI）**：`https://51melo.com/`、`https://h.51melo.com/`
 
 ---
 
-## 一、三大官方宣传片赛道（读取 `knowledge/promo-style-registry.json`）
+## 一、四大官方宣传片赛道（读取 `knowledge/promo-style-registry.json`）
 
 | 编号 | 赛道 ID | 风格定位与画幅 | 适用场景 | 渲染管线 |
 |---|---|---|---|---|
 | **01** | `epic-mv` | 史诗概念视觉 MV × 纯音乐奇观流（原生 `16:9` 宽银幕，0 口播） | 音质/大编制编曲肌肉秀、发布会大屏、B站/YouTube 破圈置顶 | Nano Banana 2.1 + 免费 MiniMax H3 + Remotion + MELO 真曲 |
 | **02** | `surreal-film` | 猫眼视角 × 超现实复古氛围微电影（原生 `3:4` / `9:16` 竖屏，0 台词声场破壁） | 岁末/节日/节气情感节点大片、小红书高奢品牌心智破圈 | Nano Banana edit 连续帧 + 免费 MiniMax H3 + Remotion + 动态声场 |
 | **03** | `kinetic-launch` | 官网 3D 动效产品发布片（**`16:9` & `9:16` 双画幅同步原生出片**，含 `kinetic` 高燃 3D 版 / `polished` 高级克制版双档位） | 新功能/版本 Launch、官网首屏宣传片、活动主宣、官号横竖置顶 | 单页 HTML5/CSS3 3D 舞台 + `scripts/render-html-promo.py`（本机 Chrome + `ffmpeg`）+ 节拍卡点旁白 |
+| **04** | `warm-story-film` | 暖金手绘情感微电影 × 真手机实录 × 真歌催泪高潮（原生 `9:16` 竖屏 · 50 秒，**彻底替代手工去豆包**） | **每周一 21:00 官号专栏《我们家的歌》**、节日/家庭/校园/爱情情感故事大片 | 沿用现有 14 组人物正侧面 PNG → `Nano Banana 2.1 edit` + `Seed-TTS 3.0` + 免费 `MiniMax H3` 对口型/手绘动画 + 同相位转场 + `ego-browser` 真实手机写歌实录 |
 
 > **如何调用**：
 > - 直接指定赛道：`/melo-video-promo 01 做一个赛博敦煌主题的交响概念 MV`
 > - 指定 `03` 档位与画幅：`/melo-video-promo 03 高燃版，重点讲 MELO 12 分轨无损和清晰商用版权，横竖屏都要`
-> - 丢参考片链接做新宣传片或沉淀 `04+` 新赛道：`/melo-video-promo 参考这条视频做一个 MELO 宣传片 <抖音/小红书/B站/YouTube 链接>`
+> - 续拍每周一《我们家的歌》：`/melo-video-promo 04 拍第06集《老地方》`（自动读取飞书故事表与现成 P04/P05/P06 人物图全自动出片）
+> - 丢参考片链接做新宣传片或沉淀 `05+` 新赛道：`/melo-video-promo 参考这条视频做一个 MELO 宣传片 <抖音/小红书/B站/YouTube 链接>`
 
 ---
 
@@ -90,7 +94,12 @@ description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（三�
        --out-mp4 "<成片目录>/<标准文件名>_16x9.mp4" \
        --out-poster "<成片目录>/<标准文件名>_16x9.jpg"
      ```
-5. **原生看片听音终检**：交付前必须 `ffprobe` 校验帧率/时长/音画同步，并轻压预览用 `read_file` **原生完整看片听音**，确认声画卡点、文字可读性（每句至少留足约 `0.3s/词`）、无塑料感与品牌落版质感 ≥90 分再交卷！
+5. **04 赛道（`warm-story-film`《我们家的歌》）专属自动化门禁**：
+   - **优先沿用现有 14 组人物正侧面 PNG**：开工前先读 `knowledge/warm-story-universe.json`，凡已有角色（外公/外孙女/小满/小儿子/新娘/面馆老板/班主任/班长/同学）一律在 manifest 中通过 `localRefFiles` 直接传入对应正侧面 PNG 给 `scripts/generate-warm-story-clips.ts`，零重画、全系列脸部与服饰 100% 统一；
+   - **先跑 `--prep-only` 目视核验首帧再排 H3**：必须先目视确认每张首帧的人物朝向、视线、接触关系与跨时空同构图无误（如车头朝左还是朝右），再提交全量免费 `h3-normal` 排队；
+   - **真实手机写歌与黑底单标片尾规范**：中段产品操作用 `ego-browser` 在 `h.51melo.com`（414×828 移动视口）实采真实写歌与播放过程，不暴露账号隐私且不承诺「一分钟内」；片尾固定 3.5 秒纯黑底，等最后一字歌词完全收住后再进品牌女声尾音，画面只出现一次连排无空格 **`MELO音乐`** + 下一行 **`把你的生活·翻译成音乐`**；
+   - **双地归档**：成片同时存档至 `$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/<片名>/`（与 Codex 历史系列对齐）并登记进共享台账 `production-ledger.json`（命名沿用 `<YYYYMMDD>_official_mixed-anim_<主题标题>_9x16.mp4`）。
+6. **原生看片听音终检**：交付前必须 `ffprobe` 校验帧率/时长/音画同步，并轻压预览用 `read_file` **原生完整看片听音**，确认声画卡点、文字可读性（每句至少留足约 `0.3s/词`）、无塑料感与品牌落版质感 ≥90 分再交卷！
 
 ---
 
