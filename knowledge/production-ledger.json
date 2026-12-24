@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24T20:44:56+08:00",
   "rules": {
     "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
     "styleCooldownCount": 2,
@@ -9,11 +9,14 @@
     "publishDailyLimit": "每个平台默认每天可发布或定时排期 1～2 条视频（不绝对限死 1 条）；上传前必先实查平台后台当前已有排期与本台账，若同日已有排期则向用户确认是同日加排第二条、衔接后续日期还是覆盖。"
   },
   "recentStyleIds": [
-    "h3-split-pop",
-    "authority-depth-talk",
-    "showcase-mobile-guide",
-    "score-ab-lab",
-    "earphone-ab-duel"
+    "aesthetic-prompt-atlas",
+    "peephole-surreal-film",
+    "cinematic-concept-mv",
+    "avatar-3d-walkthrough",
+    "studio-tech-review",
+    "insider-vlog-notes",
+    "flash-tool-radar",
+    "h3-split-pop"
   ],
   "deconstructedRefs": [
     {
@@ -92,6 +95,104 @@
       "deconstructedAt": "2026-12-21",
       "precipitatedStyleId": "trailer-to-tutorial",
       "sampleSlug": "orig-17a-trailer-tutorial"
+    },
+    {
+      "fileName": "爱听歌爱唱歌的必备_音质堪比Suno5.5的开源音乐AI！_关键是它能改词改曲，还能改五线谱！_#YuE_#Ai编曲_#ai音乐生成_#sunoai_#skill.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1z558rfD1CMvwtXBrguj0omGB9YjY02Y6/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-24",
+      "precipitatedStyleId": "flash-tool-radar",
+      "sampleSlug": "flash-radar-01"
+    },
+    {
+      "fileName": "Ai辅助的歌曲也能变现了#Ai歌曲二创#Ai歌曲变现#音乐人杨存雨#.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1wm25nDORWvtcmIKv5DsztCTUIelqoyDI/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-24",
+      "precipitatedStyleId": "insider-vlog-notes",
+      "sampleSlug": "orig-18a-insider-vlog"
+    },
+    {
+      "fileName": "在AI时代，做音乐也是一件轻轻松松的事情_#AI音乐_#AIGC_#AI教程_#AI工具_#妙响.mp4",
+      "sourceUri": "https://drive.google.com/file/d/13ze02hhoZSJUc11R_mfwwhPtKosn65QQ/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-24",
+      "precipitatedStyleId": "studio-tech-review",
+      "sampleSlug": "orig-18a-studio-review"
+    },
+    {
+      "fileName": "【保姆级】开源音乐模型YuE2零代码部署教程_实现AI写歌自由！2块钱一小时跑出30首带人声完整歌曲，开源音乐模型YuE2零代码部署教程_AutoDL网址_httpswww.autodl.artapp.mp4",
+      "sourceUri": "https://drive.google.com/file/d/1bCQDYm1b_cKhU-Q3oL_B2LoIPwLsVb4R/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-24",
+      "precipitatedStyleId": "avatar-3d-walkthrough",
+      "sampleSlug": "orig-19a-avatar-walkthrough"
+    },
+    {
+      "fileName": "国产交响金属_#金属乐_#交响金属_#万能配乐_#Ai原创音乐_#高燃BGM_我不但突破人类的物理演奏极限而且我还压榨AI的算力极限_自研四维一体编曲架构原创精品器乐配乐，拒绝流水线量.mp4",
+      "sourceUri": "https://drive.google.com/file/d/11Um5DKnxWyGjRQ-m46Vmzjxo6Or9Yv4I/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-24",
+      "precipitatedStyleId": "cinematic-concept-mv",
+      "sampleSlug": "orig-20a-bronze-titan-mv"
+    },
+    {
+      "fileName": "xhs_6b2cb6a3_猫眼视角超现实复古_720x960.mp4",
+      "sourceUri": "https://xhslink.com/o/1ij9AzKCti1",
+      "deconstructedAt": "2026-12-24",
+      "precipitatedStyleId": "peephole-surreal-film",
+      "sampleSlug": "peephole-year-song-01"
+    },
+    {
+      "fileName": "xiaohongshu_6a55c48c0000000006033cc7_howto手搓skill？AI复刻韦斯安德森电影美学.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6a55c48c0000000006033cc7",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-geo-video",
+      "precipitatedStyleId": "trailer-to-tutorial (inspiredTemplate)",
+      "sampleSlug": "blueprint-only"
+    },
+    {
+      "fileName": "xiaohongshu_6a06c6220000000007021d71_焚诀级别！分享一个几乎没人讲过的AI提示词.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6a06c6220000000007021d71",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-geo-video",
+      "precipitatedStyleId": "score-ab-lab (inspiredTemplate)",
+      "sampleSlug": "blueprint-only"
+    },
+    {
+      "fileName": "xiaohongshu_6b1f8830000000001203c2ee_《清明雨上》意难平的中式美学！.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6b1f8830000000001203c2ee",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-video-promo",
+      "precipitatedStyleId": "epic-mv (subVariant 01-B 东方诗意国风无台词MV)",
+      "sampleSlug": "blueprint-only"
+    },
+    {
+      "fileName": "xiaohongshu_6b221a00000000001b02a4e3_以爱为牢.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6b221a00000000001b02a4e3",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-video-promo",
+      "precipitatedStyleId": "epic-mv (subVariant 01-C 东方奇幻对白概念片·零可灵降维版)",
+      "sampleSlug": "blueprint-only"
+    },
+    {
+      "fileName": "xiaohongshu_6b224915000000002501ec88_老手的做动画邪修终于交出来了.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6b224915000000002501ec88",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-geo-video",
+      "precipitatedStyleId": "split-contrast-softad",
+      "sampleSlug": "blueprint-only"
+    },
+    {
+      "fileName": "xiaohongshu_6b228cd20000000004018775_看似简单，实则确实简单｜搭建孟菲斯理想城.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6b228cd20000000004018775",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-geo-video + melo-video-promo",
+      "precipitatedStyleId": "workbench-screencast (inspiredTemplate) & creator-showreel (孟菲斯视觉片段)",
+      "sampleSlug": "blueprint-only"
+    },
+    {
+      "fileName": "xiaohongshu_6b251d92000000000c00cd3c_下一站，梦境深处.mp4",
+      "sourceUri": "https://www.xiaohongshu.com/explore/6b251d92000000000c00cd3c",
+      "deconstructedAt": "2026-12-24",
+      "targetSkill": "melo-video-promo",
+      "precipitatedStyleId": "creator-showreel",
+      "sampleSlug": "blueprint-only"
     }
   ],
   "videos": [
@@ -684,7 +785,7 @@
       "title": "独立游戏别再翻曲库了丢张画面让MELO直出BGM",
       "styleId": "workbench-screencast",
       "aspect": "16:9",
-      "durationSec": 80.0,
+      "durationSec": 80,
       "usedMeloTrack": "wb_windbell_town",
       "videoPath": "outputs/20261221-wb-workbench-screencast-game-ui-bgm/20261221_wb_workbench-screencast_独立游戏别再翻曲库了丢张画面让MELO直出BGM_16x9.mp4",
       "srtPath": "outputs/20261221-wb-workbench-screencast-game-ui-bgm/20261221_wb_workbench-screencast_独立游戏别再翻曲库了丢张画面让MELO直出BGM_16x9.srt",
@@ -948,7 +1049,7 @@
       "title": "深夜CityPop盲听Suno还是MELO更上头",
       "styleId": "earphone-ab-duel",
       "aspect": "9:16",
-      "durationSec": 43.0,
+      "durationSec": 43,
       "usedMeloTrack": "mayonaka_no_kiss",
       "videoPath": "outputs/20261222-q5-earphone-ab-duel-citypop/20261222_q5_earphone-ab-duel_深夜CityPop盲听Suno还是MELO更上头_9x16.mp4",
       "srtPath": "outputs/20261222-q5-earphone-ab-duel-citypop/20261222_q5_earphone-ab-duel_深夜CityPop盲听Suno还是MELO更上头_9x16.srt",
@@ -1123,7 +1224,7 @@
       "title": "咖啡馆男主电影感版（暖调咖啡金·图文运镜）",
       "styleId": "codex-cafe-mv",
       "aspect": "9:16",
-      "durationSec": 50.0,
+      "durationSec": 50,
       "videoPath": "/Users/ziqing/Antigravity项目/GEO/outputs/melo-cafe-mv-02/MELO-Cafe-MV-v1.mp4",
       "platforms": {
         "douyin": {
@@ -1430,6 +1531,319 @@
           "scheduledAt": "2027-01-04 21:00",
           "account": "MELO音乐",
           "note": "抖音号83282153826（后台显示MELO），《全家福倒数到二，她偏偏不肯数一》。定时已回查，提交后审核中，双封面、五话题、内容由AI生成声明。"
+        }
+      }
+    },
+    {
+      "id": "melo-life-let-go-20261224",
+      "accountTrack": "official",
+      "createdAt": "2026-12-24",
+      "title": "先松手｜入园篇",
+      "note": "50秒有声版。全部剧情镜头使用动态视频，新增宝宝握手、学步、放学奔跑。豆包网页两次均显示每日免费额度。保留官网操作、原声轨和黑白片尾定格。未发布。",
+      "styleId": "official-mixed-anim",
+      "aspect": "9:16",
+      "durationSec": 50,
+      "videoPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/先松手｜入园篇/20261224_official_mixed-anim_先松手_9x16.mp4",
+      "srtPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/先松手｜入园篇/先松手.srt",
+      "platforms": {}
+    },
+    {
+      "id": "flash-radar-01",
+      "createdAt": "2026-12-24",
+      "title": "开源音乐AI跑不动用MELO改词改曲导五线谱",
+      "styleId": "flash-tool-radar",
+      "aspect": "9:16",
+      "durationSec": 43.6,
+      "usedMeloTrack": "street_lantern",
+      "videoPath": "outputs/20261224-01-flash-tool-radar-score-edit/20261224_01_flash-tool-radar_开源音乐AI跑不动用MELO改词改曲导五线谱_9x16.mp4",
+      "srtPath": "outputs/20261224-01-flash-tool-radar-score-edit/20261224_01_flash-tool-radar_开源音乐AI跑不动用MELO改词改曲导五线谱_9x16.srt",
+      "coversDir": "outputs/20261224-01-flash-tool-radar-score-edit/covers",
+      "publishPackPath": "outputs/20261224-01-flash-tool-radar-score-edit/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-18a-insider-vlog",
+      "createdAt": "2026-12-24",
+      "title": "AI写的歌怎么合法上架拿版税",
+      "styleId": "insider-vlog-notes",
+      "aspect": "9:16",
+      "durationSec": 53.6,
+      "usedMeloTrack": "street_lantern",
+      "videoPath": "outputs/20261224-01-insider-vlog-notes-ai-song-royalty/20261224_01_insider-vlog-notes_AI写的歌怎么合法上架拿版税_9x16.mp4",
+      "srtPath": "outputs/20261224-01-insider-vlog-notes-ai-song-royalty/20261224_01_insider-vlog-notes_AI写的歌怎么合法上架拿版税_9x16.srt",
+      "coversDir": "outputs/20261224-01-insider-vlog-notes-ai-song-royalty/covers",
+      "publishPackPath": "outputs/20261224-01-insider-vlog-notes-ai-song-royalty/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-18a-studio-review",
+      "createdAt": "2026-12-24",
+      "title": "不会乐理怎么写自己的歌？用MELO三分钟把下班晚风写成成品",
+      "styleId": "studio-tech-review",
+      "aspect": "16:9",
+      "durationSec": 79.8,
+      "usedMeloTrack": "street_lantern",
+      "videoPath": "outputs/20261224-01-studio-tech-review-melo-night-breeze/20261224_01_studio-tech-review_不会乐理怎么写自己的歌用MELO三分钟把下班晚风写成成品_16x9.mp4",
+      "srtPath": "outputs/20261224-01-studio-tech-review-melo-night-breeze/20261224_01_studio-tech-review_不会乐理怎么写自己的歌用MELO三分钟把下班晚风写成成品_16x9.srt",
+      "coversDir": "outputs/20261224-01-studio-tech-review-melo-night-breeze/covers",
+      "publishPackPath": "outputs/20261224-01-studio-tech-review-melo-night-breeze/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-19a-avatar-walkthrough",
+      "createdAt": "2026-12-24",
+      "title": "开源AI音乐还要租显卡打开MELO一分钟出歌",
+      "styleId": "avatar-3d-walkthrough",
+      "aspect": "16:9",
+      "durationSec": 104.5,
+      "usedMeloTrack": "street_lantern",
+      "videoPath": "outputs/20261224-01-avatar-3d-walkthrough-zero-deploy/20261224_01_avatar-3d-walkthrough_开源AI音乐还要租显卡打开MELO一分钟出歌_16x9.mp4",
+      "srtPath": "outputs/20261224-01-avatar-3d-walkthrough-zero-deploy/20261224_01_avatar-3d-walkthrough_开源AI音乐还要租显卡打开MELO一分钟出歌_16x9.srt",
+      "coversDir": "outputs/20261224-01-avatar-3d-walkthrough-zero-deploy/covers",
+      "publishPackPath": "outputs/20261224-01-avatar-3d-walkthrough-zero-deploy/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "orig-20a-bronze-titan-mv",
+      "createdAt": "2026-12-24",
+      "title": "谁说AI写不出史诗交响金属《十二钟鸣》东方青铜巨神苏醒",
+      "styleId": "cinematic-concept-mv",
+      "aspect": "16:9",
+      "durationSec": 53.8,
+      "usedMeloTrack": "twelve_bells",
+      "videoPath": "outputs/20261224-01-cinematic-concept-mv-bronze-titan/20261224_01_cinematic-concept-mv_十二钟鸣东方交响金属巨神苏醒_16x9.mp4",
+      "srtPath": "outputs/20261224-01-cinematic-concept-mv-bronze-titan/20261224_01_cinematic-concept-mv_十二钟鸣东方交响金属巨神苏醒_16x9.srt",
+      "coversDir": "outputs/20261224-01-cinematic-concept-mv-bronze-titan/covers",
+      "publishPackPath": "outputs/20261224-01-cinematic-concept-mv-bronze-titan/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "死要面子先生",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "channels": {
+          "status": "pending",
+          "account": "风落禾知晚",
+          "scheduledAt": null,
+          "note": ""
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "别问我是谁",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "peephole-year-song-01",
+      "createdAt": "2026-12-24",
+      "title": "平安夜送TA一首专属圣诞歌",
+      "styleId": "peephole-surreal-film",
+      "aspect": "3:4",
+      "durationSec": 19.5,
+      "usedMeloTrack": "domingo",
+      "videoPath": "outputs/20261224-01-peephole-surreal-film-year-song/20261224_01_peephole-surreal-film_平安夜送TA一首专属圣诞歌_3x4.mp4",
+      "srtPath": "outputs/20261224-01-peephole-surreal-film-year-song/20261224_01_peephole-surreal-film_平安夜送TA一首专属圣诞歌_3x4.srt",
+      "coversDir": "outputs/20261224-01-peephole-surreal-film-year-song/covers",
+      "publishPackPath": "outputs/20261224-01-peephole-surreal-film-year-song/geo-publish-pack.md",
+      "platforms": {
+        "douyin": {
+          "status": "published",
+          "account": "MELO音乐",
+          "scheduledAt": "2026-12-24 20:12",
+          "note": "抖音官方号(Profile 11)立即发布成功：3:4高奢圣诞封面 + 5话题(含#MELO音乐/#Suno) + 内容由AI生成声明"
+        },
+        "xiaohongshu": {
+          "status": "published",
+          "account": "MELO音乐",
+          "scheduledAt": "2026-12-24 20:09",
+          "note": "小红书官方号(Profile 2)立即发布成功：19字标题 + 5官方话题 + 笔记含AI合成内容声明"
+        },
+        "bilibili": {
+          "status": "published",
+          "account": "MELO音乐",
+          "scheduledAt": "2026-12-24 20:05",
+          "note": "B站官方号(Profile 10)立即投稿成功：4:3高奢圣诞封面 + 含AI生成内容声明 + 平安夜圣诞标签"
+        },
+        "channels": {
+          "status": "published",
+          "account": "风落禾知晚",
+          "scheduledAt": "2026-12-24 20:27",
+          "note": "用户扫码登录视频号(sphVOjZUW45mYHT)立即发表成功：3:4高奢圣诞封面 + 含AI生成内容标注 + 平安夜圣诞短标题与话题"
+        },
+        "kuaishou": {
+          "status": "skipped",
+          "account": "",
+          "scheduledAt": null,
+          "note": "用户指定不发快手"
+        }
+      },
+      "accountTrack": "official"
+    },
+    {
+      "id": "20261224-01-aesthetic-prompt-atlas",
+      "createdAt": "2026-12-24T20:40:54+08:00",
+      "styleId": "aesthetic-prompt-atlas",
+      "category": "geo-video",
+      "aspect": "3:4",
+      "durationSec": 47.5,
+      "title": "8种电影美学写歌｜MELO 提示词直接抄",
+      "filePath": "/Users/ziqing/melo-geo-video-skill/outputs/20261224-01-aesthetic-prompt-atlas-8种电影美学写歌/20261224_01_aesthetic-prompt-atlas_8种电影美学写歌MELO提示词直接抄_3x4.mp4",
+      "coverPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261224-01-aesthetic-prompt-atlas-8种电影美学写歌/cover_3x4.png",
+      "note": "合集模式首期样片：8种电影美学动态镜头 × 8首100%真实MELO多语种/纯器乐高潮原声 × 底部暖金高亮可抄提示词",
+      "platforms": {
+        "douyin": {
+          "status": "pending"
+        },
+        "xiaohongshu": {
+          "status": "pending"
+        },
+        "bilibili": {
+          "status": "pending"
+        },
+        "wechat_channels": {
+          "status": "pending"
+        },
+        "kuaishou": {
+          "status": "pending"
         }
       }
     }
