@@ -1,23 +1,8 @@
-#!/Users/ziqing/tools/TikTokDownloader/.venv/bin/python
+#!/usr/bin/env python3
 """
-零插件、零主号风险的抖音 / TikTok 参考片自动下载器（双引擎架构）。
-
-- 引擎 1（默认优先 · 零 Cookie 公开分享页）：
-  完全无需登录任何抖音账号、不装任何浏览器插件，0 封号风险。
-  支持任意格式输入：整段抖音 App 分享口令、v.douyin.com 短链、www.douyin.com/video|note/xxx 或纯作品 ID。
-  自动拉取高清无水印视频（.mp4）或图集高清原图。
-- 引擎 2（兜底 · JoeanAmier/TikTokDownloader v5.8）：
-  当引擎 1 未能解析、或传入 --tiktok / --engine=ttd（需在 /Users/ziqing/tools/TikTokDownloader/Volume/settings.json 中配置无登录游客 Cookie）时自动接管。
-
-用法示例:
-  /Users/ziqing/tools/TikTokDownloader/.venv/bin/python \
-    /Users/ziqing/melo-geo-video-skill/scripts/download-douyin.py \
-    "https://v.douyin.com/xxxxxx/"
-
-  /Users/ziqing/tools/TikTokDownloader/.venv/bin/python \
-    /Users/ziqing/melo-geo-video-skill/scripts/download-douyin.py \
-    "7.84 复制打开抖音，看看【某某的作品】... https://v.douyin.com/xxxxxx/" \
-    --out /Users/ziqing/melo-geo-video-skill/outputs/refs
+基于开源 JoeanAmier/TikTokDownloader (DouK-Downloader v5.8) 的零插件抖音/TikTok 参考片下载器。
+- 物理隔离主账号浏览器环境，不装插件、不读取主账号登录态，彻底规避封号风控。
+- 支持输入任意抖音分享口令、v.douyin.com 短链、www.douyin.com/video|note/xxx 或纯作品 ID。
 """
 
 import argparse
@@ -28,7 +13,9 @@ import re
 import sys
 from pathlib import Path
 
-TTD_ROOT = Path("/Users/ziqing/tools/TikTokDownloader")
+HOME = Path.home()
+TTD_ROOT = Path(os.environ.get("TTD_ROOT", str(HOME / "tools" / "TikTokDownloader")))
+DEFAULT_REFS_DIR = str(Path(__file__).resolve().parent.parent / "outputs" / "refs")
 os.chdir(TTD_ROOT)
 sys.path.insert(0, str(TTD_ROOT))
 
@@ -362,8 +349,8 @@ def main():
     parser.add_argument("link", help="抖音分享口令、v.douyin.com 短链、网页链接或作品 ID")
     parser.add_argument(
         "--out",
-        default="/Users/ziqing/melo-geo-video-skill/outputs/refs",
-        help="保存目录（默认 /Users/ziqing/melo-geo-video-skill/outputs/refs）",
+        default=DEFAULT_REFS_DIR,
+        help="保存目录（默认仓库内 outputs/refs）",
     )
     parser.add_argument(
         "--engine",

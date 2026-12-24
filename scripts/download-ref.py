@@ -1,19 +1,8 @@
-#!/Users/ziqing/tools/TikTokDownloader/.venv/bin/python
+#!/usr/bin/env python3
 """
 MELO GEO 全平台零插件、免登录参考片统一下载器。
-支持平台：
-  - 抖音（v.douyin.com / douyin.com / 整段 App 分享口令） -> 零 Cookie 公开分享页引擎 + TikTokDownloader v5.8 兜底
-  - 小红书（xiaohongshu.com / xhslink.com / 分享口令） -> 零 Cookie 公开页解析器（视频 + 图文原图）+ yt-dlp 兜底
-  - B站（bilibili.com / b23.tv） -> yt-dlp + ffmpeg 自动合流 MP4
-  - 快手 / YouTube / TikTok / X(Twitter) / Instagram 等主流站点 -> yt-dlp + ffmpeg
-
-特点：
-  - 零浏览器插件、零主账号 Cookie，物理隔离账号环境，无封号风控隐患。
-  - 支持 --meta-only 模式（仅取标题、简介、标签与时长，用于借选题而不下载视频文件）。
-
-用法示例:
-  /Users/ziqing/tools/TikTokDownloader/.venv/bin/python \
-    /Users/ziqing/melo-geo-video-skill/scripts/download-ref.py "<任意平台链接或分享口令>"
+支持平台：抖音 / 小红书 / B站 / 快手 / YouTube / TikTok / X / Instagram 等。
+自动使用当前用户 $HOME/tools/TikTokDownloader/.venv 环境，跨机器零硬编码路径。
 """
 
 import argparse
@@ -21,14 +10,18 @@ import asyncio
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
+HOME = Path.home()
 SCRIPT_DIR = Path(__file__).resolve().parent
-TTD_VENV_BIN = Path("/Users/ziqing/tools/TikTokDownloader/.venv/bin")
+DEFAULT_REFS_DIR = str(SCRIPT_DIR.parent / "outputs" / "refs")
+TTD_VENV_BIN = Path(os.environ.get("TTD_ROOT", str(HOME / "tools" / "TikTokDownloader"))) / ".venv" / "bin"
 YT_DLP_BIN = TTD_VENV_BIN / "yt-dlp"
-FFMPEG_DIR = "/Users/ziqing/.local/bin"
+FFMPEG_BIN = shutil.which("ffmpeg") or str(HOME / ".local" / "bin" / "ffmpeg")
+FFMPEG_DIR = str(Path(FFMPEG_BIN).parent)
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from curl_cffi.requests import AsyncSession
@@ -366,8 +359,8 @@ def main():
     parser.add_argument("link", help="抖音 / B站 / 小红书 / 快手 / YouTube / TikTok 等平台链接或分享口令")
     parser.add_argument(
         "--out",
-        default="/Users/ziqing/melo-geo-video-skill/outputs/refs",
-        help="输出目录（默认 /Users/ziqing/melo-geo-video-skill/outputs/refs）",
+        default=DEFAULT_REFS_DIR,
+        help="输出目录（默认仓库内 outputs/refs）",
     )
     parser.add_argument(
         "--platform",
