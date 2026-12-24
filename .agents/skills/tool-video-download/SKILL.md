@@ -1,9 +1,9 @@
 ---
-name: video-downloader
+name: tool-video-download
 description: 全平台零插件、免登录无水印视频/图集/元数据下载 Skill（支持抖音、小红书、B站、快手、YouTube、TikTok、X、Instagram）。仅在用户显式调用或明确要求从链接下载视频、拉取原图、提取文案元数据时按需使用，绝不向已登录主账号的浏览器注入下载插件，彻底规避平台插件监测与封号风控。
 ---
 
-# 全平台免登录视频下载 Skill（`video-downloader`）
+# 全平台免登录视频下载 Skill（`tool-video-download`）
 
 > **底层统一脚本**：`$HOME/melo-geo-video-skill/scripts/download-ref.py`（全机快捷命令：`dl-video`）
 > **独立运行环境**：`$HOME/tools/TikTokDownloader/.venv`（独立 Python 3.12 + `TikTokDownloader v5.8` + `yt-dlp` + `ffmpeg`）
@@ -13,7 +13,7 @@ description: 全平台零插件、免登录无水印视频/图集/元数据下�
 
 ## 一、何时使用 / 何时不使用
 
-- **使用**：用户显式唤起 `/video-downloader`（Antigravity）或 `$video-downloader`（Codex），或者明确给出一条/多条平台链接并要求「下载视频」「把原片拉到本地」「提取无水印图集」「拉取视频标题和文案」。
+- **使用**：用户显式唤起 `/tool-video-download`（Antigravity）或 `$tool-video-download`（Codex），或者明确给出一条/多条平台链接并要求「下载视频」「把原片拉到本地」「提取无水印图集」「拉取视频标题和文案」。
 - **不使用**：用户只是粘贴链接讨论选题、并未要求下载本地文件，或明确说明不需要下载（若仅需看标题、简介、话题标签，优先加 `--meta-only` 只抓文字不下视频）。
 
 ---
