@@ -193,6 +193,60 @@
       "targetSkill": "melo-video-promo",
       "precipitatedStyleId": "creator-showreel",
       "sampleSlug": "blueprint-only"
+    },
+    {
+      "refId": "xhs-6a1e26180000000038036dc4",
+      "date": "2026-12-24",
+      "platform": "xiaohongshu",
+      "title": "12种电影美学风格AI提示词，让视频更高级",
+      "url": "https://www.xiaohongshu.com/explore/6a1e26180000000038036dc4",
+      "mappedStyles": [
+        "melo-geo-video:aesthetic-prompt-atlas (anthology)",
+        "melo-video-promo:epic-mv (单美学分支)"
+      ]
+    },
+    {
+      "refId": "xhs-6a0d790c0000000008002cd2",
+      "date": "2026-12-24",
+      "platform": "xiaohongshu",
+      "title": "100个AI电影感提示词｜首尾帧风格运镜",
+      "url": "https://www.xiaohongshu.com/explore/6a0d790c0000000008002cd2",
+      "mappedStyles": [
+        "melo-video-promo:cinema-showcase-reel"
+      ]
+    },
+    {
+      "refId": "xhs-6aa21637000000000b00c654",
+      "date": "2026-12-24",
+      "platform": "xiaohongshu",
+      "title": "一秒坠入90年代港风电影｜附风格提示词",
+      "url": "https://www.xiaohongshu.com/explore/6aa21637000000000b00c654",
+      "mappedStyles": [
+        "melo-geo-video:aesthetic-prompt-atlas (solo 90s港风)",
+        "melo-video-promo:epic-mv (全屏港风微电影分支)"
+      ]
+    },
+    {
+      "refId": "xhs-6b1bcaf5000000001100c553",
+      "date": "2026-12-24",
+      "platform": "xiaohongshu",
+      "title": "45秒×70个参考🎬AI视频的一次生成时代来了",
+      "url": "https://www.xiaohongshu.com/explore/6b1bcaf5000000001100c553",
+      "mappedStyles": [
+        "melo-geo-video:workbench-screencast (冷开场增强)",
+        "melo-geo-video:studio-tech-review (冷开场增强)"
+      ]
+    },
+    {
+      "refId": "xhs-6a06c6220000000007021d71",
+      "date": "2026-12-24",
+      "platform": "xiaohongshu",
+      "title": "焚诀级别！分享一个几乎没人讲过的AI提示词",
+      "url": "https://www.xiaohongshu.com/explore/6a06c6220000000007021d71",
+      "mappedStyles": [
+        "melo-geo-video:contrast-principle-lab",
+        "antiPlasticAestheticBoosters (3D rendered with painterly 2D texture)"
+      ]
     }
   ],
   "videos": [

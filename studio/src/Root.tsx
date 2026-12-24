@@ -85,6 +85,32 @@ import wbGameBgmEp from "../../episodes/wb-game-bgm-cues.json";
 import { WbGameBgmCover, WbGameBgmScreencast, computeWbGameBgmTimeline, type WbGameBgmEpisode, type WbGameBgmProps } from "./episodes/WbGameBgmScreencast";
 import gridVersusEp from "../../episodes/grid-versus-suno-melo.json";
 import { GridVersusSunoMelo, GridVersusSunoMeloCover, computeGridVersusTimeline, type GridVersusEpisode, type GridVersusProps } from "./episodes/GridVersusSunoMelo";
+import orig18aEp from "../../episodes/orig-18a-studio-review.json";
+import { StudioReview18ACover, Orig18AStudioTechReview, computeOrig18Timeline, type Orig18Episode, type Orig18Props } from "./episodes/Orig18AStudioTechReview";
+import flashRadar01Ep from "../../episodes/orig-18a-flash-radar.json";
+import { Orig18ACover as FlashRadar01Cover, Orig18AFlashRadar as FlashRadar01, type Orig18Episode as FlashRadar01Episode, type Orig18Props as FlashRadar01Props } from "./episodes/Orig18AFlashRadar";
+import orig18aInsiderEp from "../../episodes/orig-18a-insider-vlog.json";
+import { Orig18ACover, Orig18AInsiderVlog, computeOrig18ATimeline, type Orig18AEpisode, type Orig18AProps } from "./episodes/Orig18AInsiderVlog";
+import orig19aAvatarEp from "../../episodes/orig19a-manifest.json";
+import { Orig19AAvatarWalkthrough, Orig19ACover, computeOrig19ATimeline, type Orig19AEpisode, type Orig19AProps } from "./episodes/Orig19AAvatarWalkthrough";
+import orig20aBronzeTitanEp from "../../episodes/orig-20a-bronze-titan-mv.json";
+import { Orig20ABronzeTitanMv, Orig20ACover, computeOrig20ATimeline, type Orig20AEpisode, type Orig20AProps } from "./episodes/Orig20ABronzeTitanMv";
+import {
+  DEFAULT_PEEPHOLE_PROPS,
+  PeepholeYearSong,
+  PeepholeYearSongCover,
+  computePeepholeTotalFrames,
+  type PeepholeCoverProps,
+  type PeepholeYearSongProps,
+} from "./episodes/PeepholeYearSong";
+import atlas01Ep from "../../episodes/atlas-01-cinema-8styles.json";
+import {
+  Atlas01CinemaStyles,
+  Atlas01Cover,
+  computeAtlasTotalFrames,
+  type AtlasEpisode,
+  type AtlasProps,
+} from "./episodes/Atlas01CinemaStyles";
 
 import { CoverCard, type CoverProps, type CoverRatio } from "./scenes/CoverCard";
 import { DEFAULT_POP_COVER, PopHumanCover, type PopHumanCoverProps } from "./scenes/PopHumanCover";
@@ -110,8 +136,10 @@ const d05a = orig05aEp as unknown as Orig05AEpisode;
 const d06a = orig06aEp as unknown as Orig06AEpisode;
 const d07a = orig07aEp as unknown as Orig07Episode;
 const dGridVersus = gridVersusEp as unknown as GridVersusEpisode;
+const dStudioReview18A = orig18aEp as unknown as Orig18Episode;
 const d08a = orig08aEp as unknown as Orig08Episode;
 const d09a = orig09aEp as unknown as Orig09Episode;
+const dOrig20A = orig20aBronzeTitanEp as unknown as Orig20AEpisode;
 const d09aScoreLab = orig09aScoreLabEp as unknown as ScoreLabEpisode;
 const dDevlogBgm = devlogBgmEp as unknown as DevlogBgmEpisode;
 const d10aShowcase = orig10aShowcaseEp as unknown as Orig10AShowcaseEpisode;
@@ -130,6 +158,9 @@ const d2104 = ep2104Json as unknown as Ep2104Episode;
 const d2105 = ep2105Json as unknown as Ep2105Episode;
 const d2106 = ep2106Json as unknown as Ep2106Episode;
 const dWbGameBgm = wbGameBgmEp as unknown as WbGameBgmEpisode;
+const dFlashRadar01 = flashRadar01Ep as unknown as FlashRadar01Episode;
+const dOrig18A = orig18aInsiderEp as unknown as Orig18AEpisode;
+const dOrig19A = orig19aAvatarEp as unknown as Orig19AEpisode;
 
 const COVER_DIMS: Array<{ key: string; ratio: CoverRatio; w: number; h: number }> = [
   { key: "16x9", ratio: "16:9", w: 1920, h: 1080 },
@@ -976,6 +1007,187 @@ export const RemotionRoot: React.FC = () => {
       />
       <Still<any, { episode: Qiqi05Episode; ratio: CoverRatio }> id="Qiqi05Cover-3x4" component={Qiqi05Cover} width={1080} height={1440} defaultProps={{ episode: dQiqi05, ratio: "3:4" }} />
       <Still<any, { episode: Qiqi05Episode; ratio: CoverRatio }> id="Qiqi05Cover-9x16" component={Qiqi05Cover} width={1080} height={1920} defaultProps={{ episode: dQiqi05, ratio: "9:16" }} />
+
+      {/* 18A: 9:16 竖屏 · 居家行业内幕自拍口播 × 轻量手记批注 × 真工程实证 */}
+      <Composition<any, Orig18AProps>
+        id="Orig18A-9x16"
+        component={Orig18AInsiderVlog}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={computeOrig18ATimeline(dOrig18A, 30).totalFrames}
+        defaultProps={{ episode: dOrig18A }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dOrig18A;
+          const fps = ep.fps || 30;
+          return { fps, durationInFrames: computeOrig18ATimeline(ep, fps).totalFrames, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Orig18AEpisode; ratio: CoverRatio }>
+          key={`Orig18ACover-${d.key}`}
+          id={`Orig18ACover-${d.key}`}
+          component={Orig18ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: dOrig18A, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* FlashRadar01: 9:16 竖屏 · 极速工具雷达 × 3D翻页微距交互 × 五线谱实听暴击 */}
+      <Composition<any, FlashRadar01Props>
+        id="FlashRadar01-9x16"
+        component={FlashRadar01}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={dFlashRadar01.totalFrames || 1307}
+        defaultProps={{ episode: dFlashRadar01 }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dFlashRadar01;
+          return { fps: ep.fps || 30, durationInFrames: ep.totalFrames || 1307, width: 1080, height: 1920 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`FlashRadar01Cover-${d.key}`}
+          id={`FlashRadar01Cover-${d.key}`}
+          component={FlashRadar01Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 19A: 16:9 横屏 · 3D 风格化虚拟主播双机位 × 3D数据冷开场 × 大指针网页实操 × 黑底双栏真歌频谱 */}
+      <Composition<any, Orig19AProps>
+        id="Orig19A-16x9"
+        component={Orig19AAvatarWalkthrough}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computeOrig19ATimeline(dOrig19A, 30).totalFrames}
+        defaultProps={{ episode: dOrig19A }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dOrig19A;
+          const fps = ep.fps || 30;
+          return { fps, durationInFrames: computeOrig19ATimeline(ep, fps).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { ratio: CoverRatio }>
+          key={`Orig19ACover-${d.key}`}
+          id={`Orig19ACover-${d.key}`}
+          component={Orig19ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 20A: 16:9 横屏 · 史诗概念视觉 MV × 纯音乐奇观流（18号风格 cinematic-concept-mv） */}
+      <Composition<any, Orig20AProps>
+        id="Orig20A-16x9"
+        component={Orig20ABronzeTitanMv}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computeOrig20ATimeline(dOrig20A, 30).totalFrames}
+        defaultProps={{ episode: dOrig20A }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dOrig20A;
+          const fps = ep.fps || 30;
+          return { fps, durationInFrames: computeOrig20ATimeline(ep, fps).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Orig20AEpisode; ratio: CoverRatio }>
+          key={`Orig20ACover-${d.key}`}
+          id={`Orig20ACover-${d.key}`}
+          component={Orig20ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: dOrig20A, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 18A: 16:9 横屏 · 暗调数码书房真人口播 × 电影空镜转场 × 双翼真界面包裹实测 (studio-tech-review) */}
+      <Composition<any, Orig18Props>
+        id="StudioReview18A-16x9"
+        component={Orig18AStudioTechReview}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computeOrig18Timeline(dStudioReview18A).totalFrames}
+        defaultProps={{ episode: dStudioReview18A }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? dStudioReview18A;
+          return { fps: ep.fps || 30, durationInFrames: computeOrig18Timeline(ep).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: Orig18Episode; ratio: CoverRatio }>
+          key={`StudioReview18ACover-${d.key}`}
+          id={`StudioReview18ACover-${d.key}`}
+          component={StudioReview18ACover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: dStudioReview18A, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 19A: 3:4 竖屏 · 猫眼视角 × 超现实复古氛围微电影 (peephole-surreal-film) */}
+      <Composition<any, PeepholeYearSongProps>
+        id="PeepholeYearSong-3x4"
+        component={PeepholeYearSong}
+        width={1080}
+        height={1440}
+        fps={30}
+        durationInFrames={computePeepholeTotalFrames(DEFAULT_PEEPHOLE_PROPS)}
+        defaultProps={DEFAULT_PEEPHOLE_PROPS}
+        calculateMetadata={({ props }) => {
+          const p = { ...DEFAULT_PEEPHOLE_PROPS, ...props };
+          return { fps: 30, durationInFrames: computePeepholeTotalFrames(p), width: 1080, height: 1440 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, PeepholeCoverProps>
+          key={`PeepholeYearSongCover-${d.key}`}
+          id={`PeepholeYearSongCover-${d.key}`}
+          component={PeepholeYearSongCover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{
+            ratio: d.ratio,
+            imageFile: "surreal/orig-19a-peephole/s03_toast.jpg",
+          }}
+        />
+      ))}
+
+      {/* 24A: 3:4 竖屏 · 8 种电影美学 × MELO 写歌提示词图鉴合集 (aesthetic-prompt-atlas) */}
+      <Composition<any, AtlasProps>
+        id="Atlas01CinemaStyles-3x4"
+        component={Atlas01CinemaStyles}
+        width={1080}
+        height={1440}
+        fps={30}
+        durationInFrames={computeAtlasTotalFrames(atlas01Ep as unknown as AtlasEpisode)}
+        defaultProps={{ episode: atlas01Ep as unknown as AtlasEpisode }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? (atlas01Ep as unknown as AtlasEpisode);
+          return { fps: ep.fps || 30, durationInFrames: computeAtlasTotalFrames(ep), width: 1080, height: 1440 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: AtlasEpisode; ratio: CoverRatio }>
+          key={`Atlas01Cover-${d.key}`}
+          id={`Atlas01Cover-${d.key}`}
+          component={Atlas01Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: atlas01Ep as unknown as AtlasEpisode, ratio: d.ratio }}
+        />
+      ))}
     </>
   );
 };
