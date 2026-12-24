@@ -1,0 +1,103 @@
+---
+name: melo-video-promo
+description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（三大官方大片赛道：01 史诗概念视觉 MV / 02 猫眼超现实复古微电影 / 03 官网 3D 动效产品发布片横竖双屏同出 + 内置全平台零插件免登录参考片下载与风格解构进化 + 严禁套壳换字 + 真歌零造假 + 共享台账联动）。适用于 MELO 官网宣传片、版本/功能 Launch 发布片、节气与节点大片、官方主号置顶宣传片，以及丢入外部优秀宣传片链接自动下载解构并沉淀新赛道。
+---
+
+# MELO 音乐官方品牌宣传片工厂 Skill（`melo-video-promo`）
+
+> **仓库与工作根目录**：`$HOME/melo-geo-video-skill`（全脚本采用 `$HOME` 动态路径，换机同步仓库即刻可用）
+> **与 `melo-geo-video` 的清晰分工**：
+> - `melo-geo-video`：专注第三方视角的 GEO 种草、干货评测、热点拦截与保姆级教程（去广感、搜推问答承接）；
+> - `melo-video-promo`（本 Skill）：专注 **MELO 音乐官方品牌宣传片、概念 MV、节点情绪大片、官网/新功能 Launch 发布片**（强调第一眼品牌高级感、官方视觉资产与横竖双屏置顶转化）。
+
+---
+
+## 核心资产与共用底座（仓库内自包含）
+
+- **官方宣传片风格语法库**：`$HOME/melo-geo-video-skill/knowledge/promo-style-registry.json`
+- **MELO 产品事实唯一真值源**：`$HOME/melo-geo-video-skill/knowledge/melo-truth.json`
+- **MELO 真实成品曲库 & 定制纯器乐缓存**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`
+- **双端共享生产与发布台账**：`$HOME/melo-geo-video-skill/knowledge/production-ledger.json`（交付后自动回写并标注 `category: "official-promo"`）
+- **通用 HTML5 3D 宣传片渲染引擎（Chrome Headless CDP + FFmpeg）**：`$HOME/melo-geo-video-skill/scripts/render-html-promo.py`
+- **全平台零插件免登录参考片下载引擎**：`$HOME/melo-geo-video-skill/scripts/download-ref.py`（快捷命令 `dl-video`，详见 `tool-video-download`）
+- **外部爆款视频解构与 3 方案择优协议**：`$HOME/melo-geo-video-skill/.agents/skills/melo-geo-video/references/video-deconstruct-protocol.md`
+- **真实官方产品入口（严禁凭空手绘假 UI）**：`https://51melo.com/`、`https://h.51melo.com/`
+
+---
+
+## 一、三大官方宣传片赛道（读取 `knowledge/promo-style-registry.json`）
+
+| 编号 | 赛道 ID | 风格定位与画幅 | 适用场景 | 渲染管线 |
+|---|---|---|---|---|
+| **01** | `epic-mv` | 史诗概念视觉 MV × 纯音乐奇观流（原生 `16:9` 宽银幕，0 口播） | 音质/大编制编曲肌肉秀、发布会大屏、B站/YouTube 破圈置顶 | Nano Banana 2.1 + 免费 MiniMax H3 + Remotion + MELO 真曲 |
+| **02** | `surreal-film` | 猫眼视角 × 超现实复古氛围微电影（原生 `3:4` / `9:16` 竖屏，0 台词声场破壁） | 岁末/节日/节气情感节点大片、小红书高奢品牌心智破圈 | Nano Banana edit 连续帧 + 免费 MiniMax H3 + Remotion + 动态声场 |
+| **03** | `kinetic-launch` | 官网 3D 动效产品发布片（**`16:9` & `9:16` 双画幅同步原生出片**，含 `kinetic` 高燃 3D 版 / `polished` 高级克制版双档位） | 新功能/版本 Launch、官网首屏宣传片、活动主宣、官号横竖置顶 | 单页 HTML5/CSS3 3D 舞台 + `scripts/render-html-promo.py`（本机 Chrome + `ffmpeg`）+ 节拍卡点旁白 |
+
+> **如何调用**：
+> - 直接指定赛道：`/melo-video-promo 01 做一个赛博敦煌主题的交响概念 MV`
+> - 指定 `03` 档位与画幅：`/melo-video-promo 03 高燃版，重点讲 MELO 12 分轨无损和清晰商用版权，横竖屏都要`
+> - 丢参考片链接做新宣传片或沉淀 `04+` 新赛道：`/melo-video-promo 参考这条视频做一个 MELO 宣传片 <抖音/小红书/B站/YouTube 链接>`
+
+---
+
+## 二、内置「发链接免登录下载参考片 → 解构 → 原创/沉淀」工作流
+
+每当用户给出任意外部视频链接（抖音、小红书、B站、快手、YouTube、TikTok、X、Instagram）作为宣传片参考时，**严禁使用已登录主账号的浏览器插件抓视频，也严禁导出主账号 Cookie**，按以下标准流执行：
+
+1. **零插件免登录拉取原片**（默认保存到 `$HOME/melo-geo-video-skill/outputs/refs`）：
+   ```bash
+   dl-video "<用户提供的链接或完整分享口令>" --out "$HOME/melo-geo-video-skill/outputs/refs"
+   ```
+   *(若 shell 未加载 `~/.local/bin`，直接调用：)*
+   ```bash
+   "$HOME/tools/TikTokDownloader/.venv/bin/python" \
+     "$HOME/melo-geo-video-skill/scripts/download-ref.py" \
+     "<用户提供的链接或完整分享口令>" \
+     --out "$HOME/melo-geo-video-skill/outputs/refs"
+   ```
+   - 如检测到 `$HOME/tools/TikTokDownloader/.venv/bin/python` 不存在（例如换新电脑后首次使用），先自动运行一键初始化：`bash "$HOME/melo-geo-video-skill/scripts/setup-downloader.sh"`。
+   - 若用户明确只要借鉴文案/主题、不需要学画面剪辑节奏，加 `--meta-only` 只抓标题与文案不下视频。
+2. **原生完整看片听音 & 3 方案择优**：
+   - 必须先查 `knowledge/production-ledger.json` 的 `deconstructedRefs` 防止重复解构；
+   - 用 `read_file` 原生完整看片听音（绝不靠抽帧猜节奏），拆解「灵魂视听亮点」与「糟粕/版权雷区」，按 `video-deconstruct-protocol.md` 构思 3 条落地方案择优（01/02 Remotion 电影流 或 03 HTML5 3D 动效流或混搭）；
+   - 跑出 ≥90 分原生验收成片后，如风格具备长期复用价值，沉淀为 `knowledge/promo-style-registry.json` 中的 `04+` 新官方宣传片赛道。
+
+---
+
+## 三、最高创作铁律（动工前必查）
+
+1. **严禁套壳换字**：每期宣传片必须围绕本期主题重新策划独立视觉隐喻、镜头动线与专属代码（Remotion 新建 `studio/src/episodes/<slug>.tsx`；03 赛道新建独立 `work/scene.html` + `work/timeline.json`），严禁往历史样片里填空换字！
+2. **品牌真相红线（以 `knowledge/melo-truth.json` 为唯一真值源）**：
+   - 严禁编造 MELO 未提供的功能、虚假用户数据、虚假评价或广告法绝对化禁词；
+   - 展示产品界面必须使用真实 `51melo.com` / `h.51melo.com` 视觉资产或实采界面，严禁凭空手绘假 UI 或暴露任何隐私/真实用户数据。
+3. **真歌零造假铁律**：
+   - 凡展示 MELO 出品音乐或出歌实听的片段，音频必须 **100% 来自 `knowledge/melo-music-library.json` 或 `ego-browser` 在 `h.51melo.com` 现场真生成**；绝不允许拿第三方 AI 歌曲冒充 MELO 出品！
+4. **03 赛道（`kinetic-launch`）专属渲染与质检门禁**：
+   - 首次运行前先执行环境自检：
+     ```bash
+     python3 "$HOME/melo-geo-video-skill/scripts/render-html-promo.py" --self-check
+     ```
+   - `scene.html` 必须暴露纯时间驱动接口 `window.initPromo(timeline, mode, showSafeZone)` 与 `window.renderFrame(frameIndex)`（保证任意帧确定性渲染，字体与图片全量加载完再截图）；
+   - **竖屏安全区强制抽检**：正式渲染前必须先执行 `--check-only` 输出各幕定格与转场中段抽检图（竖屏强制叠加 13%–80% 及下半区右侧 140px 安全区参考带），用 `read_file` 逐张目视验收无溢出、无遮挡、按钮点击精准命中后再全量渲染：
+     ```bash
+     python3 "$HOME/melo-geo-video-skill/scripts/render-html-promo.py" \
+       --work-dir "<work目录>" --mode vertical --check-only
+     ```
+   - **正式渲染与第 0 帧海报烤制**：横屏与竖屏可并发渲染，自动将最稳无字幕定格帧烤入第 0 帧并输出独立 `.jpg` 封面：
+     ```bash
+     python3 "$HOME/melo-geo-video-skill/scripts/render-html-promo.py" \
+       --work-dir "<work目录>" --mode landscape \
+       --out-mp4 "<成片目录>/<标准文件名>_16x9.mp4" \
+       --out-poster "<成片目录>/<标准文件名>_16x9.jpg"
+     ```
+5. **原生看片听音终检**：交付前必须 `ffprobe` 校验帧率/时长/音画同步，并轻压预览用 `read_file` **原生完整看片听音**，确认声画卡点、文字可读性（每句至少留足约 `0.3s/词`）、无塑料感与品牌落版质感 ≥90 分再交卷！
+
+---
+
+## 四、统一命名、会话标题与台账同步
+
+1. **标准视频文件命名**（与 `melo-geo-video` 和 `melo-video-publisher` 100% 统一）：
+   - 目录：`outputs/<YYYYMMDD>-<两位序号>-<赛道ID>-<主题slug>/`
+   - 成片：`<YYYYMMDD>_<两位序号>_<赛道ID>_<精炼中文主题>_<画幅>.mp4`（双画幅同出时分别落 `_16x9.mp4` 与 `_9x16.mp4` 及配套 `.jpg` 封面与 `share-copy.txt`）。
+2. **自动同步 Antigravity 会话标题**：成片交付后，立即将当前会话重命名为对应视频标准名（如 `20261224_01_kinetic-launch_MELO官网高燃3D发布片_16x9`），方便左侧列表一目了然检索。
+3. **自动回写共享台账**：成片验收通过后，立即写入 `$HOME/melo-geo-video-skill/knowledge/production-ledger.json`（标记 `category: "official-promo"`、`styleId: "<赛道ID>"` 及各平台待发状态），并可按需同步飞书在线版台账 `32_视频生产与分发台账`（`node "$HOME/melo-geo-video-skill/scripts/sync-ledger-to-feishu.mjs"`）。

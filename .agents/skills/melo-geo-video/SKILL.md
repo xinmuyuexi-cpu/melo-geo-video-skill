@@ -6,6 +6,7 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 # MELO 音乐 GEO 视频工厂 Skill
 
 > 本 Skill 100% 自包含于仓库内（所有知识库与脚本均相对本仓库根目录；通过 `install-skill.sh` 安装为全局 Skill 时会自动标注工厂目录）。
+> **定位分流**：本 Skill 专注第三方视角的 GEO 种草、实测、评测与保姆级教程；如需制作 **MELO 官方品牌宣传片**（史诗概念视觉 MV、猫眼超现实复古微电影、官网 3D 动效产品发布片横竖双屏），请直接改用 **`/melo-video-promo`**（对应 `knowledge/promo-style-registry.json`）。
 
 - **动态账号与锁定元素档案库**：`knowledge/accounts.json`（不预设假账号，按实际账号动态建档与复用）
 - **产品事实真值源（唯一事实源，支持 30 天探鲜询问更新与随时口述自调）**：`knowledge/melo-truth.json`

@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "ownerSkill": "melo-video-promo",
+  "philosophy": "MELO 音乐官方品牌宣传片专属美学库（区别于 melo-geo-video 的第三方 GEO 种草/实测/教程）。严守「学风格语法、绝不套壳换字」铁律：每期宣传片必须围绕当期发布主题、节点情绪或新功能卖点从零原创视觉隐喻、故事弧光与专属镜头代码，仅复用底层原子积木与通用渲染引擎。",
+  "antiTemplateRule": "严禁复用历史样片 .tsx 或旧 scene.html 的镜头文案槽位与静态素材做换字套壳！每次新宣传片必须在独立目录或独立 episodes 文件中原创构图与分镜。",
+  "brandTruthSource": "knowledge/melo-truth.json",
+  "sharedLedger": "knowledge/production-ledger.json",
+  "styles": [
+    {
+      "id": "epic-mv",
+      "legacyId": "cinematic-concept-mv",
+      "name": "01 · 史诗概念视觉 MV × 纯音乐奇观流（原生 16:9 宽银幕）",
+      "category": "纯享音乐奇观 × 概念微电影 MV",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": true,
+      "inspiredBy": "《国产交响金属_..._自研四维一体编曲架构原创精品器乐配乐.mp4》（深度解构并剔除3分钟重复镜头/576p糊画质/零品牌锚点/审核风险糟粕，升级为54秒黄金电影弧光 + 100% MELO 现场真生成交响金属原声 + 免费内部 H3 纯场景动态电影镜头 + 2.39:1 宽银幕底边实时微波形与黑曜石品牌落版）",
+      "referenceRoute": "Remotion 电影精剪引擎：ego-browser（Profile 1）在 h.51melo.com 现场真生成高燃纯器乐并按真实鼓点/高潮点剪出 50–60 秒黄金乐段 + FFmpeg 提取 30fps 物理音频能量包络 + scripts/generate-h3-cinema.ts（Nano Banana 2.1 生成 7 镜统一色盘 16:9 电影首帧 → 免费内部 MiniMax H3 h3-normal 批量生成 7 段 8 秒纯场景动态电影镜头，零循环零复用，后半段高潮支持 0.85x–0.88x 史诗升格）+ studio/src/components/CinematicMvPrimitives.tsx",
+      "styleGrammar": "全片 0 口播、0 弹窗贴片、0 塑料卡片，靠「统一色盘原创巨物/史诗奇观连续微电影 × 100% MELO 真实高燃纯器乐毫秒卡点」实现高完播与强评论区破圈。前 0.2–3.4 秒极克制电影细衬线片名 + 微型副标 ORIGINAL SCORE BY MELO 音乐浮现淡出；正片全程 100% 沉浸无遮挡，仅在 2.39:1 底部电影黑边留乐章小标与 18 柱实时物理音频微波形；7 个零复用动态长镜头严格按「世界观定场 → 深入悬念 → 异变蓄势 → 音乐爆发奇观苏醒 → 连续高潮 → 史诗回眸定格」推进；结尾精准卡死最后一个交响重音切入黑曜石品牌落版，干净沉淀 MELO 音乐、曲风与 12 分轨无损 WAV/MIDI 商用配乐核心卖点。每期必须原创全新安全且破圈的视觉世界观，严禁复用往期场景。",
+      "referenceExampleOnly": "studio/src/episodes/Orig20ABronzeTitanMv.tsx（首期 97 分原生看片听音验收样片《十二钟鸣 · 深海青铜巨神苏醒》，仅供理解 2.39:1 宽银幕调度、音频包络卡点与免费 H3 场景升格语法，严禁套壳复用！）",
+      "reusablePrimitives": [
+        "scripts/generate-h3-cinema.ts（Nano Banana 2.1 首帧 + 免费内部 h3-normal 纯场景动态镜头批量生成流水线）",
+        "studio/src/components/CinematicMvPrimitives.tsx（CINEMA_MV_PALETTE / AnamorphicLetterbox / CinemaShotLayer / CinemaOpeningTitle / CinemaOutroCredit）",
+        "ego-browser（Profile 1 在 h.51melo.com 现场真生成高燃纯器乐原声）+ FFmpeg 30fps 物理能量包络提取 + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "全程 0 旁白、0 第三方 BGM，100% 由 MELO 现场真生成或官方真曲库高燃纯器乐/原声（统一 -14 LUFS）直接驱动全片声画剪辑点、相机微震与底部微波形",
+      "bestUseCases": [
+        "MELO 音乐音质/大编制编曲肌肉秀与官方品牌置顶大片",
+        "B站/YouTube/抖音/视频号高完播破圈视觉 MV",
+        "发布会暖场大屏、版本大更新情绪概念片"
+      ]
+    },
+    {
+      "id": "surreal-film",
+      "legacyId": "peephole-surreal-film",
+      "name": "02 · 猫眼视角 × 超现实复古氛围微电影（原生 3:4 / 9:16 竖屏）",
+      "category": "超现实视觉奇观 × 高奢复古电影海报",
+      "aspect": "3:4 & 9:16",
+      "status": "production-ready",
+      "allowOfficialMascot": true,
+      "inspiredBy": "小红书《圣诞快乐｜猫眼视角＋超现实主义复古》（https://xhslink.com/o/1ij9AzKCti1）（深度解构并剔除纯节日无品牌落点/纯英文文案/平台角标糟粕，升级为 MELO 真实原声门外→门内动态声场破壁 + 留声机魔法变形黑胶礼盒塔 + 高奢中英双语电影海报排版）",
+      "referenceRoute": "Remotion 高奢微电影引擎：Nano Banana 2.1 生成 1 张主角定妆照 + 3 张 edit 同建筑同人 100% 连续的原生 3:4/9:16 复古长廊首帧 + 免费内部 MiniMax H3 (h3-normal) 批量生成 3 段 7 秒无台词高奢超现实连续电影镜头 + studio/src/components/PeepholeFilmPrimitives.tsx + 100% 真实 MELO 官方原声（FFmpeg 调制门外低通朦胧 → 响指推门声场骤然全开）+ 响指/风铃/星芒清脆拟音",
+      "styleGrammar": "「19–22 秒高完播零台词独立时尚微电影三幕闭环」：第一幕（0–6s）强桶形畸变黄铜猫眼门镜窥视对称复古空间与核心音乐器物 → 潮酷主角探头贴脸挥手打响指后撤出，响指瞬间触发暖金闪白 + 猫眼破壁推入；第二幕（6–12.5s）破壁直入空间内部，音乐器物亮起暖金光晕并喷涌出扑面 3D 发光音符与干冰烟雾，在烟雾中魔法变形为高审美视觉主装置；第三幕（12.5–19.5s）主角在主装置前自信定格致意，墨镜/道具精准炸出经典复古十字星芒配清脆「叮」声落版。全程底部居中常驻极克制香槟金花体+衬线中英双语电影海报排版（零塑料底框、零杂乱贴纸），自然落点 MELO 音乐「把生活瞬间写成专属原声」。",
+      "referenceExampleOnly": "studio/src/episodes/PeepholeYearSong.tsx（首期 98 分原生看片听音验收样片《把这一年写成一首歌》，仅供理解猫眼破壁、响指变形、高奢海报排版与门外→门内动态声场语法，严禁套壳复用！）",
+      "reusablePrimitives": [
+        "scripts/generate-surreal-film-clips.ts（Nano Banana 2.1 edit 同景同人首帧链 + 免费 MiniMax H3 批量排队断点续查脚本）",
+        "studio/src/components/PeepholeFilmPrimitives.tsx（PEEPHOLE_PALETTE / PeepholeApertureMask / RetroSnapFlash / RetroLensStarGlint / AnalogFilmGrainOverlay / LuxuryFilmPosterTypography）",
+        "FFmpeg 门外低通→门内全开动态声场混音 + 100% MELO 真实成品曲原声 + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "全程零冗长口播，100% 由 MELO 真实成品曲目原声（优先慵懒复古波萨诺瓦、爵士流行或温暖电影感旋律）驱动：前 5.5 秒隔门低通滤波营造门外朦胧感，破壁瞬间滤波全开音场涌出，辅以极克制响指/风铃/星芒三处卡点微拟音",
+      "bestUseCases": [
+        "节气、岁末、周年、节日送礼与情感节点官方大片",
+        "小红书 3:4 与抖音/视频号高审美品牌心智破圈微电影",
+        "MELO 音乐「把生活写成一首歌」高奢视觉标杆"
+      ]
+    },
+    {
+      "id": "kinetic-launch",
+      "legacyId": "brag-kinetic",
+      "name": "03 · 官网 3D 动效产品发布片（横屏 16:9 & 竖屏 9:16 双画幅同出 · 高燃/克制双档位）",
+      "category": "官网产品发布片 × 3D UI 交互快闪 × 节拍卡点旁白",
+      "aspect": "16:9 & 9:16 (可同时输出双画幅)",
+      "status": "production-ready",
+      "allowOfficialMascot": true,
+      "tonePresets": {
+        "kinetic": "高燃炫酷 3D 动效版（默认）：128–132 BPM 强节拍鼓点卡点、3D 透视真实网页卡片翻转/冲镜、精准虚拟指针命中「生成歌曲」按钮、12 分轨 DAW 动态展开、3D Coverflow 唱片瀑流与炫酷收尾定格，配短促高燃中文旁白与卡点 SFX。",
+        "polished": "高级克制电影感版：3–4 幕长留白呼吸节奏、优雅丝滑淡入淡出、Apple 发布会级极简黑曜石/暖金光效与大字排版、真实 51melo.com / h.51melo.com 界面微距演示，克制旁白托出品牌高级感。"
+      },
+      "referenceRoute": "零外部重型服务通用本机管线：独立单页 HTML5/CSS3 3D 舞台（scene.html，纯时间函数 window.initPromo / window.renderFrame(frameIdx) 驱动，复用真实 51melo.com / h.51melo.com 官网视觉资产与设计体系）+ 统一节拍网格音频母带（audio_master.m4a：MELO 真曲/定制高燃配乐 + Seed-TTS 3.0 短促旁白 + 同调卡点音效）+ 通用 Chrome Headless CDP + FFmpeg 渲染脚本 scripts/render-html-promo.py（内置 --check-only 关键帧与竖屏平台安全区抽检 + 自动烤制纯净第 0 帧海报封面）。",
+      "styleGrammar": "「18–26 秒高密产品发布片黄金四段式」：Hook 钩子（2–3s 炸裂大字/强提问）→ Reveal 揭晓（2–4s 真实 MELO 网页/工作台 3D 入场与模拟输入点击「生成歌曲」）→ 2–3 个核心高光卖点快切（万物成歌 / 12 分轨无损 WAV & MIDI / 清晰商用版权发行，每个切点严格踩在同一条音乐鼓点网格上，文字停留 ≥0.3s/词保证可读）→ Finale 品牌落版（2–4s 极简官网域名 51melo.com + 品牌口号定格，并取最稳无字幕帧烤入第 0 帧作为全平台封面）。竖屏 9:16 强制遵守平台 UI 安全区（核心可读内容严控在高度 13%–80% 即 y=250–1536 且避开下半区右侧 140px 交互栏），渲染前必须跑 --check-only 实图目视核查零遮挡、零错位。",
+      "referenceExampleOnly": "/Users/ziqing/Antigravity项目/GEO/brag-output-kinetic（高燃 3D 版首期验收样片）与 /Users/ziqing/Antigravity项目/GEO/brag-output-polished（高级克制版首期验收样片），仅供理解双档位节奏与视觉水准，严禁直接换字套壳！",
+      "reusablePrimitives": [
+        "scripts/render-html-promo.py（通用 Chrome Headless CDP + FFmpeg 渲染器，自动探测 Chrome、支持 --check-only 安全区抽检、横竖双画幅同渲与第 0 帧海报烤制）",
+        "scripts/synthesize-cues.ts（Seed-TTS 3.0 短促高燃或沉稳克制旁白）",
+        "ego-browser（净屏实采真实 51melo.com / h.51melo.com 官网高清素材与界面）+ MELO 官方真曲库"
+      ],
+      "bgmPolicy": "配乐、旁白与卡点 SFX 统一混音到同一条鼓点节拍网格（audio_master.m4a）：音效柔和融入音乐底层不刺耳；产品出歌/试听高光段必须采用 100% 真实 MELO 成品曲目原声，严禁拿第三方音频冒充 MELO 出品",
+      "bestUseCases": [
+        "MELO 官网首屏宣传片、版本更新 / 新功能 Launch 发布片",
+        "抖音/小红书/视频号/B站/YouTube 官方主号横竖屏同步置顶宣传",
+        "活动主宣、商务宣讲、应用商店/合作方展示短片"
+      ]
+    }
+  ]
+}

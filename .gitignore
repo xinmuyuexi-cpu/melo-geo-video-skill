@@ -11,6 +11,8 @@ studio/public/sfx/
 studio/public/h3/
 studio/public/art/
 studio/public/real_ui/
+studio/public/cinema/
+studio/public/surreal/
 *.log
 .DS_Store
 studio/out/

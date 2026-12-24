@@ -23,9 +23,9 @@ fi
 echo "⏳ 正在用 uv 安装独立 Python 3.12 与全部依赖..."
 cd "$TTD_DIR"
 uv sync
-uv pip install --python "$TTD_DIR/.venv/bin/python" -U yt-dlp
+uv pip install --python "$TTD_DIR/.venv/bin/python" -U yt-dlp aiohttp
 
-# 安装全局快捷命令 dl-video 并建立 Antigravity / Codex 的 tool-video-download 共享软链接
+# 安装全局快捷命令 dl-video 并建立 Antigravity / Codex 的仓库内多 Skill 共享软链接
 mkdir -p "$HOME/.local/bin" "$HOME/.gemini/config/skills" "$HOME/.agents/skills"
 cat > "$HOME/.local/bin/dl-video" <<'EOS'
 #!/usr/bin/env bash
@@ -35,8 +35,12 @@ exec "$TTD_PY" "$HOME/melo-geo-video-skill/scripts/download-ref.py" "$@"
 EOS
 chmod +x "$HOME/.local/bin/dl-video"
 rm -f "$HOME/.gemini/config/skills/video-downloader" "$HOME/.agents/skills/video-downloader"
-ln -sfn "$HOME/melo-geo-video-skill/.agents/skills/tool-video-download" "$HOME/.gemini/config/skills/tool-video-download"
-ln -sfn "$HOME/melo-geo-video-skill/.agents/skills/tool-video-download" "$HOME/.agents/skills/tool-video-download"
+for s in tool-video-download melo-video-publisher melo-video-promo; do
+  if [ -d "$HOME/melo-geo-video-skill/.agents/skills/$s" ]; then
+    ln -sfn "$HOME/melo-geo-video-skill/.agents/skills/$s" "$HOME/.gemini/config/skills/$s"
+    ln -sfn "$HOME/melo-geo-video-skill/.agents/skills/$s" "$HOME/.agents/skills/$s"
+  fi
+done
 
 echo "✅ 全平台零插件参考片下载环境与 tool-video-download Skill 就绪！"
 echo "   Python: $("$TTD_DIR/.venv/bin/python" --version)"
