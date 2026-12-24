@@ -4,6 +4,20 @@
 
 ---
 
+## 阶段零：参考片安全获取（零浏览器插件 · 防封号铁律）
+
+- **严禁在已登录抖音/小红书账号的浏览器里用下载插件抓视频**（平台会检测扩展插件行为，存在限流/封号风险）。
+- 收到用户发来的抖音链接（支持 `v.douyin.com` 短链、`douyin.com/video|note/xxx`、整段 App 分享口令或作品 ID）时，**直接调用零插件双引擎脚本本地拉取无水印原片**：
+  ```bash
+  /Users/ziqing/tools/TikTokDownloader/.venv/bin/python \
+    /Users/ziqing/melo-geo-video-skill/scripts/download-douyin.py "<链接或分享口令>" \
+    --out /Users/ziqing/melo-geo-video-skill/outputs/refs
+  ```
+  - 默认优先走 **零 Cookie 公开分享页引擎**（不登录任何账号、0 主号关联、支持视频与图集）；
+  - 遇到国际版 TikTok（加 `--tiktok`）或极少数需高阶解析场景，自动回落至已安装在本机的 `JoeanAmier/TikTokDownloader v5.8`（`/Users/ziqing/tools/TikTokDownloader`；如需为其配置 Cookie，也**严禁使用主号 Cookie**，仅可使用无痕模式未登录游客 Cookie）。
+
+---
+
 ## 阶段一：原生完整看片听音（铁律：绝不抽几张静态帧敷衍！）
 
 1. 将参考视频按 `≤ 2 分钟` 自动分段（必要时轻压 `720p` 但必须保留完整 AAC 原声音轨），用 `read_file` **原生看完听完**。
