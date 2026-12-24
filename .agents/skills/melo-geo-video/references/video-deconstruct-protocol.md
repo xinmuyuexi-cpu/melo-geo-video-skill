@@ -4,17 +4,18 @@
 
 ---
 
-## 阶段零：参考片安全获取（零浏览器插件 · 防封号铁律）
+## 阶段零：参考片安全获取（全平台零浏览器插件 · 防封号铁律）
 
-- **严禁在已登录抖音/小红书账号的浏览器里用下载插件抓视频**（平台会检测扩展插件行为，存在限流/封号风险）。
-- 收到用户发来的抖音链接（支持 `v.douyin.com` 短链、`douyin.com/video|note/xxx`、整段 App 分享口令或作品 ID）时，**直接调用零插件双引擎脚本本地拉取无水印原片**：
+- **严禁在已登录抖音/小红书/B站账号的浏览器里用下载插件抓视频**（平台会检测扩展插件行为，存在限流/封号风险）。
+- 收到用户发来的**任意平台链接或分享口令**（支持 **抖音 / B站 / 小红书 / 快手 / YouTube / TikTok / X / Instagram**），**统一调用全平台零插件免登录脚本拉取无水印原片**（若仅借选题不下视频可加 `--meta-only`）：
   ```bash
   /Users/ziqing/tools/TikTokDownloader/.venv/bin/python \
-    /Users/ziqing/melo-geo-video-skill/scripts/download-douyin.py "<链接或分享口令>" \
+    /Users/ziqing/melo-geo-video-skill/scripts/download-ref.py "<任意平台链接或分享口令>" \
     --out /Users/ziqing/melo-geo-video-skill/outputs/refs
   ```
-  - 默认优先走 **零 Cookie 公开分享页引擎**（不登录任何账号、0 主号关联、支持视频与图集）；
-  - 遇到国际版 TikTok（加 `--tiktok`）或极少数需高阶解析场景，自动回落至已安装在本机的 `JoeanAmier/TikTokDownloader v5.8`（`/Users/ziqing/tools/TikTokDownloader`；如需为其配置 Cookie，也**严禁使用主号 Cookie**，仅可使用无痕模式未登录游客 Cookie）。
+  - **抖音**：自动走零 Cookie 公开分享页引擎（无水印原画 + 图集），失败自动回落 `TikTokDownloader v5.8`（`/Users/ziqing/tools/TikTokDownloader`；绝不使用主号 Cookie）；
+  - **B站 / 小红书 / 快手 / YouTube / TikTok / X / IG**：自动走零 Cookie 公开解析 + `yt-dlp` + `ffmpeg` 合流 H.264 MP4；
+  - **微信视频号**：因强绑定客户端加密，需由用户提供本地视频文件。
 
 ---
 
