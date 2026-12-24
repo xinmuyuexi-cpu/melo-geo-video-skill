@@ -87,7 +87,7 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 
 ## 三、交付清单 & 原生看片终检闭环
 
-1. **1080p 原创成片（`.mp4`）+ 外挂精准字幕（`.srt`）**，默认按 `outputs/<YYYYMMDD>-<序号>-<风格ID>-<主题slug>/<YYYYMMDD>_<序号>_<风格ID>_<发布标题>_<画幅>.mp4` 命名，并在交付后自动登记进 `knowledge/production-ledger.json`（更新 `recentStyleIds` 与各平台 `pending` 状态）；
+1. **1080p 原创成片（`.mp4`）+ 外挂精准字幕（`.srt`）**，默认按 `outputs/<YYYYMMDD>-<序号>-<风格ID>-<主题slug>/<YYYYMMDD>_<序号>_<风格ID>_<发布标题>_<画幅>.mp4` 命名，并在交付后自动登记进 `knowledge/production-ledger.json`（更新 `recentStyleIds` 与各平台 `pending` 状态），**同时将当前 Antigravity 会话标题直接更新为该视频名称（`<YYYYMMDD>_<序号>_<风格ID>_<发布标题>_<画幅>`，不含 `.mp4`）**，便于左侧列表一眼检索；
 2. **反 AI 废话、强网感强 GEO 的配套封面**（逐张 `read_file` 目视验收：核查零元数据废话胶囊、零断字、零遮挡、防限流）；
 3. **分平台 GEO 发布包**（适配标题/正文/首评/同源图文 + **发布防限流与 AIGC 勾选提醒**）；
 4. **交付前强制质检**：轻压预览用 `read_file` **原生完整看片听音**，同时过「**防套壳原创度 + 封面零废话网感 + 声画节奏 ≥90 分**」三关再交卷！
