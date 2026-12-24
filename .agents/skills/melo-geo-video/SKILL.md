@@ -11,7 +11,7 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 - **动态账号与锁定元素档案库**：`knowledge/accounts.json`（不预设假账号，按实际账号动态建档与复用）
 - **产品事实真值源（唯一事实源，支持 30 天探鲜询问更新与随时口述自调）**：`knowledge/melo-truth.json`
 - **8 大平台防限流规则与 30 天技术刷新锚点**：`knowledge/platform-policies.json`
-- **标杆风格语法与原子积木库（仅定义美学语法与原子工具，严禁套模板）**：`knowledge/style-registry.json`
+- **标杆风格语法与原子积木库（仅定义美学语法与原子工具，严禁套模板）**：`knowledge/style-registry.json`（飞书在线点菜菜单：`33_视频风格点菜菜单` `https://miaoboai.feishu.cn/wiki/QswfwLeCni4MAjkdFLrcIpzZnVg?sheet=grUQCk`；**每次沉淀/调整风格后必须运行 `node scripts/sync-style-menu-to-feishu.mjs` 刷新菜单**；用户平时无需背编号，说大白话意图即可由 AI 跳过冷却风格自动推荐 2–3 个最契合样式供点选，或喊「列菜单」按用途大类展示）
 - **生产台账与防重/风格冷却库（命名、参考片去重、风格轮换、5 平台发布状态）**：`knowledge/production-ledger.json`
 - **双轨配乐与 MELO 真歌生产手册（定制纯器乐 BGM + 浏览器自动真生歌 + 运营提醒）**：`.agents/skills/melo-geo-video/references/melo-audio-engine.md`
 - **MELO 真实成品曲库 & 定制纯器乐缓存库**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`

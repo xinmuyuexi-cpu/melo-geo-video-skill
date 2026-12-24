@@ -14,7 +14,7 @@ description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（六�
 
 ## 核心资产与共用底座（仓库内自包含）
 
-- **官方宣传片风格语法库**：`$HOME/melo-geo-video-skill/knowledge/promo-style-registry.json`
+- **官方宣传片风格语法库**：`$HOME/melo-geo-video-skill/knowledge/promo-style-registry.json`（飞书在线点菜菜单：`33_视频风格点菜菜单` `https://miaoboai.feishu.cn/wiki/QswfwLeCni4MAjkdFLrcIpzZnVg?sheet=grUQCk`；**每次沉淀/调整赛道后自动运行 `node "$HOME/melo-geo-video-skill/scripts/sync-style-menu-to-feishu.mjs"` 刷新菜单**；用户平时无需背 `01`–`06` 编号，直接说大白话目的即可由 AI 智能匹配最合适的官方赛道）
 - **《我们家的歌》系列角色宇宙与飞书故事总表**：`$HOME/melo-geo-video-skill/knowledge/warm-story-universe.json`（已登记 14 组现成正侧面人物 PNG 图库 + 飞书 7 表企划总账 `NftZsAMcdhK2uQtSV7Wcfi23nrh` + 第 06–10 集剧本）
 - **MELO 产品事实唯一真值源**：`$HOME/melo-geo-video-skill/knowledge/melo-truth.json`
 - **MELO 真实成品曲库 & 定制纯器乐缓存**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`
