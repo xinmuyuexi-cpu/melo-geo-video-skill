@@ -21,7 +21,8 @@
       "reusablePrimitives": [
         "scripts/generate-h3-cinema.ts（Nano Banana 2.1 首帧 + 免费内部 h3-normal 纯场景动态镜头批量生成流水线）",
         "studio/src/components/CinematicMvPrimitives.tsx（CINEMA_MV_PALETTE / AnamorphicLetterbox / CinemaShotLayer / CinemaOpeningTitle / CinemaOutroCredit）",
-        "ego-browser（Profile 1 在 h.51melo.com 现场真生成高燃纯器乐原声）+ FFmpeg 30fps 物理能量包络提取 + scripts/render-director.ts"
+        "ego-browser（Profile 1 在 h.51melo.com 现场真生成高燃纯器乐原声）+ FFmpeg 30fps 物理能量包络提取 + scripts/render-director.ts",
+        "scripts/generate-promo-01b.ts（01-B 东方诗意国风无台词 MV 首帧链 + 6 段免费 H3 批量生成）"
       ],
       "bgmPolicy": "全程 0 旁白、0 第三方 BGM，100% 由 MELO 现场真生成或官方真曲库高燃纯器乐/原声（统一 -14 LUFS）直接驱动全片声画剪辑点、相机微震与底部微波形",
       "bestUseCases": [
@@ -40,7 +41,9 @@
           "name": "东方诗意国风无台词演唱 MV（解构沉淀自《清明雨上》）",
           "inspiredBy": "小红书《《清明雨上》意难平的中式美学！》(6b1f8830000000001203c2ee, 16:9, 53s)",
           "styleGrammar": "50–55 秒、12–16 个静谧电影镜头（雨中深院、空座白帘、特写含泪、执笔补画、宣纸水墨落笔定格）+ 全程 0 口播配 100% 真实 MELO 原创中文国风人声真歌完整情绪演进，最大化放大 MELO 中文咬字与民乐编曲断层优势；极度适合清明、七夕、中秋等节点官号置顶与破圈传播。",
-          "route": "Nano Banana 2.1 统一水墨青黛电影首帧链 + 免费 MiniMax H3 柔和雨幕/衣袂/吹帘动态 + 100% MELO 国风真歌原声 + Remotion 宣纸水墨落版"
+          "route": "Nano Banana 2.1 统一水墨青黛电影首帧链 + 免费 MiniMax H3 柔和雨幕/衣袂/吹帘动态 + 100% MELO 国风真歌原声 + Remotion 宣纸水墨落版",
+          "status": "production-ready",
+          "referenceExampleOnly": "studio/src/episodes/Promo01BGuofengMv.tsx（首期 99 分原生看片听音验收样片《寄山海》，2.39:1 宽银幕 58 秒 + 100% MELO 真歌《山海之间》+ 6 段零复用免费 H3 东方烟雨镜头 + 宣纸水墨落印成画，严禁套壳复用！）"
         },
         {
           "code": "01-C",

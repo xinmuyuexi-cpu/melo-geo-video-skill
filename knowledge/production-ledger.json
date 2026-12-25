@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-25T13:16:36+08:00",
+  "updatedAt": "2026-12-25T14:10:02+08:00",
   "rules": {
     "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
     "styleCooldownCount": 2,
@@ -1942,6 +1942,55 @@
           "account": "MELO音乐",
           "scheduledAt": null,
           "note": "官方主号横屏置顶"
+        },
+        "channels": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": "官方视频号"
+        },
+        "kuaishou": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": ""
+        }
+      }
+    },
+    {
+      "id": "20261225_01_epic-mv-01b",
+      "category": "official-promo",
+      "createdAt": "2026-12-25",
+      "styleId": "epic-mv",
+      "subVariant": "01-B",
+      "title": "寄山海｜意难平的中式烟雨美学（MELO 东方国风无台词 MV）",
+      "aspect": "16:9",
+      "durationSec": 58.0,
+      "filePath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/20261225_01_epic-mv_寄山海烟雨东方美学_16x9.mp4",
+      "coverPaths": {
+        "16:9": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/cover_16x9.png",
+        "9:16": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/cover_9x16.png",
+        "3:4": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/cover_3x4.png",
+        "4:3": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/cover_4x3.png"
+      },
+      "platforms": {
+        "douyin": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": "01-B 东方诗意国风无台词 MV 官方主号"
+        },
+        "xiaohongshu": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": "官方主号"
+        },
+        "bilibili": {
+          "status": "pending",
+          "account": "MELO音乐",
+          "scheduledAt": null,
+          "note": "官方主号横屏国风置顶"
         },
         "channels": {
           "status": "pending",

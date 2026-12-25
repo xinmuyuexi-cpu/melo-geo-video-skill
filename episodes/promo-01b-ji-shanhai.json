@@ -1,0 +1,114 @@
+{
+  "id": "promo-01b-ji-shanhai",
+  "title": "寄山海",
+  "aspect": "16:9",
+  "images": [
+    {
+      "id": "shot01_courtyard",
+      "file": "promo01b/s01_courtyard.jpg",
+      "prompt": "Ultra-cinematic 16:9 widescreen Chinese poetic period film still, anamorphic 35mm lens, muted celadon-slate and rainy ink-teal palette with warm amber oil-lantern accents, delicate fine falling rain, ethereal Jiangnan mist, Zhang Yimou and Hou Hsiao-hsien theatrical cinematography, organic 35mm film grain, zero text, zero watermark, zero UI. Atmospheric symmetrical wide shot looking through a dark carved wooden moon-gate of an ancient Jiangnan rain-drenched courtyard. Translucent white silk curtains billow softly in the rain breeze beside a wooden waterside pavilion, two warm amber paper lanterns glowing quietly under dark tiled eaves, wet bluestone paving reflecting misty gray sky and falling raindrops, deeply poetic solitude.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/12-7783ca68-d28e-47b6-8896-4ba7dd4c4208.png"
+    },
+    {
+      "id": "shot02_mountain_path",
+      "file": "promo01b/s02_mountain_path.jpg",
+      "prompt": "Ultra-cinematic 16:9 widescreen Chinese poetic period film still, anamorphic 35mm lens, muted celadon-slate and rainy ink-teal palette with warm amber oil-lantern accents, delicate fine falling rain, ethereal Jiangnan mist, Zhang Yimou and Hou Hsiao-hsien theatrical cinematography, organic 35mm film grain, zero text, zero watermark, zero UI. Medium-wide cinematic shot of a gentle, refined 26-year-old Chinese young scholar-traveler in a minimalist flowing slate-blue and off-white linen traditional Chinese robe, holding a classic dark bamboo oiled-paper umbrella as he walks alone up a rain-slicked ancient stone stairway winding through misty emerald-teal mountain pines and drifting white mountain clouds. Poetic melancholic gaze, raindrops falling off the umbrella edge.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/12-a8b20dad-ff51-4345-9b73-d9df5b6c301e.png"
+    },
+    {
+      "id": "shot03_empty_seat",
+      "file": "promo01b/s03_empty_seat.jpg",
+      "prompt": "Ultra-cinematic 16:9 widescreen Chinese poetic period film still, anamorphic 35mm lens, muted celadon-slate and rainy ink-teal palette with warm amber oil-lantern accents, delicate fine falling rain, ethereal Jiangnan mist, Zhang Yimou and Hou Hsiao-hsien theatrical cinematography, organic 35mm film grain, zero text, zero watermark, zero UI. Intimate poetic interior still inside a rain-veiled wooden waterside tea pavilion. A dark lacquered table holds an unfinished ink-wash landscape scroll painting of mountains and sea, a jade celadon vase on the left, a bronze mirror on the right, and two celadon teacups—one steaming gently, the other empty across from an empty wooden chair. Soft white sheer curtains billow in the misty rain window behind, warm amber candlelight illuminating the ink scroll.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/15-99b5cd16-7833-4a7b-9cad-46b89ad3ce0b.png"
+    },
+    {
+      "id": "shot04_mountain_sea",
+      "file": "promo01b/s04_mountain_sea.jpg",
+      "refId": "shot02_mountain_path",
+      "prompt": "Keep the exact same gentle 26-year-old Chinese young man in the same flowing slate-blue and off-white traditional linen robe from <Picture 1>. Place him in a breathtaking epic widescreen Chinese film panorama: standing without umbrella at the edge of a dramatic misty coastal mountain cliff where ink-blue mountain peaks meet a vast churning silver-gold sea. At twilight, dramatic warm amber sunset rays break through indigo rain clouds, wind lifting his robe and dark hair as distant waves crash below. Pure poetic grandeur, zero text, zero watermark.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/15-24a1d6e0-b646-467c-9230-4c75605c0460.png"
+    },
+    {
+      "id": "shot05_writing_letter",
+      "file": "promo01b/s05_writing_letter.jpg",
+      "refId": "shot02_mountain_path",
+      "prompt": "Keep the exact same gentle 26-year-old Chinese young man in the same slate-blue and off-white linen traditional robe from <Picture 1>. Medium close-up inside a warm candlelit wooden study at rainy night: his graceful hand holds a traditional bamboo ink brush writing delicately on an aged rice-paper letter scroll beside a glowing warm amber oil lamp. Raindrops trickle down the dark lattice window behind him with blurred banana leaves swaying in the night rain, tender longing in his eyes. Zero readable text, zero watermark.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/1-bcd76eb0-a29a-4ee2-9200-79cb80ee7b09.png"
+    },
+    {
+      "id": "shot06_bridge_memory",
+      "file": "promo01b/s06_bridge_memory.jpg",
+      "refId": "shot02_mountain_path",
+      "prompt": "Keep the exact same gentle 26-year-old Chinese young man in the same slate-blue and off-white linen traditional robe holding the bamboo oiled-paper umbrella from <Picture 1>. Dreamy poignant medium shot on an ancient arched stone bridge over a misty Jiangnan lake in soft golden-blue twilight rain: he turns back gently in wonder as a serene young Chinese woman in flowing ivory-white silk hanfu smiles tenderly beside him under the misty lantern glow, drifting peach-white petals and fine rain shimmering in backlit bokeh. Ethereal emotional reunion memory, zero text, zero watermark.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/14-6b13aa5b-72f2-41c5-bc38-f8f17721cd79.png"
+    },
+    {
+      "id": "shot07_ink_finale",
+      "file": "promo01b/s07_ink_finale.jpg",
+      "prompt": "Masterpiece Chinese fine-art traditional ink-and-wash mineral pigment painting (青绿水墨山水画) on warm textured handmade Xuan rice paper: misty emerald-celadon mountain peaks flowing seamlessly into tranquil silver-ink ocean waves, a tiny lone sailboat gliding between mountain and sea, delicate golden mist wash, generous poetic empty space on the right, and a single tiny refined vermilion traditional seal mark in the lower corner. Museum-grade gallery lighting, zero modern text, zero watermark.",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/SExCBwtGVAg/generated_images/20261225/3-bc74fd5b-ef3d-4735-8023-aa47fc8a8dcb.png"
+    }
+  ],
+  "clips": [
+    {
+      "id": "c01_courtyard",
+      "firstFrameId": "shot01_courtyard",
+      "duration": 7,
+      "prompt": "电影级 16:9 宽银幕实拍东方诗意美学，严格延续<Picture 1>的烟雨深院月洞门与古亭构图。镜头极其缓慢平滑向前推进，细密江南春雨斜织落下，青石板水洼泛起轻轻涟漪，廊下白纱薄帘被湿润微风轻柔吹拂飘动，两盏暖黄纸灯笼在雨雾中微微摇曳，静谧苍凉，无台词，无字幕。",
+      "taskId": "71ec4fe3-6a37-499b-b098-4b9dfc6be4ce",
+      "localFile": "promo01b/c01_courtyard.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_8e89921777090911b56b56a988275728/video.mp4",
+      "actualDurationSec": 7.3
+    },
+    {
+      "id": "c02_mountain_path",
+      "firstFrameId": "shot02_mountain_path",
+      "duration": 6,
+      "prompt": "电影级 16:9 宽银幕东方古风实拍，严格延续<Picture 1>的青灰素衫青年、竹骨油纸伞与烟雨青松古道。镜头平稳跟拍缓推，青年撑伞稳步踏上湿润青石阶，细密雨滴顺着伞沿轻轻滴落，素衫衣摆与发梢随山风轻扬，身后乳白色山岚云雾缓缓漫过翠松，诗意克制，无台词，无字幕。",
+      "taskId": "0e04d2dd-91c1-4404-9473-7304d7d7fb3b",
+      "localFile": "promo01b/c02_mountain_path.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_55ec4e8da27aefd8f6e8f883bff1a47b/video.mp4",
+      "actualDurationSec": 6.584
+    },
+    {
+      "id": "c03_empty_seat",
+      "firstFrameId": "shot03_empty_seat",
+      "duration": 6,
+      "prompt": "电影级 16:9 宽银幕古风室内空镜，严格延续<Picture 1>的水亭案头、青瓷瓶、铜镜、一满一空两只茶盏与未竟山海墨卷。镜头极缓右移微推，热茶袅袅升起一缕轻烟，窗外白纱帘被一阵细雨微风高高吹起又轻轻落下，暖黄烛火微微跳动，空座孤寂意难平，无台词，无字幕。",
+      "taskId": "af1d86bc-62be-4b1d-95f6-5ef264214de5",
+      "localFile": "promo01b/c03_empty_seat.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_1b9beaa91e9a02aa54366e6472d9d93f/video.mp4",
+      "actualDurationSec": 6.584
+    },
+    {
+      "id": "c04_mountain_sea",
+      "firstFrameId": "shot04_mountain_sea",
+      "duration": 7,
+      "prompt": "IMAX 16:9 东方史诗诗意电影镜头，严格延续<Picture 1>立于苍茫山海悬崖的青衫青年与暮色紫金天光。史诗级缓慢升格拉远运镜：高空海风猎猎吹起青年衣袂与黑发，身后云海翻涌、紫金晚霞破云而出洒满辽阔海面，白浪拍打崖岸层层推开，天地壮阔深情，无台词，无字幕。",
+      "taskId": "d4ee5994-1d31-47e1-a34f-eae6bfc8d17e",
+      "localFile": "promo01b/c04_mountain_sea.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_486eb4e9c51650a8a49c6287feccf1d4/video.mp4",
+      "actualDurationSec": 7.3
+    },
+    {
+      "id": "c05_writing_letter",
+      "firstFrameId": "shot05_writing_letter",
+      "duration": 7,
+      "prompt": "电影级 16:9 宽银幕暖烛古风特写，严格延续<Picture 1>的青衫青年、暖黄油灯与书案宣纸。镜头缓慢柔和微推，青年修长手指执兼毫毛笔在宣纸上稳健轻缓落墨运笔，偶有微微抬眸望向窗外雨夜的深情眼神，暖黄烛光映照侧颜，窗格雨滴滑落，温柔思念，无台词，无字幕。",
+      "taskId": "2f17316f-406a-480c-942a-a937adf4b1c3",
+      "localFile": "promo01b/c05_writing_letter.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_b47090d8fb68117ed9aea91a7293b6cf/video.mp4",
+      "actualDurationSec": 7.3
+    },
+    {
+      "id": "c06_bridge_memory",
+      "firstFrameId": "shot06_bridge_memory",
+      "duration": 7,
+      "prompt": "电影级 16:9 宽银幕唯美烟雨回忆镜头，严格延续<Picture 1>石桥上的撑伞青衫青年与身侧素白汉服温柔女子。梦幻慢动作 0.85x 柔推运镜：两人在细密雨丝与逆光金雾中相视温柔微笑，素白衣袂与发丝随微风轻飘，淡淡白色花瓣与雨珠在暖光散景中缓缓飘落，极致唯美治愈，无台词，无字幕。",
+      "taskId": "2a7b8a9a-c3b3-43f9-aa50-15bd003c96e0",
+      "localFile": "promo01b/c06_bridge_memory.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_2350bbc67874850cdd097d5e6f469b45/video.mp4",
+      "actualDurationSec": 7.3
+    }
+  ]
+}

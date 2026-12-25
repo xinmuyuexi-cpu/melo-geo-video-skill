@@ -117,6 +117,12 @@ import {
   Promo06Cover,
   type Promo06CoverProps,
 } from "./episodes/Promo06CinemaShowcase";
+import {
+  PROMO01B_TOTAL_FRAMES,
+  Promo01BCover,
+  Promo01BGuofengMv,
+  type Promo01BCoverProps,
+} from "./episodes/Promo01BGuofengMv";
 
 import { CoverCard, type CoverProps, type CoverRatio } from "./scenes/CoverCard";
 import { DEFAULT_POP_COVER, PopHumanCover, type PopHumanCoverProps } from "./scenes/PopHumanCover";
@@ -1209,6 +1215,26 @@ export const RemotionRoot: React.FC = () => {
           key={`Promo06Cover-${d.key}`}
           id={`Promo06Cover-${d.key}`}
           component={Promo06Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* Promo 01-B: 16:9 宽银幕 · 东方诗意国风无台词演唱 MV《寄山海》(epic-mv / 01-B) */}
+      <Composition
+        id="Promo01BGuofengMv-16x9"
+        component={Promo01BGuofengMv}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={PROMO01B_TOTAL_FRAMES}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, Promo01BCoverProps>
+          key={`Promo01BCover-${d.key}`}
+          id={`Promo01BCover-${d.key}`}
+          component={Promo01BCover}
           width={d.w}
           height={d.h}
           defaultProps={{ ratio: d.ratio }}
