@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-24T20:44:56+08:00",
+  "updatedAt": "2026-12-25T12:45:32+08:00",
   "rules": {
     "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
     "styleCooldownCount": 2,
@@ -247,6 +247,14 @@
         "melo-geo-video:contrast-principle-lab",
         "antiPlasticAestheticBoosters (3D rendered with painterly 2D texture)"
       ]
+    },
+    {
+      "fileName": "宣传片.mp4（把周一改成周五｜一句话一首歌·MELO商业TVC）",
+      "sourceUri": "https://drive.google.com/file/d/1RNyfDVuG8mg4OavdFQ8Rl_SewjAScG9Y/view?usp=drivesdk",
+      "deconstructedAt": "2026-12-25",
+      "targetSkill": "melo-video-promo",
+      "precipitatedStyleId": "kinetic-tvc",
+      "sampleSlug": "blueprint-only"
     }
   ],
   "videos": [
