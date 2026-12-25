@@ -111,6 +111,12 @@ import {
   type AtlasEpisode,
   type AtlasProps,
 } from "./episodes/Atlas01CinemaStyles";
+import {
+  PROMO06_TOTAL_FRAMES,
+  Promo06CinemaShowcase,
+  Promo06Cover,
+  type Promo06CoverProps,
+} from "./episodes/Promo06CinemaShowcase";
 
 import { CoverCard, type CoverProps, type CoverRatio } from "./scenes/CoverCard";
 import { DEFAULT_POP_COVER, PopHumanCover, type PopHumanCoverProps } from "./scenes/PopHumanCover";
@@ -1186,6 +1192,26 @@ export const RemotionRoot: React.FC = () => {
           width={d.w}
           height={d.h}
           defaultProps={{ episode: atlas01Ep as unknown as AtlasEpisode, ratio: d.ratio }}
+        />
+      ))}
+
+      {/* Promo 06: 16:9 横屏 · 官方能力美学大片「先全屏视听暴击再拆解一句指令」(cinema-showcase-reel) */}
+      <Composition
+        id="Promo06CinemaShowcase-16x9"
+        component={Promo06CinemaShowcase}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={PROMO06_TOTAL_FRAMES}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, Promo06CoverProps>
+          key={`Promo06Cover-${d.key}`}
+          id={`Promo06Cover-${d.key}`}
+          component={Promo06Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ ratio: d.ratio }}
         />
       ))}
     </>
