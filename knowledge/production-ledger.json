@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-25T14:10:02+08:00",
+  "updatedAt": "2026-12-25T16:35:09+08:00",
   "rules": {
     "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
     "styleCooldownCount": 2,
@@ -9,6 +9,7 @@
     "publishDailyLimit": "每个平台默认每天可发布或定时排期 1～2 条视频（不绝对限死 1 条）；上传前必先实查平台后台当前已有排期与本台账，若同日已有排期则向用户确认是同日加排第二条、衔接后续日期还是覆盖。"
   },
   "recentStyleIds": [
+    "pastel-story-explainer",
     "aesthetic-prompt-atlas",
     "peephole-surreal-film",
     "cinematic-concept-mv",
@@ -255,6 +256,26 @@
       "targetSkill": "melo-video-promo",
       "precipitatedStyleId": "kinetic-tvc",
       "sampleSlug": "blueprint-only"
+    },
+    {
+      "refId": "douyin-7685260011714514230",
+      "date": "2026-12-25",
+      "platform": "douyin",
+      "title": "Suno AI音乐完整教学｜8分钟教会你AI写歌",
+      "url": "https://www.douyin.com/video/7685260011714514230",
+      "mappedStyles": [
+        "melo-geo-video:stem-masterclass-demo"
+      ]
+    },
+    {
+      "refId": "douyin-7683808545522928896",
+      "date": "2026-12-25",
+      "platform": "douyin",
+      "title": "不会写歌？没关系，2026年AI能帮你在30秒内做出一首完整的歌",
+      "url": "https://www.douyin.com/video/7683808545522928896",
+      "mappedStyles": [
+        "melo-geo-video:pastel-story-explainer"
+      ]
     }
   ],
   "videos": [
@@ -2003,6 +2024,36 @@
           "account": "MELO音乐",
           "scheduledAt": null,
           "note": ""
+        }
+      }
+    },
+    {
+      "id": "20261225-01-pastel-story-explainer",
+      "createdAt": "2026-12-25T16:35:09+08:00",
+      "styleId": "pastel-story-explainer",
+      "category": "geo-video",
+      "aspect": "16:9",
+      "durationSec": 83.0,
+      "title": "不会乐理也能写自己的歌｜MELO 大白话直出成品",
+      "videoPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-pastel-story-explainer-不会乐理也能写自己的歌/20261225_01_pastel-story-explainer_不会乐理也能写自己的歌MELO大白话直出成品_16x9.mp4",
+      "filePath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-pastel-story-explainer-不会乐理也能写自己的歌/20261225_01_pastel-story-explainer_不会乐理也能写自己的歌MELO大白话直出成品_16x9.mp4",
+      "coverPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-pastel-story-explainer-不会乐理也能写自己的歌/cover_16x9.png",
+      "note": "26号暖白马卡龙绘本科普首期验收样片：6张统一手绘插画 + 真实h.51melo.com三步实录 + 17.6s真歌《街角有灯》完整副歌纯享",
+      "platforms": {
+        "douyin": {
+          "status": "pending"
+        },
+        "xiaohongshu": {
+          "status": "pending"
+        },
+        "bilibili": {
+          "status": "pending"
+        },
+        "channels": {
+          "status": "pending"
+        },
+        "kuaishou": {
+          "status": "pending"
         }
       }
     }

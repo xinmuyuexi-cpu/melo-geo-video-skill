@@ -20,3 +20,4 @@ studio/public/atlas/
 *.log
 .DS_Store
 studio/out/
+studio/public/pastel/

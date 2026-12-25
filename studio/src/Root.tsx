@@ -111,6 +111,14 @@ import {
   type AtlasEpisode,
   type AtlasProps,
 } from "./episodes/Atlas01CinemaStyles";
+import pastel01Ep from "../../episodes/pastel-01-write-your-song.json";
+import {
+  Pastel01Cover,
+  Pastel01WriteYourSong,
+  computePastelTimeline,
+  type PastelEpisode,
+  type PastelProps,
+} from "./episodes/Pastel01WriteYourSong";
 import {
   PROMO06_TOTAL_FRAMES,
   Promo06CinemaShowcase,
@@ -1238,6 +1246,31 @@ export const RemotionRoot: React.FC = () => {
           width={d.w}
           height={d.h}
           defaultProps={{ ratio: d.ratio }}
+        />
+      ))}
+
+      {/* 26A: 16:9 横屏 · 暖白马卡龙扁平绘本科普 × 温柔女声 × 真实界面 × MELO真歌 (pastel-story-explainer) */}
+      <Composition<any, PastelProps>
+        id="Pastel01WriteYourSong-16x9"
+        component={Pastel01WriteYourSong}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={computePastelTimeline(pastel01Ep as unknown as PastelEpisode).totalFrames}
+        defaultProps={{ episode: pastel01Ep as unknown as PastelEpisode }}
+        calculateMetadata={({ props }) => {
+          const ep = props.episode ?? (pastel01Ep as unknown as PastelEpisode);
+          return { fps: ep.fps || 30, durationInFrames: computePastelTimeline(ep).totalFrames, width: 1920, height: 1080 };
+        }}
+      />
+      {COVER_DIMS.map((d) => (
+        <Still<any, { episode: PastelEpisode; ratio: CoverRatio }>
+          key={`Pastel01Cover-${d.key}`}
+          id={`Pastel01Cover-${d.key}`}
+          component={Pastel01Cover}
+          width={d.w}
+          height={d.h}
+          defaultProps={{ episode: pastel01Ep as unknown as PastelEpisode, ratio: d.ratio }}
         />
       ))}
     </>

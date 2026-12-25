@@ -231,6 +231,18 @@ const PLAIN_MAP = {
     visual: "深蓝/荧光绿/电光蓝/浅灰四色每 2–5 秒强撞色切换 + 3D 金属雕塑大片 + 真实手机真机 + 黑胶原声高光，破圈强节奏",
     orderCmd: "/melo-geo-video 用撞色动效 MV 风格做一条高节奏 MELO 核心卖点破圈视频",
   },
+  "stem-masterclass-demo": {
+    group: "💻 GEO · 真实界面教程与工作台",
+    plainName: "同一首歌全景实操课 × 12 分轨实时消音独奏",
+    visual: "用一首接地气中文热梗歌串联全功能实测 + 居中 9:16 渐变歌词试听卡 + 12 分轨面板现场点 M 消音 / S 独奏听觉震撼",
+    orderCmd: "/melo-geo-video 用全景实操加 12 分轨实时消音独奏风格做一期 MELO 深度教学",
+  },
+  "pastel-story-explainer": {
+    group: "🎨 GEO · 创意动画、拆解与纯音乐秀",
+    plainName: "暖白马卡龙扁平绘本科普 × 温柔女声 × 真歌纯享",
+    visual: "治愈系暖白马卡龙扁平手绘绘本插画 + 温柔女声像闺蜜聊天 + 真实 MELO 网页三步实录 + 完整歌曲结构积木 + 17 秒毛玻璃黑胶真歌纯享",
+    orderCmd: "/melo-geo-video 用暖白马卡龙治愈绘本风格做一条面向小白的 MELO 写歌种草",
+  },
 };
 
 const GROUP_ORDER = [
