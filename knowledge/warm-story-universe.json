@@ -265,5 +265,11 @@
     "scriptsAndNotes": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/00_总览与人物图库/04_待拍剧本与复盘",
     "finalsHub": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/01_正式定稿成片总库",
     "legacyDoubaoArchive": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/02_手工豆包素材归档"
+  },
+  "officialCollection": {
+    "title": "我们家的歌",
+    "coverTitled": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/00_总览与人物图库/03_品牌片尾资产/合集封面_我们家的歌_带字版_1080x1080.jpg",
+    "coverClean": "$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/00_总览与人物图库/03_品牌片尾资产/合集封面_我们家的歌_无字纯净版_1080x1080.jpg",
+    "publishRule": "后续在 MELO 官方号发布《我们家的歌》系列任何新集时，一律自动勾选加入「我们家的歌」合集。"
   }
 }

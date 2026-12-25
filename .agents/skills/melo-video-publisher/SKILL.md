@@ -73,3 +73,5 @@ description: MELO GEO 多平台短视频异步上传、排期续排与防重台�
 
 1. 每完成一个平台的上传 / 定时 / 存草稿后，必须在后台列表页回查确认标题、时间、状态无误，并立即更新 `/Users/ziqing/melo-geo-video-skill/knowledge/production-ledger.json` 中对应视频的 `platforms.<platform>` 状态（`scheduled` / `drafted` / `published`、`scheduledAt`、`account`、`note`）；更新完毕后顺手执行 `/Users/ziqing/.local/bin/node /Users/ziqing/melo-geo-video-skill/scripts/sync-ledger-to-feishu.mjs` 刷新飞书在线版台账（`32_视频生产与分发台账`）。
 2. 临时浏览器窗口完成后，务必调用 `await task.finish({ keep: [] })` 关闭（不关闭用户自己的常驻窗口）。
+
+- **《我们家的歌》周一官号系列合集铁律**：在 MELO 官方号（抖音 `Profile 11`、小红书 `Profile 2` 等）发布任何《我们家的歌》系列视频时，**一律勾选加入官方合集「`我们家的歌`」**（合集 1080×1080 封面存档于 `~/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/00_总览与人物图库/03_品牌片尾资产/`）。
