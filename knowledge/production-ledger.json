@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-26T18:40:00+08:00",
+  "updatedAt": "2026-12-26T18:47:00+08:00",
   "rules": {
     "namingPattern": "GEO: outputs/<YYYYMMDD>-geo-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_geo_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4 | 官方宣传片: outputs/<YYYYMMDD>-promo-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_promo_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4 | 官方周一专栏: <YYYYMMDD>_weekly_<集数>_<cleanTitle>_9x16.mp4",
     "styleCooldownCount": 2,
@@ -1976,10 +1976,10 @@
       "publishPackPath": "outputs/20261224-01-cinematic-concept-mv-bronze-titan/geo-publish-pack.md",
       "platforms": {
         "douyin": {
-          "status": "pending",
-          "account": "晚渡",
-          "scheduledAt": null,
-          "note": ""
+          "status": "scheduled",
+          "account": "MELO音乐",
+          "scheduledAt": "2026-12-29 21:00",
+          "note": "抖音官方号(Profile 11, 抖音号83282153826，跳过周一12-28)：《谁说AI写不出史诗交响金属？听这段东方编钟《十二钟鸣》》，已传4:3+3:4双封面+5话题+内容由AI生成声明，后台回查审核中"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -2106,10 +2106,10 @@
       },
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "scheduled",
           "account": "MELO音乐",
-          "scheduledAt": null,
-          "note": "官方主号置顶/能力宣传片"
+          "scheduledAt": "2026-12-26 21:00",
+          "note": "抖音官方号(Profile 11, 抖音号83282153826)：《一句话，谱写电影感｜MELO音乐全曲风原声大秀》，已传4:3+3:4双封面+5话题+内容由AI生成声明，后台回查定时发布"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -2157,10 +2157,10 @@
       },
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "scheduled",
           "account": "MELO音乐",
-          "scheduledAt": null,
-          "note": "01-B 东方诗意国风无台词 MV 官方主号"
+          "scheduledAt": "2026-12-27 21:00",
+          "note": "抖音官方号(Profile 11, 抖音号83282153826)：《《寄山海》意难平的中式烟雨美学｜MELO国风MV》，已传4:3+3:4双封面+5话题+内容由AI生成声明，后台回查定时发布"
         },
         "xiaohongshu": {
           "status": "pending",
