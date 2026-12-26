@@ -1,12 +1,19 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-25T16:35:09+08:00",
+  "updatedAt": "2026-12-26T18:40:00+08:00",
   "rules": {
-    "namingPattern": "outputs/<YYYYMMDD>-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4",
+    "namingPattern": "GEO: outputs/<YYYYMMDD>-geo-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_geo_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4 | 官方宣传片: outputs/<YYYYMMDD>-promo-<seq>-<styleId>-<topicSlug>/<YYYYMMDD>_promo_<seq>_<styleId>_<cleanTitle>_<aspect>.mp4 | 官方周一专栏: <YYYYMMDD>_weekly_<集数>_<cleanTitle>_9x16.mp4",
     "styleCooldownCount": 2,
     "styleCooldownRule": "自动出片（模式 A/B）时，优先避开 recentStyleIds 中最近用过的风格，从 style-registry.json 轮换其他风格；除非用户明确指定风格。",
     "deconstructDedupRule": "收到参考视频时，先核对 deconstructedRefs；若已解构过同一参考片，先提示已沉淀为对应 styleId，避免重复分析。",
-    "publishDailyLimit": "每个平台默认每天可发布或定时排期 1～2 条视频（不绝对限死 1 条）；上传前必先实查平台后台当前已有排期与本台账，若同日已有排期则向用户确认是同日加排第二条、衔接后续日期还是覆盖。"
+    "publishDailyLimit": "每个平台默认每天可发布或定时排期 1～2 条视频（不绝对限死 1 条）；上传前必先实查平台后台当前已有排期与本台账，若同日已有排期则向用户确认是同日加排第二条、衔接后续日期还是覆盖。",
+    "contentTrackRule": "每条视频必须显式标记 contentTrack（四选一，严禁省略）：geo（GEO矩阵视频，默认投放晚渡/死要面子先生/快手/视频号等矩阵号）、official-promo（MELO官方品牌宣传片，仅投放官方主号/官网）、official-weekly（官方周一专栏《我们家的歌》，固定周一21:00发官号并挂合集）、xhs-qiqi（小红书七七专属15号人物矩阵）。melo-video-publisher 收到「上传GEO视频」时严格只筛选 contentTrack===geo。",
+    "contentTrackEnum": [
+      "geo",
+      "official-promo",
+      "official-weekly",
+      "xhs-qiqi"
+    ]
   },
   "recentStyleIds": [
     "pastel-story-explainer",
@@ -321,7 +328,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-08a",
@@ -365,7 +373,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "ep2101",
@@ -410,7 +419,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "ep2102",
@@ -455,7 +465,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "ep2103",
@@ -500,7 +511,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "ep2104",
@@ -545,7 +557,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "ep2105",
@@ -590,7 +603,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "ep2106",
@@ -635,7 +649,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-daw-stem-01",
@@ -680,7 +695,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-10a",
@@ -725,7 +741,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-11a",
@@ -770,7 +787,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-score-lab-01",
@@ -815,7 +833,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-13a-authority-talk",
@@ -831,10 +850,10 @@
       "publishPackPath": "outputs/20261221-07-authority-depth-talk-ai-lyrics-copyright/geo-publish-pack.md",
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "skipped",
           "account": "晚渡",
           "scheduledAt": null,
-          "note": ""
+          "note": "用户明确排除13号人物上传抖音晚渡"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -860,7 +879,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "wb-game-bgm",
@@ -905,7 +925,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-15a-earphone-duel",
@@ -950,7 +971,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "xhs-qiqi"
     },
     {
       "id": "grid-versus-suno-melo",
@@ -995,7 +1017,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-17a-trailer-tutorial",
@@ -1040,7 +1063,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "qiqi-20261222-q1",
@@ -1061,7 +1085,8 @@
           "scheduledAt": "2026-12-23 12:11",
           "note": "已通过 Profile 3 七七账号立即发布：3:4封面 + 标题《把我家的狗写成一首歌，2分钟真听哭了》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
         }
-      }
+      },
+      "contentTrack": "xhs-qiqi"
     },
     {
       "id": "qiqi-20261222-q2",
@@ -1082,7 +1107,8 @@
           "scheduledAt": "2026-12-24 21:00",
           "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《剪视频乱用免费BGM？3招搞定商用配乐》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
         }
-      }
+      },
+      "contentTrack": "xhs-qiqi"
     },
     {
       "id": "qiqi-20261222-q3",
@@ -1103,7 +1129,8 @@
           "scheduledAt": "2026-12-25 21:00",
           "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《深夜剪Vlog没BGM？1句话写法式原声》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
         }
-      }
+      },
+      "contentTrack": "xhs-qiqi"
     },
     {
       "id": "qiqi-20261222-q4",
@@ -1124,7 +1151,8 @@
           "scheduledAt": "2026-12-26 21:00",
           "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《同一段空镜换3种配乐，最后1版太绝了》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
         }
-      }
+      },
+      "contentTrack": "xhs-qiqi"
     },
     {
       "id": "qiqi-20261222-q5",
@@ -1145,7 +1173,8 @@
           "scheduledAt": "2026-12-27 21:00",
           "note": "已通过 Profile 3 七七账号定时排期：3:4封面 + 标题《深夜CityPop盲听：Suno还是MELO上头？》 + 5官方话题 + 笔记含AI合成内容声明（平台智能生成章节按钮不可用已略过）"
         }
-      }
+      },
+      "contentTrack": "xhs-qiqi"
     },
     {
       "id": "melo-life-no-tiptoe-20261222",
@@ -1170,7 +1199,8 @@
           "scheduledAt": "2026-12-28 21:00",
           "note": "Profile 2 官方号；已参照12-21范文改稿并修正为儿子结婚：标题《儿子婚礼前被老爸的歌戳哭🥹把爱写成歌》+5官方话题+笔记含AI合成内容声明，定时已回查。"
         }
-      }
+      },
+      "contentTrack": "official-weekly"
     },
     {
       "id": "codex-20261214-01",
@@ -1214,7 +1244,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "codex-20261214-02",
@@ -1258,7 +1289,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "codex-20261215-douyin-geo-mv-01",
@@ -1299,7 +1331,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "codex-20261215-cafe-mv-02",
@@ -1340,7 +1373,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-01",
@@ -1355,8 +1389,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-12 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-02",
@@ -1371,8 +1412,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-13 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-03",
@@ -1387,8 +1435,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-14 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-04",
@@ -1403,8 +1458,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-15 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-05",
@@ -1419,8 +1481,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-16 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-06",
@@ -1435,8 +1504,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-17 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-07",
@@ -1451,8 +1527,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-18 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-08",
@@ -1467,8 +1550,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-19 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-09",
@@ -1483,8 +1573,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-20 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-10",
@@ -1499,8 +1596,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-21 10:00",
           "note": "B站死要面子先生后台实读已发布，历史编号原片补录。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-11",
@@ -1515,8 +1619,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-24 10:00",
           "note": "已提交，后台回查BV1Q3UQziENY，审核及转码中；定时时间提交前已核验。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-12",
@@ -1531,8 +1642,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-25 10:00",
           "note": "后台回查BV1h3UQzqEXG，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-13",
@@ -1547,8 +1665,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-26 10:00",
           "note": "后台回查BV1XgUQzTEVb，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-14",
@@ -1563,8 +1688,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-27 10:00",
           "note": "后台回查BV1XgUQzTE3e，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-15",
@@ -1579,8 +1711,15 @@
           "account": "死要面子先生",
           "scheduledAt": "2026-12-28 10:00",
           "note": "后台回查BV1GgUQzMEnQ，已在提交前核验定时日期及AI生成声明、双比例封面；后台审核或定时发布状态已确认。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "legacy-20261126-16",
@@ -1595,8 +1734,15 @@
           "account": "死要面子先生",
           "scheduledAt": null,
           "note": "原片已上传并确认存入草稿箱；单日五稿额度用尽，计划12月29日10:00，后续提交前需重新核验定时。"
+        },
+        "douyin": {
+          "status": "published",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已核对三平台视频发布交接.md：01-21号早在12月上旬批次排发至抖音晚渡，补标防重"
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "melo-life-count-one-20261223",
@@ -1615,7 +1761,8 @@
           "account": "MELO音乐",
           "note": "抖音号83282153826（后台显示MELO），《全家福倒数到二，她偏偏不肯数一》。定时已回查，提交后审核中，双封面、五话题、内容由AI生成声明。"
         }
-      }
+      },
+      "contentTrack": "official-weekly"
     },
     {
       "id": "melo-life-let-go-20261224",
@@ -1628,7 +1775,8 @@
       "durationSec": 50,
       "videoPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/先松手｜入园篇/20261224_official_mixed-anim_先松手_9x16.mp4",
       "srtPath": "/Users/ziqing/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/先松手｜入园篇/先松手.srt",
-      "platforms": {}
+      "platforms": {},
+      "contentTrack": "official-weekly"
     },
     {
       "id": "flash-radar-01",
@@ -1644,10 +1792,10 @@
       "publishPackPath": "outputs/20261224-01-flash-tool-radar-score-edit/geo-publish-pack.md",
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "scheduled",
           "account": "晚渡",
-          "scheduledAt": null,
-          "note": ""
+          "scheduledAt": "2027-01-05 20:00",
+          "note": "已上传3:4+4:3双封面+5话题+内容由AI生成声明，后台回查已为定时发布状态（作品总数206）"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -1673,7 +1821,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-18a-insider-vlog",
@@ -1689,10 +1838,10 @@
       "publishPackPath": "outputs/20261224-01-insider-vlog-notes-ai-song-royalty/geo-publish-pack.md",
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "scheduled",
           "account": "晚渡",
-          "scheduledAt": null,
-          "note": ""
+          "scheduledAt": "2027-01-06 20:00",
+          "note": "已上传3:4+4:3双封面+5话题+内容由AI生成声明，后台回查已为定时发布状态"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -1718,7 +1867,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-18a-studio-review",
@@ -1734,10 +1884,10 @@
       "publishPackPath": "outputs/20261224-01-studio-tech-review-melo-night-breeze/geo-publish-pack.md",
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "scheduled",
           "account": "晚渡",
-          "scheduledAt": null,
-          "note": ""
+          "scheduledAt": "2027-01-07 20:00",
+          "note": "已上传4:3+3:4双封面+5话题+内容由AI生成声明+后台自动生成智能章节，后台回查已为定时发布状态"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -1763,7 +1913,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-19a-avatar-walkthrough",
@@ -1779,10 +1930,10 @@
       "publishPackPath": "outputs/20261224-01-avatar-3d-walkthrough-zero-deploy/geo-publish-pack.md",
       "platforms": {
         "douyin": {
-          "status": "pending",
+          "status": "scheduled",
           "account": "晚渡",
-          "scheduledAt": null,
-          "note": ""
+          "scheduledAt": "2027-01-08 17:00",
+          "note": "14天定时边界最晚时段；已上传4:3+3:4双封面+5话题+内容由AI生成声明+智能生成章节（全文总结已校对MELO音乐；注：第2条章节行含ASR错词「麦乐音乐」，待审核通过出现继续编辑后可顺手改）"
         },
         "xiaohongshu": {
           "status": "pending",
@@ -1808,7 +1959,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "geo"
     },
     {
       "id": "orig-20a-bronze-titan-mv",
@@ -1853,7 +2005,8 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "official-promo"
     },
     {
       "id": "peephole-year-song-01",
@@ -1899,7 +2052,8 @@
           "note": "用户指定不发快手"
         }
       },
-      "accountTrack": "official"
+      "accountTrack": "official",
+      "contentTrack": "official-promo"
     },
     {
       "id": "20261224-01-aesthetic-prompt-atlas",
@@ -1914,7 +2068,10 @@
       "note": "合集模式首期样片：8种电影美学动态镜头 × 8首100%真实MELO多语种/纯器乐高潮原声 × 底部暖金高亮可抄提示词",
       "platforms": {
         "douyin": {
-          "status": "pending"
+          "status": "drafted",
+          "account": "晚渡",
+          "scheduledAt": null,
+          "note": "已上传3:4+4:3双封面+5话题+内容由AI生成声明，存于抖音网页端唯一「暂存离开」槽位（平台无多条草稿箱），待14天窗口推进至2027-01-09后点继续编辑一键定时"
         },
         "xiaohongshu": {
           "status": "pending"
@@ -1928,7 +2085,9 @@
         "kuaishou": {
           "status": "pending"
         }
-      }
+      },
+      "contentTrack": "geo",
+      "videoPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261224-01-aesthetic-prompt-atlas-8种电影美学写歌/20261224_01_aesthetic-prompt-atlas_8种电影美学写歌MELO提示词直接抄_3x4.mp4"
     },
     {
       "id": "20261225_01_cinema-showcase-reel",
@@ -1976,7 +2135,9 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "official-promo",
+      "videoPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-cinema-showcase-reel-一句话谱写电影感/20261225_01_cinema-showcase-reel_一句话谱写电影感_16x9.mp4"
     },
     {
       "id": "20261225_01_epic-mv-01b",
@@ -1986,7 +2147,7 @@
       "subVariant": "01-B",
       "title": "寄山海｜意难平的中式烟雨美学（MELO 东方国风无台词 MV）",
       "aspect": "16:9",
-      "durationSec": 58.0,
+      "durationSec": 58,
       "filePath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/20261225_01_epic-mv_寄山海烟雨东方美学_16x9.mp4",
       "coverPaths": {
         "16:9": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/cover_16x9.png",
@@ -2025,7 +2186,9 @@
           "scheduledAt": null,
           "note": ""
         }
-      }
+      },
+      "contentTrack": "official-promo",
+      "videoPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-epic-mv-01b-寄山海烟雨东方美学/20261225_01_epic-mv_寄山海烟雨东方美学_16x9.mp4"
     },
     {
       "id": "20261225-01-pastel-story-explainer",
@@ -2033,7 +2196,7 @@
       "styleId": "pastel-story-explainer",
       "category": "geo-video",
       "aspect": "16:9",
-      "durationSec": 83.0,
+      "durationSec": 83,
       "title": "不会乐理也能写自己的歌｜MELO 大白话直出成品",
       "videoPath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-pastel-story-explainer-不会乐理也能写自己的歌/20261225_01_pastel-story-explainer_不会乐理也能写自己的歌MELO大白话直出成品_16x9.mp4",
       "filePath": "/Users/ziqing/melo-geo-video-skill/outputs/20261225-01-pastel-story-explainer-不会乐理也能写自己的歌/20261225_01_pastel-story-explainer_不会乐理也能写自己的歌MELO大白话直出成品_16x9.mp4",
@@ -2055,7 +2218,8 @@
         "kuaishou": {
           "status": "pending"
         }
-      }
+      },
+      "contentTrack": "geo"
     }
   ]
 }

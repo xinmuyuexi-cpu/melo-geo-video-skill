@@ -40,8 +40,19 @@ function fmtPlatform(p) {
 }
 
 function detectTrack(v) {
+  switch (v.contentTrack) {
+    case "official-weekly":
+      return "官方号·周一专栏";
+    case "official-promo":
+      return "官方品牌宣传片";
+    case "xhs-qiqi":
+      return "小红书·七七矩阵";
+    case "geo":
+      return "GEO通用矩阵";
+  }
   const dy = v.platforms?.douyin;
   const xhs = v.platforms?.xiaohongshu;
+  if (v.category === "official-promo") return "官方品牌宣传片";
   if (
     v.accountTrack === "official" ||
     dy?.account === "MELO音乐" ||
@@ -112,7 +123,7 @@ const rows = ledger.videos.map((v, idx) => {
     fmtPlatform(v.platforms?.channels),
     fmtPlatform(v.platforms?.kuaishou),
     activeCount,
-    v.videoPath || "",
+    v.videoPath || v.filePath || "",
     collectNotes(v),
   ];
 });
@@ -125,10 +136,17 @@ const biliActive = ledger.videos.filter((v) => ["published", "scheduled"].includ
 const chActive = ledger.videos.filter((v) => ["published", "scheduled"].includes(v.platforms?.channels?.status)).length;
 const ksActive = ledger.videos.filter((v) => ["published", "scheduled"].includes(v.platforms?.kuaishou?.status)).length;
 
+const trackCounts = ledger.videos.reduce((acc, v) => {
+  const label = detectTrack(v);
+  acc[label] = (acc[label] || 0) + 1;
+  return acc;
+}, {});
+const trackSummary = `共 ${ledger.videos.length} 条（GEO:${trackCounts["GEO通用矩阵"] || 0} | 官宣:${trackCounts["官方品牌宣传片"] || 0} | 周一:${trackCounts["官方号·周一专栏"] || 0} | 七七:${trackCounts["小红书·七七矩阵"] || 0}）`;
+
 rows.push([
   "",
   "汇总",
-  `共 ${ledger.videos.length} 条成片`,
+  trackSummary,
   ledger.updatedAt || "",
   `同步时间：${nowStr}（数据源：production-ledger.json）`,
   "",

@@ -18,7 +18,7 @@ description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（七�
 - **《我们家的歌》系列角色宇宙与飞书故事总表**：`$HOME/melo-geo-video-skill/knowledge/warm-story-universe.json`（已登记 14 组现成正侧面人物 PNG 图库 + 飞书 7 表企划总账 `NftZsAMcdhK2uQtSV7Wcfi23nrh` + 第 06–10 集剧本）
 - **MELO 产品事实唯一真值源**：`$HOME/melo-geo-video-skill/knowledge/melo-truth.json`
 - **MELO 真实成品曲库 & 定制纯器乐缓存**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`
-- **双端共享生产与发布台账**：`$HOME/melo-geo-video-skill/knowledge/production-ledger.json`（交付后自动回写并标注 `category: "official-promo"`）
+- **双端共享生产与发布台账**：`$HOME/melo-geo-video-skill/knowledge/production-ledger.json`（交付后自动回写并**强制标注 `"contentTrack": "official-promo"`**；04 赛道《我们家的歌》**强制标注 `"contentTrack": "official-weekly"`**，确保与普通 `geo` 视频硬隔离，严禁省略！）
 - **通用 HTML5 3D 宣传片渲染引擎（03 赛道）**：`$HOME/melo-geo-video-skill/scripts/render-html-promo.py`
 - **暖金手绘情感微电影全自动引擎（04 赛道，零手工豆包）**：`$HOME/melo-geo-video-skill/scripts/generate-warm-story-clips.ts`
 - **全平台零插件免登录参考片下载引擎**：`$HOME/melo-geo-video-skill/scripts/download-ref.py`（快捷命令 `dl-video`，详见 `tool-video-download`）
@@ -115,8 +115,13 @@ description: MELO 音乐官方品牌宣传片全自动原创导演 Skill（七�
 
 ## 四、统一命名、会话标题与台账同步
 
-1. **标准视频文件命名**（与 `melo-geo-video` 和 `melo-video-publisher` 100% 统一）：
-   - 目录：`outputs/<YYYYMMDD>-<两位序号>-<赛道ID>-<主题slug>/`
-   - 成片：`<YYYYMMDD>_<两位序号>_<赛道ID>_<精炼中文主题>_<画幅>.mp4`（双画幅同出时分别落 `_16x9.mp4` 与 `_9x16.mp4` 及配套 `.jpg` 封面与 `share-copy.txt`）。
+1. **标准视频文件命名（与 GEO 视频一眼区分）**：
+   - **官方品牌宣传片（`01`/`02`/`03`/`05`/`06`/`07` 赛道）**：
+     - 目录：`outputs/<YYYYMMDD>-promo-<两位序号>-<赛道ID>-<主题slug>/`
+     - 成片：`<YYYYMMDD>_promo_<两位序号>_<赛道ID>_<精炼中文主题>_<画幅>.mp4`（双画幅同出时分别落 `_16x9.mp4` 与 `_9x16.mp4` 及配套 `.jpg` 封面与 `share-copy.txt`）；台账强制写入 `"contentTrack": "official-promo"`。
+   - **官方周一专栏《我们家的歌》（`04` 赛道）**：
+     - 目录：`$HOME/Documents/ChatGPT/GEO/视频样片/MELO音乐/把你的生活写成歌/01_正式定稿成片总库/`
+     - 成片：`<YYYYMMDD>_weekly_<集数>_<精炼中文主题>_9x16.mp4`；台账强制写入 `"contentTrack": "official-weekly"`。
+   - 每次写入台账后必须执行 `node "$HOME/melo-geo-video-skill/scripts/sync-ledger-to-feishu.mjs"` 刷新飞书在线台账（`32_视频生产与分发台账`）。
 2. **自动同步 Antigravity 会话标题**：成片交付后，立即将当前会话重命名为对应视频标准名（如 `20261224_01_kinetic-launch_MELO官网高燃3D发布片_16x9`），方便左侧列表一目了然检索。
 3. **自动回写共享台账**：成片验收通过后，立即写入 `$HOME/melo-geo-video-skill/knowledge/production-ledger.json`（标记 `category: "official-promo"`、`styleId: "<赛道ID>"` 及各平台待发状态），并可按需同步飞书在线版台账 `32_视频生产与分发台账`（`node "$HOME/melo-geo-video-skill/scripts/sync-ledger-to-feishu.mjs"`）。
